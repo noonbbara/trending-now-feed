@@ -1,258 +1,286 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2026-11-29T01:10:39.086Z",
+  "updatedAt": "2026-11-29T09:18:37.971Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "연금",
+      "id": "로스-앤젤레스-fc",
       "rank": 1,
-      "keyword": "연금",
-      "volumeLabel": "20000+",
-      "startedLabel": "1시간 전",
+      "keyword": "로스 앤젤레스 fc",
+      "volumeLabel": "10000+",
+      "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '고수의 퇴직연금 세 원칙…\"쏠림 방지·분산 투자·목표 수익률 설정\"' (마켓인) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '드디어 골 터진 손흥민…멀티골로 LA FC 탈락 위기서 건져냈다' (동아일보) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "고수의 퇴직연금 세 원칙…\"쏠림 방지·분산 투자·목표 수익률 설정\"",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01256246645650640"
+          "title": "드디어 골 터진 손흥민…멀티골로 LA FC 탈락 위기서 건져냈다",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Inter/article/all/20261129/135109183/1"
         },
         {
-          "title": "“더 넣은 돈은 0원인데, 노후자금 1.3억 껑충”…은퇴 시 수익률 2%p 격차",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1207245"
+          "title": "LAFC 손흥민 시즌 첫 멀티골‥ 경기 최우수 선수 선정",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/sports/article/6869423_36946.html"
         },
         {
-          "title": "체불 사업주 대출 막고 퇴직금은 회사 밖에…'월급 지키기' 어디까지 왔나",
-          "source": "녹색경제신문",
-          "url": "https://www.greened.kr/news/articleView.html?idxno=355823"
+          "title": "골 터진 손흥민, 400억 '에테르노 압구정'…부동산 안목도 '월클'",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261129_0003887537"
         }
       ]
     },
     {
-      "id": "사랑이-온다",
+      "id": "상속",
       "rank": 2,
-      "keyword": "사랑이 온다",
+      "keyword": "상속",
+      "volumeLabel": "5000+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '“집 줬더니 연락 끊겨”…증여한 집 다시 돌려받을 수 있나 [상속리포트]' (동아일보) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "“집 줬더니 연락 끊겨”…증여한 집 다시 돌려받을 수 있나 [상속리포트]",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261127/135103376/2"
+        },
+        {
+          "title": "상속재산분할협의서 서명했다고 유류분청구권까지 포기한 건 아니다",
+          "source": "뉴스아이이에스",
+          "url": ""
+        },
+        {
+          "title": "어머니 사망 후 예금 인출, 장례비로 썼어도 유죄",
+          "source": "로톡",
+          "url": "https://www.lawtalk.co.kr/case-lenses/103833"
+        }
+      ]
+    },
+    {
+      "id": "어벤져-스-둠스-데이",
+      "rank": 3,
+      "keyword": "어벤져 스 둠스 데이",
       "volumeLabel": "1000+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '＂키우는 건 아무나 못 해＂윤하빈에게 해답을 준 박수오 [사랑이 온다] | KBS 261128 방송' (대한민국 대표 공영미디어 KBS) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 ''어벤져스: 둠스데이', 국내서도 아이맥스 상영 안 한다' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "＂키우는 건 아무나 못 해＂윤하빈에게 해답을 준 박수오 [사랑이 온다] | KBS 261128 방송",
-          "source": "대한민국 대표 공영미디어 KBS",
-          "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026206512-01-000_MFSC11&program_code=T2026-0039&program_id=PS-2026206512-01-000&section_code=03&broadcast_complete_yn=N&section_id=27798"
+          "title": "'어벤져스: 둠스데이', 국내서도 아이맥스 상영 안 한다",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261128044800005"
         },
         {
-          "title": "‘사랑이 온다’ 하석진♥안희연, “내 아들 돌려줘” 친모 등판 속 빛난 ‘기른 정’",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202611282310003"
+          "title": "'듄3' 감독, '어벤져스'와 정면대결에 \"깊이 실망, 영화의 신께 기도\" [Oh!llywood]",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/movie/2026/11/29/GJTGMYJYHEZWCZDGGM2TEYLEHA/"
         },
         {
-          "title": "'사랑이 온다' 시청률 15.2% 토요일 전체 1위",
-          "source": "비즈엔터",
-          "url": "https://enter.etoday.co.kr/news/view/305921"
+          "title": "“천재성 같지만 선택 정반대”… 로다주, ‘아이언맨’ 아닌 ‘닥터 둠’으로 쓰는 새 마블 역사",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261129/135108271/1"
         }
       ]
     },
     {
-      "id": "테슬라",
-      "rank": 3,
-      "keyword": "테슬라",
+      "id": "가격",
+      "rank": 4,
+      "keyword": "가격",
       "volumeLabel": "500+",
       "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '테슬라 유럽 자율주행 승인 또 연기…기존 허가도 무효 가능성' (글로벌이코노믹) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '수입 고등어 한 손 1만2천원 육박…오징어·명태도 가격 '껑충'' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "테슬라 유럽 자율주행 승인 또 연기…기존 허가도 무효 가능성",
-          "source": "글로벌이코노믹",
-          "url": "https://www.g-enews.com/article/Global-Biz/2026/11/2026112618173971829a1f309431_1"
+          "title": "수입 고등어 한 손 1만2천원 육박…오징어·명태도 가격 '껑충'",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261128015500030"
         },
         {
-          "title": "테슬라 유럽 시장 공략에 제동…운전보조 기술 심사 내달 15일로 밀려",
+          "title": "“고등어 2마리에 1만2천원 육박”…어획량 감소에 장바구니 ‘비상’",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261129580015"
+        },
+        {
+          "title": "10% 넘게 뛴 고등어, 오징어 가격...수입 고등어는 한 마리 6000원 육박",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/economy_general/2026/11/29/DNU3UU2SKNAETBPZ4KBLSUBIHE/"
+        }
+      ]
+    },
+    {
+      "id": "상장폐지",
+      "rank": 5,
+      "keyword": "상장폐지",
+      "volumeLabel": "500+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '시총 미달해도 이익 충족하면 상폐 면해‥퇴출 기준 완화' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "시총 미달해도 이익 충족하면 상폐 면해‥퇴출 기준 완화",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/econo/article/6869465_36932.html"
+        },
+        {
+          "title": "관리 종목 지정 요건 완화…중기부 “금융당국과 협력 지속”",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/industry/business-venture/2026/11/29/YP5Q6LVHTVCBPFAR5FCZBBTJQ4/"
+        },
+        {
+          "title": "한국거래소, 증시 퇴출 잣대 바꾼다…수익성 우량 기업에 재기 기회",
+          "source": "제민일보",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "예멘",
+      "rank": 6,
+      "keyword": "예멘",
+      "volumeLabel": "500+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '파키스탄, 후티 공격받는 사우디에 병력 파견…“이번 배치로 방어 강화”' (KBS 뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "파키스탄, 후티 공격받는 사우디에 병력 파견…“이번 배치로 방어 강화”",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725404"
+        },
+        {
+          "title": "후티-사우디, 수도 겨냥해 맞불 난타전…무력 충돌 격화",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261129008300009"
+        },
+        {
+          "title": "사우디 연합군 \"사우디 남부 향하던 탄도미사일 요격\"",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261129015656nHK"
+        }
+      ]
+    },
+    {
+      "id": "동맹",
+      "rank": 7,
+      "keyword": "동맹",
+      "volumeLabel": "200+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '정보 문외한 강금실은 어쩌다 ‘명픽’ 원장이 됐나' (조선일보) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "정보 문외한 강금실은 어쩌다 ‘명픽’ 원장이 됐나",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/2026/11/29/IKGNWSAS6JHZNAGEK5BAGZ5GOY/"
+        },
+        {
+          "title": "“중국 전승절 참석한 박근혜는?”…박지원, 강금실 ‘친중 공세’ 반박",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/politics/politics_general/1289608.html"
+        },
+        {
+          "title": "“한준호 행안위 활동 없잖나” 野 비판에…與 “국민 삶엔 상임위 없다”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Politics/article/all/20261128/135107546/1"
+        }
+      ]
+    },
+    {
+      "id": "연기금",
+      "rank": 8,
+      "keyword": "연기금",
+      "volumeLabel": "200+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '박홍근 “미래대응기금, 운용체계 갖출 때까지 연기금투자풀에 위탁 검토”' (경향신문) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "박홍근 “미래대응기금, 운용체계 갖출 때까지 연기금투자풀에 위탁 검토”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202611271712001"
+        },
+        {
+          "title": "박홍근 “미래대응기금, 연기금투자풀에 여유자금 위탁 검토”",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1207367"
+        },
+        {
+          "title": "미래에셋운용, 연기금투자풀 25주년 감사패 수상",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261127_0003886773"
+        }
+      ]
+    },
+    {
+      "id": "함익병",
+      "rank": 9,
+      "keyword": "함익병",
+      "volumeLabel": "100+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '함익병, 아내 몰래 여자들과 2박3일 일본여행 계획 - 머니투데이' (머니투데이) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "함익병, 아내 몰래 여자들과 2박3일 일본여행 계획 - 머니투데이",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/11/29/2026112908572142829"
+        },
+        {
+          "title": "“남편 함익병, 나 몰래 女아나운서와 일본行” 아내의 폭로",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11634830"
+        },
+        {
+          "title": "강미형 \"남편 함익병, 나 몰래 여자와 日 여행 떠나\"…서운함 폭발",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/entertain/broadcast-tv/6369323"
+        }
+      ]
+    },
+    {
+      "id": "신민아",
+      "rank": 10,
+      "keyword": "신민아",
+      "volumeLabel": "100+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '궁전은 유럽, 대사는 한국어…웹소설서 OTT까지 '서양풍 로판'' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "궁전은 유럽, 대사는 한국어…웹소설서 OTT까지 '서양풍 로판'",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261128038300005"
+        },
+        {
+          "title": "‘재혼 황후’, 마지막 회 이후 더 뜨거워졌다…53개국 정상 석권",
           "source": "제민일보",
           "url": ""
         },
         {
-          "title": "'중국산 테슬라' FSD 희망회로 솔솔…EU 전역 승인 논의",
-          "source": "Daum",
-          "url": "https://v.daum.net/v/tKBdJuPKwX"
-        }
-      ]
-    },
-    {
-      "id": "lpga",
-      "rank": 4,
-      "keyword": "lpga",
-      "volumeLabel": "500+",
-      "startedLabel": "1시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'LPGA Golfer Kim Kaufman Opens Up About Breast Cancer Diagnosis' (Breast Cancer Research Foundation | BCRF) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "LPGA Golfer Kim Kaufman Opens Up About Breast Cancer Diagnosis",
-          "source": "Breast Cancer Research Foundation | BCRF",
-          "url": "https://www.bcrf.org/blog/kim-kaufman-breast-cancer-survivor-story/"
-        },
-        {
-          "title": "‘This Isn’t the Movies’: Former LPGA Star Opens Up on Biggest Career Heartbreak After Cancer Battle",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/golf/articles/isn-t-movies-former-lpga-174433957.html"
-        },
-        {
-          "title": "Kim Kaufman plays on with perspective: ‘Life and golf don’t owe me anything’",
-          "source": "Golf Channel",
-          "url": "https://www.golfchannel.com/lpga/news/kim-kaufman-plays-on-with-perspective-after-breast-cancer"
-        }
-      ]
-    },
-    {
-      "id": "배우",
-      "rank": 5,
-      "keyword": "배우",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '키 190cm '문짝남신' 男 배우에 푹 빠지더니…한국인 '열광' [김예랑의 K컬처인사이드]' (한국경제) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "키 190cm '문짝남신' 男 배우에 푹 빠지더니…한국인 '열광' [김예랑의 K컬처인사이드]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202611274681H"
-        },
-        {
-          "title": "[방송소식] 중화TV, 中 드라마 '양경십오일' 한중 동시 공개",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261126132100005"
-        },
-        {
-          "title": "청이, 연이은 사극 시리즈 이후 새로운 방향 모색",
-          "source": "Laodong.vn",
-          "url": "https://ko.laodong.vn/van-hoa-giai-tri/thanh-nghi-tim-huong-di-moi-sau-loat-phim-co-trang-lien-tiep-1807759.ldo"
-        }
-      ]
-    },
-    {
-      "id": "예산",
-      "rank": 6,
-      "keyword": "예산",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '교통·의료·농업 지원 줄줄이 감액…제주 내년 예산 진통' (제민일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "교통·의료·농업 지원 줄줄이 감액…제주 내년 예산 진통",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=848790"
-        },
-        {
-          "title": "읍면동 예산 삭감 지적 잇따라…교육기금 대비해야",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8722153"
-        },
-        {
-          "title": "읍면동 줄어든 예산 걱정… 道, 지사 공약 사항에 1조원 넘게 편성",
-          "source": "한라일보",
-          "url": "https://m.ihalla.com/article.php?aid=1795771825793324073"
-        }
-      ]
-    },
-    {
-      "id": "순찰",
-      "rank": 7,
-      "keyword": "순찰",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 ''순찰 시간에 족구' 파출소 경찰관, 중징계 불복 소송 패소' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "'순찰 시간에 족구' 파출소 경찰관, 중징계 불복 소송 패소",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261127159400054"
-        },
-        {
-          "title": "근무 도중 순찰차 세워두고 ‘족구’ 시합···“경찰관 중징계는 정당”",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202611290900031"
-        },
-        {
-          "title": "경찰 간부가 순찰 중 총기·무전기 방치하고 '족구'…\"정직 1개월 정당\"",
-          "source": "KBC광주방송",
-          "url": "https://www.ikbc.co.kr/article/view/kbc202611280022"
-        }
-      ]
-    },
-    {
-      "id": "thứ-hạng-của-real-madrid-gặp-alavés",
-      "rank": 8,
-      "keyword": "thứ hạng của real madrid gặp alavés",
-      "volumeLabel": "100+",
-      "startedLabel": "1시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'Real Madrid 1-2 Alavés (Nov 28, 2026) Game Analysis' (ESPN) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "Real Madrid 1-2 Alavés (Nov 28, 2026) Game Analysis",
-          "source": "ESPN",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401882789"
-        },
-        {
-          "title": "Hawks 87-86 Celtics (28 Nov, 2026) Final Score",
-          "source": "ESPN",
-          "url": "https://www.espn.co.uk/nba/game?gameId=401909330"
-        },
-        {
-          "title": "Wheaton (IL) 50-14 Monmouth (IL) (28 Nov, 2026) Final Score",
-          "source": "ESPN",
-          "url": "https://www.espn.co.uk/college-football/game/_/gameId/401936246/monmouth-il-wheaton-il"
-        }
-      ]
-    },
-    {
-      "id": "조선민주주의인민공화국",
-      "rank": 9,
-      "keyword": "조선민주주의인민공화국",
-      "volumeLabel": "100+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[한반도브리핑] 외교·안보 '자주파' 동반 퇴진…김정은, 핵시설 시찰' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "[한반도브리핑] 외교·안보 '자주파' 동반 퇴진…김정은, 핵시설 시찰",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/MYH20261128008800038"
-        },
-        {
-          "title": "통일부 정례브리핑",
-          "source": "대한민국 정책브리핑",
-          "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156791165"
-        },
-        {
-          "title": "[VOA 인터뷰] 올브라이트 “북한 영변 증축동, 무기급 우라늄 생산 땐 연간 핵무기 4~5기분 가능”",
-          "source": "VOA 한국어 홈페이지",
-          "url": "https://www.voakorea.com/a/8228714.html"
+          "title": "[Y터뷰] '재혼 황후' 신민아 \"주체적인 나비에 매력적…남편 김우빈도 빠져들어\"",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0117_202611271355049956"
         }
       ]
     }
