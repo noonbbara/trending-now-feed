@@ -1,258 +1,276 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2026-11-30T00:40:10.185Z",
+  "updatedAt": "2026-11-30T09:43:21.954Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "대치동은마아파트",
+      "id": "두산에너-빌리티",
       "rank": 1,
-      "keyword": "대치동은마아파트",
-      "volumeLabel": "20000+",
+      "keyword": "두산에너 빌리티",
+      "volumeLabel": "2000+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '서울 대치동 아파트 1층서 불…2명 사망' (KBS 뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '두산에너빌, 고양창릉복합발전소 건설 수주…5천400억원 규모' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "서울 대치동 아파트 1층서 불…2명 사망",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725350"
+          "title": "두산에너빌, 고양창릉복합발전소 건설 수주…5천400억원 규모",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130149900003"
         },
         {
-          "title": "40억대 강남 아파트도 ‘화재 사각지대’…스프링클러 없는 구축의 민낯",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Society/article/all/20261129/135111607/1"
+          "title": "대당 ‘2000억’인데 없어서 못 판다…美 데이터센터가 쓸어가는 K-터빈",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/business/12221590"
         },
         {
-          "title": "대치동 아파트 불로 노부부 사망...인천 선박 충돌",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0103_202611291359215859"
+          "title": "남부발전, 두산 컨소시엄과 고양창릉 LNG발전소 건설 계약",
+          "source": "뉴데일리 경제",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050363.html"
         }
       ]
     },
     {
-      "id": "최불암",
+      "id": "문화일보",
       "rank": 2,
-      "keyword": "최불암",
-      "volumeLabel": "10000+",
+      "keyword": "문화일보",
+      "volumeLabel": "2000+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '故최불암 이어 故임지호까지..따뜻한 사람 김혜수가 작별하는 법 [핫피플]' (미주중앙일보) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '‘장관되기도 전에’…시민에게 고발당한 강유정 후보자, 왜?' (문화일보) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "故최불암 이어 故임지호까지..따뜻한 사람 김혜수가 작별하는 법 [핫피플]",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261129072849280"
-        },
-        {
-          "title": "김혜수, ‘방랑식객’ 故 임지호 묘소 찾아 변함없는 추모",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Entertainment/article/all/20261130/135112254/1"
-        },
-        {
-          "title": "김혜수, 마음도 여신…故 최불암 배웅하고 5년 전 떠난 임지호도 잊지 않았다",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/11/30/HEZWMNLFME2WGMJXGQZWEYZUMM/"
-        }
-      ]
-    },
-    {
-      "id": "포티나이너스-대-시호크스",
-      "rank": 3,
-      "keyword": "포티나이너스 대 시호크스",
-      "volumeLabel": "200+",
-      "startedLabel": "1시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'Ways to Watch and Listen: Seahawks vs. 49ers | Week 12' (49ers.com) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "Ways to Watch and Listen: Seahawks vs. 49ers | Week 12",
-          "source": "49ers.com",
-          "url": "https://www.49ers.com/news/ways-to-watch-and-listen-seahawks-vs-49ers-week-12"
-        },
-        {
-          "title": "49ers tie Seahawks after Sam Darnold interception",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/49ers-tie-seahawks-sam-darnold-000003102.html"
-        },
-        {
-          "title": "NFL week 12: Seahawks v 49ers latest, Texans edge Ravens in overtime – live",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/sport/live/2026/nov/29/nfl-week-12-falcons-v-vikings-ravens-v-texans-saints-v-bengals-and-more-live"
-        }
-      ]
-    },
-    {
-      "id": "lng선",
-      "rank": 4,
-      "keyword": "lng선",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '후동중화, LNG선 12척 인도 신기록…페트로나스 물량도 따냈다' (글로벌이코노믹) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "후동중화, LNG선 12척 인도 신기록…페트로나스 물량도 따냈다",
-          "source": "글로벌이코노믹",
-          "url": "https://www.g-enews.com/article/Global-Biz/2026/11/202611281246339187fbbec65dfb_1"
-        },
-        {
-          "title": "보니 가스 트랜스포트, 후동중화조선에 LNG 운반선 2척 추가 발주",
-          "source": "IndexBox",
-          "url": "https://www.indexbox.io/ko/blog/bonny-gas-transport-orders-two-more-lng-carriers-at-hudong-zhonghua/"
-        },
-        {
-          "title": "중국 후동중화, 올해 LNG선 12척 인도…역대 최다 기록 경신",
-          "source": "해사신문",
-          "url": ""
-        }
-      ]
-    },
-    {
-      "id": "미인-대회",
-      "rank": 5,
-      "keyword": "미인 대회",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '단톡방서 무슨 말 했길래…'미스 베트남' 47일 만에 왕관 박탈' (한국경제) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "단톡방서 무슨 말 했길래…'미스 베트남' 47일 만에 왕관 박탈",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026112859487"
-        },
-        {
-          "title": "단톡방 유출되자…미인대회 우승자 왕관 박탈 사연[아하동남아]",
+          "title": "‘장관되기도 전에’…시민에게 고발당한 강유정 후보자, 왜?",
           "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11634818"
+          "url": "https://www.munhwa.com/article/11635145"
         },
         {
-          "title": "동료 참가자 뒷담화에 촬영장 이탈까지…47일 만에 왕관 뺏긴 미인대회 우승자",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261127000250"
+          "title": "출판·영상업계 \"강유정 문체장관 후보 지명 환영…업계 전문가\"(종합)",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130051451005"
+        },
+        {
+          "title": "강유정 문체장관 후보, 재산 46억 신고…3월보다 8억 늘어",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/culture/culture_general/1289472.html"
         }
       ]
     },
     {
-      "id": "lg에너지솔루션",
+      "id": "미스-유니버스-베트남",
+      "rank": 3,
+      "keyword": "미스 유니버스 베트남",
+      "volumeLabel": "1000+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '47일 만에 자격 박탈…미인 대회 우승자의 '단톡방 막말'' (한국경제) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "47일 만에 자격 박탈…미인 대회 우승자의 '단톡방 막말'",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026113076807"
+        },
+        {
+          "title": "비공개 대화방 유출되더니…베트남 미인대회 우승자에게 무슨 일이",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202611290828293967"
+        },
+        {
+          "title": "미인대회 우승자, 왕관 빼앗겼다…단톡방 충격 대화 뭐길래",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261129165800812"
+        }
+      ]
+    },
+    {
+      "id": "보검-매직컬2",
+      "rank": 4,
+      "keyword": "보검 매직컬2",
+      "volumeLabel": "500+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 ''음주 운전' 고경표 논란에도 박보검 예능 통했다...시청률 1위' (머니투데이) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "'음주 운전' 고경표 논란에도 박보검 예능 통했다...시청률 1위",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/11/30/2026113011173843799"
+        },
+        {
+          "title": "'미용사 국가자격증 취득' 박보검 \"일정 마치고 매일 4, 5시간씩 연습\"",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/entertain/celebrity-topic/6370782"
+        },
+        {
+          "title": "고경표 논란 속..'원년 멤버' 곽동연, 박보검과 의리 과시 \"2호점 대박나길\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/11/30/GEZGMNJSGQYTKYRRGFTDCNBXGE/"
+        }
+      ]
+    },
+    {
+      "id": "2028",
+      "rank": 5,
+      "keyword": "2028",
+      "volumeLabel": "500+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 'Jennings says Trump officials should resign if they’re running in 2028' (CNN) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "Jennings says Trump officials should resign if they’re running in 2028",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2026/11/29/politics/video/jennings-resign-2028-digvid"
+        },
+        {
+          "title": "Scott Jennings Delivers Blunt 2028 Advice To JD Vance And Marco Rubio: 'I Will Say This...'",
+          "source": "Yahoo News Singapore",
+          "url": "https://sg.news.yahoo.com/scott-jennings-delivers-blunt-2028-204658251.html"
+        },
+        {
+          "title": "Opinion | The Republican Party’s 2028 Rubio Question",
+          "source": "WSJ",
+          "url": "https://www.wsj.com/opinion/the-republican-partys-2028-rubio-question-986376f3"
+        }
+      ]
+    },
+    {
+      "id": "dl이앤씨",
       "rank": 6,
-      "keyword": "lg에너지솔루션",
+      "keyword": "dl이앤씨",
+      "volumeLabel": "500+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '단독 노동부, '갑질 논란' DL 이해욱 경위 파악...장중 주가 급락' (YTN) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "단독 노동부, '갑질 논란' DL 이해욱 경위 파악...장중 주가 급락",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202611301054563840"
+        },
+        {
+          "title": "“회장이 ‘나는 바보다’ 복창시켜”…DL 직원 추가 폭로 쏟아졌다",
+          "source": "중앙일보",
+          "url": "https://www.joongang.co.kr/article/25483148"
+        },
+        {
+          "title": "\"우리는 갑질 왕국의 노비\"‥'심야 소집' 커진 파장에 정부도",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/6869721_36918.html"
+        }
+      ]
+    },
+    {
+      "id": "엔비디아-ai-칩-중국-유입에-대한-미국-정부의-대응과-최신-뉴스-알려줘",
+      "rank": 7,
+      "keyword": "엔비디아 ai 칩 중국 유입에 대한 미국 정부의 대응과 최신 뉴스 알려줘",
+      "volumeLabel": "200+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 'Jensen Huang’s return reveals the cost of irreplaceability' (Korea JoongAng Daily) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "Jensen Huang’s return reveals the cost of irreplaceability",
+          "source": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/bilingual-news/jensen-huangs-return-and-the-price-of-being-irreplaceable-kor/12989606"
+        }
+      ]
+    },
+    {
+      "id": "우선주",
+      "rank": 8,
+      "keyword": "우선주",
       "volumeLabel": "100+",
       "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[빅데이터로본다] 전기제품 상장기업 2026년 11월 브랜드평판... 1위 LG에너지솔루션, 2위 삼성SDI, 3위 에코프로비엠' (일간투데이) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '특징주, 삼성전기-S7(삼성전자/SK하이닉스 등) 테마 상승세에 1.79% ↑' (매일경제 마켓) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "[빅데이터로본다] 전기제품 상장기업 2026년 11월 브랜드평판... 1위 LG에너지솔루션, 2위 삼성SDI, 3위 에코프로비엠",
-          "source": "일간투데이",
-          "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=807037"
+          "title": "특징주, 삼성전기-S7(삼성전자/SK하이닉스 등) 테마 상승세에 1.79% ↑",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1207963"
         },
         {
-          "title": "LG에너지솔루션, 11월 전기제품 상장기업 브랜드평판 1위…삼성SDI·에코프로비엠 순",
-          "source": "빅데이터뉴스",
-          "url": "https://www.thebigdata.co.kr/view.php?ud=202611300739514661d0a8833aad_23"
+          "title": "고수들, 삼성전자 보통주 팔고 우선주 샀다 [주식 초고수는 지금]",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20120623"
         },
         {
-          "title": "LG에너지솔루션 브랜드평판 1위…삼성SDI·에코프로비엠과 격차",
-          "source": "핀포인트뉴스",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509370"
+          "title": "11월 4주차 삼성전자우 주가 14만원대 등락 마감",
+          "source": "톱스타뉴스",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288321"
         }
       ]
     },
     {
-      "id": "5급-국가공무원-공개경쟁채용시험",
-      "rank": 7,
-      "keyword": "5급 국가공무원 공개경쟁채용시험",
-      "volumeLabel": "100+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[기획] 수치로 보는 최근 7년간 ‘5급 공채’ ②-일반토목/재경/정보보호' (법률저널) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "[기획] 수치로 보는 최근 7년간 ‘5급 공채’ ②-일반토목/재경/정보보호",
-          "source": "법률저널",
-          "url": "https://www.lec.co.kr/news/articleView.html?idxno=753097"
-        },
-        {
-          "title": "[한양에 이런 일이?!] 2026년 5급 공채 기계직 수석 합격, 박도현 동문을 찾아서",
-          "source": "뉴스H",
-          "url": "https://www.newshyu.com/news/articleView.html?idxno=1027130"
-        },
-        {
-          "title": "[합격수기] 2년 만에 5급 공채 일반행정 수석·행정직 최연소 차지한 김재겸 씨 “누군가의 수험에 가점이 되기를 희망하며”",
-          "source": "법률저널",
-          "url": "https://www.lec.co.kr/news/articleView.html?idxno=753066"
-        }
-      ]
-    },
-    {
-      "id": "nate",
-      "rank": 8,
-      "keyword": "nate",
-      "volumeLabel": "100+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'Michigan EDGE Nate Marshall, Sherrone Moore’s first commit, reportedly …' (Yahoo Sports) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "Michigan EDGE Nate Marshall, Sherrone Moore’s first commit, reportedly plans exit after November suspension",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/michigan-edge-nate-marshall-sherrone-225922598.html"
-        },
-        {
-          "title": "Michigan football edge rusher Nate Marshall set to enter transfer portal",
-          "source": "Lexington Herald Leader",
-          "url": "https://www.kentucky.com/sports/article318304409.html"
-        },
-        {
-          "title": "Michigan Football edge Nate Marshall set to enter the transfer portal",
-          "source": "Maize n Brew",
-          "url": "https://www.maizenbrew.com/football/129999/michigan-football-transfer-portal-nate-marshall-edge-rusher-2026-season"
-        }
-      ]
-    },
-    {
-      "id": "lg유플러스",
+      "id": "닛케이-평균주가",
       "rank": 9,
-      "keyword": "lg유플러스",
-      "volumeLabel": "100+",
+      "keyword": "닛케이 평균주가",
+      "volumeLabel": "200+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 'LG유플러스, 협력사와 '사랑의 꾸러미 나눔 시즌13' 진행' (전자신문) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '日 닛케이 6만 회복·대만 4% 급등…뉴욕 훈풍에 환호[Asia마감]' (머니투데이) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "LG유플러스, 협력사와 '사랑의 꾸러미 나눔 시즌13' 진행",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261130000032"
+          "title": "日 닛케이 6만 회복·대만 4% 급등…뉴욕 훈풍에 환호[Asia마감]",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/world/2026/11/30/2026113016565027057"
         },
         {
-          "title": "LG유플러스, 협력사와 취약계층 지원…13년째 나눔 활동 펼쳐",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/it-science/cc-newmedia/6369809"
+          "title": "日닛케이지수 6만선 회복…AI·반도체주가 상승 견인",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261130_0003889129"
         },
         {
-          "title": "LG유플러스, 협력사와 13년째 ‘겨울 온기’..취약 어르신 꾸러미 430상자 제작",
-          "source": "한국정경신문",
-          "url": "https://kpenews.com/View.aspx?No=4334926"
+          "title": "日 증시, 美 강세장 훈풍에 1%대 상승",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447215"
+        }
+      ]
+    },
+    {
+      "id": "이기인",
+      "rank": 10,
+      "keyword": "이기인",
+      "volumeLabel": "100+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '[속보] 법관대표회의, ‘사법권 독립’ 입장 낸다…109명 중 94명 찬성' (한겨레) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "[속보] 법관대표회의, ‘사법권 독립’ 입장 낸다…109명 중 94명 찬성",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/society/society_general/1289803.html"
+        },
+        {
+          "title": "범여권 5당, 조희대 탄핵소추 공동 추진 공식화",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH202611301814500zv"
+        },
+        {
+          "title": "[속보]법관대표회의, ‘대법원장 탄핵 관련 사법 독립’ 안건 2건 상정",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202611301642011"
         }
       ]
     }
