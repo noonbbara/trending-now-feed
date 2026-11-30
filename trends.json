@@ -1,276 +1,286 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2026-11-30T09:43:21.954Z",
+  "updatedAt": "2026-11-30T23:16:12.403Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "두산에너-빌리티",
+      "id": "이도현",
       "rank": 1,
-      "keyword": "두산에너 빌리티",
+      "keyword": "이도현",
       "volumeLabel": "2000+",
-      "startedLabel": "2시간 전",
+      "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '두산에너빌, 고양창릉복합발전소 건설 수주…5천400억원 규모' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '‘임지연 결별’ 이도현, 해외서 한소희와 다정 모습 포착' (TWIG) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "두산에너빌, 고양창릉복합발전소 건설 수주…5천400억원 규모",
+          "title": "‘임지연 결별’ 이도현, 해외서 한소희와 다정 모습 포착",
+          "source": "TWIG",
+          "url": "https://www.twig24.com/news/entertainments/celebrity/2026/11/29/20261129500046"
+        },
+        {
+          "title": "연예계 이별 폭풍 속 깜짝 재혼 [주간연예이슈]",
+          "source": "iMBC 연예",
+          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/526179"
+        },
+        {
+          "title": "임지연·이도현, 교제 4년 만에 결별…\"좋은 동료로 남기로\"",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261130149900003"
-        },
-        {
-          "title": "대당 ‘2000억’인데 없어서 못 판다…美 데이터센터가 쓸어가는 K-터빈",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/business/12221590"
-        },
-        {
-          "title": "남부발전, 두산 컨소시엄과 고양창릉 LNG발전소 건설 계약",
-          "source": "뉴데일리 경제",
-          "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050363.html"
+          "url": "https://www.yna.co.kr/view/AKR20261124145200005"
         }
       ]
     },
     {
-      "id": "문화일보",
+      "id": "국민연금공단",
       "rank": 2,
-      "keyword": "문화일보",
-      "volumeLabel": "2000+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '‘장관되기도 전에’…시민에게 고발당한 강유정 후보자, 왜?' (문화일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "‘장관되기도 전에’…시민에게 고발당한 강유정 후보자, 왜?",
-          "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11635145"
-        },
-        {
-          "title": "출판·영상업계 \"강유정 문체장관 후보 지명 환영…업계 전문가\"(종합)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261130051451005"
-        },
-        {
-          "title": "강유정 문체장관 후보, 재산 46억 신고…3월보다 8억 늘어",
-          "source": "한겨레",
-          "url": "https://www.hani.co.kr/arti/culture/culture_general/1289472.html"
-        }
-      ]
-    },
-    {
-      "id": "미스-유니버스-베트남",
-      "rank": 3,
-      "keyword": "미스 유니버스 베트남",
+      "keyword": "국민연금공단",
       "volumeLabel": "1000+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '47일 만에 자격 박탈…미인 대회 우승자의 '단톡방 막말'' (한국경제) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "47일 만에 자격 박탈…미인 대회 우승자의 '단톡방 막말'",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026113076807"
-        },
-        {
-          "title": "비공개 대화방 유출되더니…베트남 미인대회 우승자에게 무슨 일이",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202611290828293967"
-        },
-        {
-          "title": "미인대회 우승자, 왕관 빼앗겼다…단톡방 충격 대화 뭐길래",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261129165800812"
-        }
-      ]
-    },
-    {
-      "id": "보검-매직컬2",
-      "rank": 4,
-      "keyword": "보검 매직컬2",
-      "volumeLabel": "500+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 ''음주 운전' 고경표 논란에도 박보검 예능 통했다...시청률 1위' (머니투데이) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "'음주 운전' 고경표 논란에도 박보검 예능 통했다...시청률 1위",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/11/30/2026113011173843799"
-        },
-        {
-          "title": "'미용사 국가자격증 취득' 박보검 \"일정 마치고 매일 4, 5시간씩 연습\"",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/celebrity-topic/6370782"
-        },
-        {
-          "title": "고경표 논란 속..'원년 멤버' 곽동연, 박보검과 의리 과시 \"2호점 대박나길\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/11/30/GEZGMNJSGQYTKYRRGFTDCNBXGE/"
-        }
-      ]
-    },
-    {
-      "id": "2028",
-      "rank": 5,
-      "keyword": "2028",
-      "volumeLabel": "500+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'Jennings says Trump officials should resign if they’re running in 2028' (CNN) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "Jennings says Trump officials should resign if they’re running in 2028",
-          "source": "CNN",
-          "url": "https://www.cnn.com/2026/11/29/politics/video/jennings-resign-2028-digvid"
-        },
-        {
-          "title": "Scott Jennings Delivers Blunt 2028 Advice To JD Vance And Marco Rubio: 'I Will Say This...'",
-          "source": "Yahoo News Singapore",
-          "url": "https://sg.news.yahoo.com/scott-jennings-delivers-blunt-2028-204658251.html"
-        },
-        {
-          "title": "Opinion | The Republican Party’s 2028 Rubio Question",
-          "source": "WSJ",
-          "url": "https://www.wsj.com/opinion/the-republican-partys-2028-rubio-question-986376f3"
-        }
-      ]
-    },
-    {
-      "id": "dl이앤씨",
-      "rank": 6,
-      "keyword": "dl이앤씨",
-      "volumeLabel": "500+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '단독 노동부, '갑질 논란' DL 이해욱 경위 파악...장중 주가 급락' (YTN) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "단독 노동부, '갑질 논란' DL 이해욱 경위 파악...장중 주가 급락",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0103_202611301054563840"
-        },
-        {
-          "title": "“회장이 ‘나는 바보다’ 복창시켜”…DL 직원 추가 폭로 쏟아졌다",
-          "source": "중앙일보",
-          "url": "https://www.joongang.co.kr/article/25483148"
-        },
-        {
-          "title": "\"우리는 갑질 왕국의 노비\"‥'심야 소집' 커진 파장에 정부도",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/6869721_36918.html"
-        }
-      ]
-    },
-    {
-      "id": "엔비디아-ai-칩-중국-유입에-대한-미국-정부의-대응과-최신-뉴스-알려줘",
-      "rank": 7,
-      "keyword": "엔비디아 ai 칩 중국 유입에 대한 미국 정부의 대응과 최신 뉴스 알려줘",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'Jensen Huang’s return reveals the cost of irreplaceability' (Korea JoongAng Daily) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "Jensen Huang’s return reveals the cost of irreplaceability",
-          "source": "Korea JoongAng Daily",
-          "url": "https://www.koreajoongangdaily.com/bilingual-news/jensen-huangs-return-and-the-price-of-being-irreplaceable-kor/12989606"
-        }
-      ]
-    },
-    {
-      "id": "우선주",
-      "rank": 8,
-      "keyword": "우선주",
-      "volumeLabel": "100+",
       "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '특징주, 삼성전기-S7(삼성전자/SK하이닉스 등) 테마 상승세에 1.79% ↑' (매일경제 마켓) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '“국민연금 적립금 202조 증발, 끝 아니다?”…전문가 경고한 이유' (마켓인) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "특징주, 삼성전기-S7(삼성전자/SK하이닉스 등) 테마 상승세에 1.79% ↑",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1207963"
+          "title": "“국민연금 적립금 202조 증발, 끝 아니다?”…전문가 경고한 이유",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01243126645650968"
         },
         {
-          "title": "고수들, 삼성전자 보통주 팔고 우선주 샀다 [주식 초고수는 지금]",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20120623"
+          "title": "석 달 만에 202조원 줄어든 국민연금…코스피 반토막에 수익률 비상",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261130580275"
         },
         {
-          "title": "11월 4주차 삼성전자우 주가 14만원대 등락 마감",
-          "source": "톱스타뉴스",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288321"
-        }
-      ]
-    },
-    {
-      "id": "닛케이-평균주가",
-      "rank": 9,
-      "keyword": "닛케이 평균주가",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '日 닛케이 6만 회복·대만 4% 급등…뉴욕 훈풍에 환호[Asia마감]' (머니투데이) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "日 닛케이 6만 회복·대만 4% 급등…뉴욕 훈풍에 환호[Asia마감]",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/world/2026/11/30/2026113016565027057"
-        },
-        {
-          "title": "日닛케이지수 6만선 회복…AI·반도체주가 상승 견인",
+          "title": "국민연금 202조 수익 날아갔다…경제 전문가 \"더 심각한 상황 올 수도\"",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261130_0003889129"
-        },
-        {
-          "title": "日 증시, 美 강세장 훈풍에 1%대 상승",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447215"
+          "url": "https://www.newsis.com/view/NISX20261129_0003887666"
         }
       ]
     },
     {
-      "id": "이기인",
-      "rank": 10,
-      "keyword": "이기인",
+      "id": "재건축",
+      "rank": 3,
+      "keyword": "재건축",
+      "volumeLabel": "1000+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 'DL이앤씨, 광명 하안주공9단지 재건축 시공사 선정' (연합뉴스TV) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "DL이앤씨, 광명 하안주공9단지 재건축 시공사 선정",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261130135822Vgw"
+        },
+        {
+          "title": "IPARK현산, 서울·광주서 9천700억원 규모 재개발 시공권 확보",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1208180"
+        },
+        {
+          "title": "IPARK현대산업개발, 광주 산수·서울 방화서 잇달아 수주",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447247"
+        }
+      ]
+    },
+    {
+      "id": "보험",
+      "rank": 4,
+      "keyword": "보험",
+      "volumeLabel": "500+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 'KB손보, 가족이 조종하다 낸 사고도 보장…드론보험 개정' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "KB손보, 가족이 조종하다 낸 사고도 보장…드론보험 개정",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130041800002"
+        },
+        {
+          "title": "KB손보, 드론 커뮤니티 의견 담아 드론보험 개정 출시 By EBN",
+          "source": "Investing.com 한국어",
+          "url": "https://kr.investing.com/news/stock-market-news/article-2193076"
+        },
+        {
+          "title": "KB손해보험, 가족 조종·드론경기 중 배상책임까지 보장",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261130000041"
+        }
+      ]
+    },
+    {
+      "id": "나스닥-지수",
+      "rank": 5,
+      "keyword": "나스닥 지수",
+      "volumeLabel": "200+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '뉴욕증시, AI 기술주 강세에 지속 상승…나스닥 1.45%↑' (KBS 뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "뉴욕증시, AI 기술주 강세에 지속 상승…나스닥 1.45%↑",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8726707"
+        },
+        {
+          "title": "[3분증시] 뉴욕증시, 바닥론 확산에 이틀 연속 상승",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261201075704Y5O"
+        },
+        {
+          "title": "기술주 저가매수에 또 한숨 돌렸다…앤트로픽 16%↑[뉴욕마감]",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/world/2026/12/01/2026120106594340604"
+        }
+      ]
+    },
+    {
+      "id": "간호사",
+      "rank": 6,
+      "keyword": "간호사",
+      "volumeLabel": "200+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '야간노동자 건강보호 첫 가이드라인 마련…0~4시 더 두텁게 보호' (대한민국 정책브리핑) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "야간노동자 건강보호 첫 가이드라인 마련…0~4시 더 두텁게 보호",
+          "source": "대한민국 정책브리핑",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976777&pWise=sub&pWiseSub=C4"
+        },
+        {
+          "title": "물류업계, '초심야 근무 제한' 예의주시…\"중소·영세업자 부담\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130108700030"
+        },
+        {
+          "title": "'초심야 노동' 특별 관리‥새벽 배송은 제외",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6869557_37012.html"
+        }
+      ]
+    },
+    {
+      "id": "cj그룹",
+      "rank": 7,
+      "keyword": "cj그룹",
+      "volumeLabel": "200+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 'CJ도너스캠프, '2026 청소년 문화동아리' 발표회…19개팀 참가' (매일경제 마켓) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "CJ도너스캠프, '2026 청소년 문화동아리' 발표회…19개팀 참가",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1207995"
+        },
+        {
+          "title": "CJ도너스캠프, ‘2026 CJ도너스캠프 문화동아리 쇼케이스’ 피날레… 10대 창작자들의 꿈 향한 ‘이정표’",
+          "source": "CJ 뉴스룸",
+          "url": "https://cjnews.cj.net/cj%EB%8F%84%EB%84%88%EC%8A%A4%EC%BA%A0%ED%94%84-2026-cj%EB%8F%84%EB%84%88%EC%8A%A4%EC%BA%A0%ED%94%84-%EB%AC%B8%ED%99%94%EB%8F%99%EC%95%84%EB%A6%AC-%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4/"
+        },
+        {
+          "title": "CJ도너스캠프, '문화동아리 쇼케이스'서 청소년 창작물 선봬",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261130_0003888173"
+        }
+      ]
+    },
+    {
+      "id": "미세먼지",
+      "rank": 8,
+      "keyword": "미세먼지",
       "volumeLabel": "100+",
       "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[속보] 법관대표회의, ‘사법권 독립’ 입장 낸다…109명 중 94명 찬성' (한겨레) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '경기도, 12월부터 제8차 미세먼지 계절관리제 시행. 초미세먼지 농도 22㎍/㎥ 목표' (경기도뉴스포털) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "[속보] 법관대표회의, ‘사법권 독립’ 입장 낸다…109명 중 94명 찬성",
-          "source": "한겨레",
-          "url": "https://www.hani.co.kr/arti/society/society_general/1289803.html"
+          "title": "경기도, 12월부터 제8차 미세먼지 계절관리제 시행. 초미세먼지 농도 22㎍/㎥ 목표",
+          "source": "경기도뉴스포털",
+          "url": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72121"
         },
         {
-          "title": "범여권 5당, 조희대 탄핵소추 공동 추진 공식화",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH202611301814500zv"
+          "title": "전남광주시, 미세먼지 계절관리제 시행…노후 5등급차 운행제한",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130045500054"
         },
         {
-          "title": "[속보]법관대표회의, ‘대법원장 탄핵 관련 사법 독립’ 안건 2건 상정",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202611301642011"
+          "title": "겨울철 '미세먼지 계절관리제' 가동! 시민 참여혜택은?",
+          "source": "서울시청",
+          "url": "https://mediahub.seoul.go.kr/archives/2020204"
+        }
+      ]
+    },
+    {
+      "id": "세균",
+      "rank": 9,
+      "keyword": "세균",
+      "volumeLabel": "100+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '내성 생긴 대장균에 ‘세균 먹어 치우는 세균’ 넣었더니 생균 수 ‘뚝’' (BRIC) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "내성 생긴 대장균에 ‘세균 먹어 치우는 세균’ 넣었더니 생균 수 ‘뚝’",
+          "source": "BRIC",
+          "url": "https://www.ibric.org/bric/trend/bio-news.do?mode=view&articleNo=10067079&title=%EB%82%B4%EC%84%B1+%EC%83%9D%EA%B8%B4+%EB%8C%80%EC%9E%A5%EA%B7%A0%EC%97%90+%E2%80%98%EC%84%B8%EA%B7%A0+%EB%A8%B9%EC%96%B4+%EC%B9%98%EC%9A%B0%EB%8A%94+%EC%84%B8%EA%B7%A0%E2%80%99+%EB%84%A3%EC%97%88%EB%8D%94%EB%8B%88+%EC%83%9D%EA%B7%A0+%EC%88%98+%E2%80%98%EB%9A%9D%E2%80%99"
+        },
+        {
+          "title": "\"항생제·포식성 세균 함께 쓰면 내성 생긴 대장균도 제거\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130122700057"
+        },
+        {
+          "title": "내성균의 빈틈 찾았다…항생제+포식성 세균 병용 효과 확인",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20120438"
+        }
+      ]
+    },
+    {
+      "id": "경산시",
+      "rank": 10,
+      "keyword": "경산시",
+      "volumeLabel": "100+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '경북 경산시, 경산사랑(愛)카드 연말감사 이벤트 실시' (브릿지경제) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "경북 경산시, 경산사랑(愛)카드 연말감사 이벤트 실시",
+          "source": "브릿지경제",
+          "url": "https://www.viva100.com/article/20261130501358"
+        },
+        {
+          "title": "경산시, 지역사랑카드 10만원 이상 결제하면 5천~3만p 지급",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/local/daegu-gyeongbuk/6370644"
+        },
+        {
+          "title": "경산사랑카드 연말 이벤트…\"1000명 추첨해 포인트 지급\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261130_0003889206"
         }
       ]
     }
