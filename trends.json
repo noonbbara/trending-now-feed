@@ -1,276 +1,242 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2026-12-06T16:32:15.520Z",
+  "updatedAt": "2026-12-06T23:11:07.130Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "아틀레틱-대-레알-마드리드",
+      "id": "날씨",
       "rank": 1,
-      "keyword": "아틀레틱 대 레알 마드리드",
+      "keyword": "날씨",
+      "volumeLabel": "500000+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '하루에 ‘12월 강수량 4배’가 쏟아졌다…때아닌 ‘겨울 장마’ 왜?' (동아일보) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "하루에 ‘12월 강수량 4배’가 쏟아졌다…때아닌 ‘겨울 장마’ 왜?",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Society/article/all/20261206/135150408/1"
+        },
+        {
+          "title": "[날씨] 절기 '대설', 눈 대신 비...오후부터 남부 장대비·제주 우박",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0108_202612070731183306"
+        },
+        {
+          "title": "장마 같은 겨울비에 주먹만 한 우박까지‥이번 주 중반까지 전국 비",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871331_37004.html"
+        }
+      ]
+    },
+    {
+      "id": "주가",
+      "rank": 2,
+      "keyword": "주가",
+      "volumeLabel": "5000+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '靑 \"'주가 누르기 방지법' 독소조항, 李대통령 지시로 삭제\"' (연합인포맥스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "靑 \"'주가 누르기 방지법' 독소조항, 李대통령 지시로 삭제\"",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448204"
+        },
+        {
+          "title": "靑 “독소조항 걷어냈다”…주가누르기 방지법 효과 거둘까",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8731362"
+        },
+        {
+          "title": "주식시장 정상화 강조한 李… 연말 산타랠리 올까",
+          "source": "세계일보",
+          "url": "https://www.segye.com/newsView/20261206508641"
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "rank": 3,
+      "keyword": "weather",
       "volumeLabel": "5000+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '경기 프리뷰: 아틀레틱 빌바오 vs 레알 마드리드, 12월 6일 22시 15분: 바스크 지방의 난관을 극복하다' (Vietnam.vn) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 'Storm Team4 Forecast: Cloudy, cool Sunday with possible rain' (NBC4 Washington) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "경기 프리뷰: 아틀레틱 빌바오 vs 레알 마드리드, 12월 6일 22시 15분: 바스크 지방의 난관을 극복하다",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-athletic-bilbao-vs-real-madrid-22h15-ngay-6-12-vuot-ai-xu-basque"
+          "title": "Storm Team4 Forecast: Cloudy, cool Sunday with possible rain",
+          "source": "NBC4 Washington",
+          "url": "https://www.nbcwashington.com/weather/weather-stories/storm-team4-forecast-cloudy-cool-sunday-with-possible-rain/4192225/"
         },
         {
-          "title": "축구 경기 생중계: 빌바오 vs 레알 마드리드, 라리가 15라운드",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/truc-tiep-bong-da-bilbao-vs-real-madrid-vong-15-la-liga"
+          "title": "Rain and wind overnight as a front arrives",
+          "source": "DC News Now",
+          "url": "https://www.dcnewsnow.com/weather/weather-forecast/rain-and-wind-overnight-as-a-front-arrives/"
         },
         {
-          "title": "아틀레틱 빌바오 vs 레알 마드리드: 하얀 독수리들은 바르셀로나를 추격하겠다는 각오를 다지고 있다.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/athletic-bilbao-vs-real-madrid-ken-ken-trang-quyet-bam-duoi-barcelona"
+          "title": "Cold Front Brings Overnight Rain and Storm Risk to DC Region",
+          "source": "Demokratis.co.id",
+          "url": "https://demokratis.co.id/en/cold-front-overnight-rain-dc"
         }
       ]
     },
     {
-      "id": "이다해",
-      "rank": 2,
-      "keyword": "이다해",
-      "volumeLabel": "2000+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '눈물 뚝뚝…이다해♥세븐, 뭉클한 부모 된 순간 \"못 걷겠는데 온 힘다해 일으켜\"' (Chosunbiz) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "눈물 뚝뚝…이다해♥세븐, 뭉클한 부모 된 순간 \"못 걷겠는데 온 힘다해 일으켜\"",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/05/GBQTKZJTGY2TQNBSG44WMMRTMY/"
-        },
-        {
-          "title": "‘득녀’ 이다해, ♥세븐 편지에 눈물…“딸바보 이미 확정”",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/hot-issues/12225069"
-        },
-        {
-          "title": "\"중국 조리원이 더 좋아\" 극찬했던 이다해...결혼 3년만에 득녀",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120405110937658"
-        }
-      ]
-    },
-    {
-      "id": "뉴캐슬-대-선덜랜드",
-      "rank": 3,
-      "keyword": "뉴캐슬 대 선덜랜드",
-      "volumeLabel": "2000+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '뉴캐슬 대 선덜랜드: 예상 스코어, 선발 라인업 및 생중계 링크.' (Vietnam.vn) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "뉴캐슬 대 선덜랜드: 예상 스코어, 선발 라인업 및 생중계 링크.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/newcastle-vs-sunderland-du-doan-ty-so-doi-hinh-va-link-xem-truc-tiep"
-        }
-      ]
-    },
-    {
-      "id": "athletic-vs-real-madrid",
+      "id": "손흥민",
       "rank": 4,
-      "keyword": "athletic vs real madrid",
-      "volumeLabel": "1000+",
-      "startedLabel": "2시간 전",
+      "keyword": "손흥민",
+      "volumeLabel": "2000+",
+      "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 'Salta la sorpresa con Mbappé: primera suplencia por molestias... y el M…' (MARCA) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '손흥민 '야잘알'이었나! LAD 매체도 감탄 \"우린 다저스야, 여기선 촬영 안 돼\" STL 구장서 충성심 과시' (머니투데이) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "Salta la sorpresa con Mbappé: primera suplencia por molestias... y el Madrid busca un '9'",
-          "source": "MARCA",
-          "url": "https://www.marca.com/futbol/real-madrid/2026/12/06/salta-sorpresa-mbappe-primera-suplencia-molestias-madrid-busca-9.html"
-        },
-        {
-          "title": "Mourinho y el dilema frente al Athletic: ¿rotará con la mente puesta en el Arsenal?",
-          "source": "MUNDIARIO",
-          "url": "https://www.mundiario.com/deportes/mourinho-partido-athletic-rotara-antes-enfrentarse-arsenal/20261206094627456970.html"
-        },
-        {
-          "title": "La llegada de Mbappé a San Mamés tras saber que es suplente",
-          "source": "Diario AS",
-          "url": "https://as.com/futbol/videos/la-llegada-de-mbappe-a-san-mames-tras-saber-que-es-suplente-f202612-v/"
-        }
-      ]
-    },
-    {
-      "id": "샬케-대-도르트문트",
-      "rank": 5,
-      "keyword": "샬케 대 도르트문트",
-      "volumeLabel": "1000+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '오늘 해외축구 중계 일정 (2026년 12월 6일) – 어디서 보나요 · 실시간 중계 채널 | All Football' (懂球帝) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "오늘 해외축구 중계 일정 (2026년 12월 6일) – 어디서 보나요 · 실시간 중계 채널 | All Football",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/where-to-watch"
-        },
-        {
-          "title": "샬케 vs 도르트문트 중계 – 분데스리가 실시간 무료 생중계 | All Football",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/live/4566468"
-        },
-        {
-          "title": "샬케 대 도르트문트 실시간 중계, TV 채널, 킥오프 & 선발 라인업 (분데스리가) | All Football",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/live/dortmund-vs-schalke/50000807-50000809"
-        }
-      ]
-    },
-    {
-      "id": "동행복권",
-      "rank": 6,
-      "keyword": "동행복권",
-      "volumeLabel": "1000+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '제1253회 로또 1등 16명…당첨금 각 16억8143만원' (경향신문) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "제1253회 로또 1등 16명…당첨금 각 16억8143만원",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612052111001"
-        },
-        {
-          "title": "로또 1253회 1등 각 16.8억…당첨번호 '6·12·16·20·32·41'",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02109046645675568&mediaCodeNo=257"
-        },
-        {
-          "title": "부처님께 공양 올린 뒤 찾아온 행운…1253회차 로또당첨번호조회 주목",
-          "source": "아주경제",
-          "url": "https://www.ajunews.com/view/20261203170211830"
-        }
-      ]
-    },
-    {
-      "id": "f1",
-      "rank": 7,
-      "keyword": "f1",
-      "volumeLabel": "1000+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'Verstappen storms to sensational victory over Piastri in Abu Dhabi thri…' (Formula 1) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "Verstappen storms to sensational victory over Piastri in Abu Dhabi thriller",
-          "source": "Formula 1",
-          "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"
-        },
-        {
-          "title": "F1 LIVE: Abu Dhabi Grand Prix 2026 reaction & result as Verstappen wins again",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/formula1/live/cvgk81wl307t"
-        },
-        {
-          "title": "Licensable picture: Formula 1 2026: Abu Dhabi Grand Prix - Verstappen Wins",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/formula-1-2026-abu-dhabi-grand-prix-verstappen-wins/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBFRFFaREY"
-        }
-      ]
-    },
-    {
-      "id": "토트넘-아스날",
-      "rank": 8,
-      "keyword": "토트넘 아스날",
-      "volumeLabel": "200+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '토트넘 홋스퍼-아스널, 7일 런던서 맞대결…매디슨과 하베르츠의 득점 대결 : EPL' (재경일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "토트넘 홋스퍼-아스널, 7일 런던서 맞대결…매디슨과 하베르츠의 득점 대결 : EPL",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1147651"
-        },
-        {
-          "title": "토트넘과의 더비 경기를 앞둔 미켈 아르테타의 비결",
-          "source": "Laodong.vn",
-          "url": "https://ko.laodong.vn/bong-da-quoc-te/bi-quyet-cua-mikel-arteta-truoc-nhung-tran-derby-voi-tottenham-1812403.ldo"
-        },
-        {
-          "title": "토트넘 vs 아스널 예측: 아스널의 앞길에 놓인 장애물",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/nhan-dinh-tottenham-vs-arsenal-ngang-duong-phao-thu"
-        }
-      ]
-    },
-    {
-      "id": "박은영",
-      "rank": 9,
-      "keyword": "박은영",
-      "volumeLabel": "200+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '박은영, '아들맘' 된다…\"태명은 수사자\" 깜짝 임신 발표' (머니투데이) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "박은영, '아들맘' 된다…\"태명은 수사자\" 깜짝 임신 발표",
+          "title": "손흥민 '야잘알'이었나! LAD 매체도 감탄 \"우린 다저스야, 여기선 촬영 안 돼\" STL 구장서 충성심 과시",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/06/2026120622371921580"
+          "url": "https://www.mt.co.kr/sports/2026/12/07/2026120620195223185"
         },
         {
-          "title": "'중식여신' 박은영 셰프, 내년 4월 엄마 된다…\"태명은 수사자\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261206_0003897749"
+          "title": "\"전술이 형편없어\" 유효슈팅 58%→31%, 경기당 득점 75% 증발…美 매체가 해부한 손흥민 '31경기 7골'의 진실",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612061516147229"
         },
         {
-          "title": "‘중식여신’ 박은영, 결혼 7개월 만 임신 발표…“내년 4월 아들 출산”",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/hot-issues/12227339"
+          "title": "손흥민은 무죄! “LAFC 단장이 책임져야 한다” 美 매체 지적 “두 슈퍼스타 뒷바침할 수 있는 팀이 필요해”",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612061715003"
         }
       ]
     },
     {
-      "id": "newcastle-vs-sunderland",
-      "rank": 10,
-      "keyword": "newcastle vs sunderland",
+      "id": "thời-tiết",
+      "rank": 5,
+      "keyword": "thời tiết",
+      "volumeLabel": "2000+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 'Hà Nội ngày mùa đông 32 độ C' (Znews) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "Hà Nội ngày mùa đông 32 độ C",
+          "source": "Znews",
+          "url": "https://znews.vn/ha-noi-ngay-mua-dong-32-do-c-post1701508.html"
+        },
+        {
+          "title": "Nắng nóng như mùa hè giữa tháng 12, người Hà Nội mặc quần ngắn, áo cộc xuống phố",
+          "source": "Tin tức 24h",
+          "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/nang-nong-nhu-mua-he-giua-thang-12-nguoi-ha-noi-mac-quan-ngan-ao-coc-xuong-pho-c46a1816902.html"
+        },
+        {
+          "title": "Từ 10/12, Hà Nội đón không khí lạnh",
+          "source": "Báo và Phát thanh Truyền hình Hà Nội",
+          "url": "https://hanoionline.vn/tu-10-12-ha-noi-don-khong-khi-lanh-246261206220203192.htm"
+        }
+      ]
+    },
+    {
+      "id": "天气",
+      "rank": 6,
+      "keyword": "天气",
+      "volumeLabel": "500+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '“上班路上记得带伞”…全国多云有雨，也需注意强风' (매일경제) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "“上班路上记得带伞”…全国多云有雨，也需注意强风",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/cn/society/12227370"
+        },
+        {
+          "title": "首都圈罕见冬雨……水原、坡州等地12月单日降水量创历史新高- 阿视亚经济",
+          "source": "아시아경제",
+          "url": "https://www.asiae.co.kr/cn/article/2026120518264135294"
+        },
+        {
+          "title": "河水暴涨致3辆露营车被困…周末暴雨频发灾情: 날씨 : 财经日报",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/editions/chinese/post/1147316"
+        }
+      ]
+    },
+    {
+      "id": "서울날씨",
+      "rank": 7,
+      "keyword": "서울날씨",
+      "volumeLabel": "100+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '부산·울산·경남 흐리고 비…강풍 동반한 10∼60㎜ 비' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "부산·울산·경남 흐리고 비…강풍 동반한 10∼60㎜ 비",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261207005800051"
+        },
+        {
+          "title": "울산, 강풍 동반 10~60㎜ 비…최고기온 16도",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261207_0003897834"
+        },
+        {
+          "title": "오늘의 날씨- 2026년 12월 7일",
+          "source": "국제신문",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261207.22019001849"
+        }
+      ]
+    },
+    {
+      "id": "klasemen-athletic-bilbao-vs-real-madrid",
+      "rank": 8,
+      "keyword": "klasemen athletic bilbao vs real madrid",
       "volumeLabel": "100+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 'Premier League: Sunderland beat 10-man Newcastle, Fulham draw at Everton' (BBC) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "Google Trends에서 검색량이 빠르게 늘어난 검색어로 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": []
+    },
+    {
+      "id": "thứ-hạng-của-tottenham-gặp-arsenal",
+      "rank": 9,
+      "keyword": "thứ hạng của tottenham gặp arsenal",
+      "volumeLabel": "100+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 'Video bóng đá Tottenham - Arsenal: Thoát hiểm derby nhờ \"bóng chết\" (Ng…' (Tin tức 24h) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "Premier League: Sunderland beat 10-man Newcastle, Fulham draw at Everton",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/ckge39g45exwt"
+          "title": "Video bóng đá Tottenham - Arsenal: Thoát hiểm derby nhờ \"bóng chết\" (Ngoại hạng Anh)",
+          "source": "Tin tức 24h",
+          "url": "https://www.24h.com.vn/bong-da/video-bong-da-tottenham-arsenal-thoat-hiem-derby-nho-bong-chet-ngoai-hang-anh-c48a1816988.html"
         },
         {
-          "title": "Newcastle 0-1 Sunderland: Black Cats relish derby joy after Amar Dedic sees red – live",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/football/live/2026/dec/06/newcastle-v-sunderland-premier-league-live"
+          "title": "Trực tiếp Tottenham 1-0 Arsenal (Hiệp 2): Tottenham đứng trước cơ hội chấm dứt cái dớp",
+          "source": "شبكة تواصل الإخبارية",
+          "url": "https://twaslnews1.twaslnews.com/8985060/"
         },
         {
-          "title": "Newcastle vs Sunderland Confirmed Lineups",
-          "source": "WhoScored.com",
-          "url": "https://www.whoscored.com/news/tFdExY_4c0iExwCWQ9D20w/show/cng112-20261206-newcastle-vs-sunderland-confirmed-lineup-1796561791"
+          "title": "Declan Rice lên tiếng sau trận hòa thất vọng của Arsenal",
+          "source": "Bongda24h",
+          "url": "https://bongda24h.vn/bong-da-anh/declan-rice-len-tieng-sau-tran-hoa-that-vong-cua-arsenal-172-466618.html"
         }
       ]
     }
