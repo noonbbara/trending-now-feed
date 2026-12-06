@@ -1,270 +1,276 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2026-12-06T07:14:14.394Z",
+  "updatedAt": "2026-12-06T16:32:15.520Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "k리그",
+      "id": "아틀레틱-대-레알-마드리드",
       "rank": 1,
-      "keyword": "k리그",
-      "volumeLabel": "2000+",
+      "keyword": "아틀레틱 대 레알 마드리드",
+      "volumeLabel": "5000+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '대구시, K리그1 승격 대구FC 지원 강화한다' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '경기 프리뷰: 아틀레틱 빌바오 vs 레알 마드리드, 12월 6일 22시 15분: 바스크 지방의 난관을 극복하다' (Vietnam.vn) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "대구시, K리그1 승격 대구FC 지원 강화한다",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261206035000053"
+          "title": "경기 프리뷰: 아틀레틱 빌바오 vs 레알 마드리드, 12월 6일 22시 15분: 바스크 지방의 난관을 극복하다",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-athletic-bilbao-vs-real-madrid-22h15-ngay-6-12-vuot-ai-xu-basque"
         },
         {
-          "title": "[엠빅뉴스] \"레전드 세징야, 대우해 주고 싶었다\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/original/mbig/6871293_29041.html"
+          "title": "축구 경기 생중계: 빌바오 vs 레알 마드리드, 라리가 15라운드",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/truc-tiep-bong-da-bilbao-vs-real-madrid-vong-15-la-liga"
         },
         {
-          "title": "기뻐하는 최성용 감독",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISI20261205_0021557250"
+          "title": "아틀레틱 빌바오 vs 레알 마드리드: 하얀 독수리들은 바르셀로나를 추격하겠다는 각오를 다지고 있다.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/athletic-bilbao-vs-real-madrid-ken-ken-trang-quyet-bam-duoi-barcelona"
         }
       ]
     },
     {
-      "id": "골프",
+      "id": "이다해",
       "rank": 2,
-      "keyword": "골프",
+      "keyword": "이다해",
       "volumeLabel": "2000+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '안병훈, 캐피탈닷컴 호주오픈 공동5위…니만, 연장 우승으로 3년 만 정상 탈환' (국민일보) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '눈물 뚝뚝…이다해♥세븐, 뭉클한 부모 된 순간 \"못 걷겠는데 온 힘다해 일으켜\"' (Chosunbiz) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "안병훈, 캐피탈닷컴 호주오픈 공동5위…니만, 연장 우승으로 3년 만 정상 탈환",
-          "source": "국민일보",
-          "url": "https://www.kmib.co.kr/article/20261206500768"
-        },
-        {
-          "title": "‘LIV 갔던’ 안병훈, 유럽 투어서 시즌 첫 ‘톱5’…이정환은 공동 29위",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612061520003"
-        },
-        {
-          "title": "[호주오픈] 네르가르드-페테르센의 러프샷",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772488"
-        }
-      ]
-    },
-    {
-      "id": "앤-트로픽",
-      "rank": 3,
-      "keyword": "앤 트로픽",
-      "volumeLabel": "1000+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '오픈AI·앤트로픽 \"인터넷암호 약점 발견‥내년 상반기 체계 전환\"' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "오픈AI·앤트로픽 \"인터넷암호 약점 발견‥내년 상반기 체계 전환\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/world/article/6871256_36925.html"
-        },
-        {
-          "title": "비트코인, 4만달러 붕괴서 회복…앤트로픽·오픈AI “차세대 암호 전환 내년 상반기로 앞당겨”",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20123255"
-        },
-        {
-          "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
-          "source": "GeekNews",
-          "url": "https://news.hada.io/topic?id=38430"
-        }
-      ]
-    },
-    {
-      "id": "수원-kt-대-부산-kcc",
-      "rank": 4,
-      "keyword": "수원 kt 대 부산 kcc",
-      "volumeLabel": "1000+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 ''1순위' 신인 이동근 데뷔한 프로농구 kt, 현대모비스에 완승' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "'1순위' 신인 이동근 데뷔한 프로농구 kt, 현대모비스에 완승",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261204172600007"
-        },
-        {
-          "title": "[AI상보] '배스 30점' KT, 현대모비스 85-69 완파…전체 1순위 신인 이동근 데뷔",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261204001164"
-        },
-        {
-          "title": "프로 데뷔전 치른 1순위 신인 이동근 “아직도 꿈같아…득점 보탬되겠다”",
-          "source": "한겨레",
-          "url": "https://www.hani.co.kr/arti/sports/basketball/1290627.html"
-        }
-      ]
-    },
-    {
-      "id": "경제",
-      "rank": 5,
-      "keyword": "경제",
-      "volumeLabel": "1000+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261205040600002"
-        },
-        {
-          "title": "한은 4.1%·노무라 2.9%… 엇갈리는 내년 韓 성장률 전망",
+          "title": "눈물 뚝뚝…이다해♥세븐, 뭉클한 부모 된 순간 \"못 걷겠는데 온 힘다해 일으켜\"",
           "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/policy/policy_sub/2026/12/06/TVQDPGHOCJFORFVJKAP4YAOUZ4/"
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/05/GBQTKZJTGY2TQNBSG44WMMRTMY/"
         },
         {
-          "title": "OECD, 올해 한국 경제 성장률 3.8%로 올려…내년엔 3.1%",
-          "source": "대한민국 정책브리핑",
-          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977271"
-        }
-      ]
-    },
-    {
-      "id": "비건뉴스",
-      "rank": 6,
-      "keyword": "비건뉴스",
-      "volumeLabel": "500+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '식품 회수·학교납부금 안내도 앱으로 받는다··· 국민비서 알림서비스 19종 추가 : 네이버 블로그' (Naver Blog) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "식품 회수·학교납부금 안내도 앱으로 받는다··· 국민비서 알림서비스 19종 추가 : 네이버 블로그",
-          "source": "Naver Blog",
-          "url": "https://blog.naver.com/PostView.naver?blogId=mcst_pr&logNo=224501449609&redirect=Dlog"
+          "title": "‘득녀’ 이다해, ♥세븐 편지에 눈물…“딸바보 이미 확정”",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/hot-issues/12225069"
         },
         {
-          "title": "놓치기 쉬운 행정정보, 국민비서 알림서비스 확대로 국민생활 편의성 높인다",
-          "source": "대구뉴스",
-          "url": "https://www.dg1news.com/news/articleView.html?idxno=25337"
-        },
-        {
-          "title": "국민비서 알림 앱 변경은 누리집 ‘알림 설정’에서",
-          "source": "비건뉴스",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=417384"
-        }
-      ]
-    },
-    {
-      "id": "대구-한국가스공사-대-썬더스",
-      "rank": 7,
-      "keyword": "대구 한국가스공사 대 썬더스",
-      "volumeLabel": "500+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "Google Trends에서 검색량이 빠르게 늘어난 검색어로 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": []
-    },
-    {
-      "id": "광산",
-      "rank": 8,
-      "keyword": "광산",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '파키스탄, 무장단체 광산 인질극 진압…인질 8명·군인 1명 숨져' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "파키스탄, 무장단체 광산 인질극 진압…인질 8명·군인 1명 숨져",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261206028600084"
-        },
-        {
-          "title": "파키스탄 무장단체, 광산 공격으로 호주인 등 8명 사망",
-          "source": "국민일보",
-          "url": "https://www.kmib.co.kr/article/20261206500762"
-        },
-        {
-          "title": "파키스탄 무장단체, 광산서 인질극…8명 살해",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH202612061336101jo"
-        }
-      ]
-    },
-    {
-      "id": "이정현",
-      "rank": 9,
-      "keyword": "이정현",
-      "volumeLabel": "100+",
-      "startedLabel": "1시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '이정현, 27일 비연예인 연인과 결혼한다' (뉴시스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "이정현, 27일 비연예인 연인과 결혼한다",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261206_0003897294"
-        },
-        {
-          "title": "'미스터션샤인' 속 그 일본군…배우 이정현 27일 결혼한다",
+          "title": "\"중국 조리원이 더 좋아\" 극찬했던 이다해...결혼 3년만에 득녀",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/06/2026120609042191586"
-        },
-        {
-          "title": "'신병' 이정현, 12월 27일 비연예인 연인과 결혼 [공식]",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/06/GMYGCODCMNSDIMLBGQZWGNTDGY/"
+          "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120405110937658"
         }
       ]
     },
     {
-      "id": "베스티",
-      "rank": 10,
-      "keyword": "베스티",
+      "id": "뉴캐슬-대-선덜랜드",
+      "rank": 3,
+      "keyword": "뉴캐슬 대 선덜랜드",
+      "volumeLabel": "2000+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '뉴캐슬 대 선덜랜드: 예상 스코어, 선발 라인업 및 생중계 링크.' (Vietnam.vn) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "뉴캐슬 대 선덜랜드: 예상 스코어, 선발 라인업 및 생중계 링크.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/newcastle-vs-sunderland-du-doan-ty-so-doi-hinh-va-link-xem-truc-tiep"
+        }
+      ]
+    },
+    {
+      "id": "athletic-vs-real-madrid",
+      "rank": 4,
+      "keyword": "athletic vs real madrid",
+      "volumeLabel": "1000+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 'Salta la sorpresa con Mbappé: primera suplencia por molestias... y el M…' (MARCA) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "Salta la sorpresa con Mbappé: primera suplencia por molestias... y el Madrid busca un '9'",
+          "source": "MARCA",
+          "url": "https://www.marca.com/futbol/real-madrid/2026/12/06/salta-sorpresa-mbappe-primera-suplencia-molestias-madrid-busca-9.html"
+        },
+        {
+          "title": "Mourinho y el dilema frente al Athletic: ¿rotará con la mente puesta en el Arsenal?",
+          "source": "MUNDIARIO",
+          "url": "https://www.mundiario.com/deportes/mourinho-partido-athletic-rotara-antes-enfrentarse-arsenal/20261206094627456970.html"
+        },
+        {
+          "title": "La llegada de Mbappé a San Mamés tras saber que es suplente",
+          "source": "Diario AS",
+          "url": "https://as.com/futbol/videos/la-llegada-de-mbappe-a-san-mames-tras-saber-que-es-suplente-f202612-v/"
+        }
+      ]
+    },
+    {
+      "id": "샬케-대-도르트문트",
+      "rank": 5,
+      "keyword": "샬케 대 도르트문트",
+      "volumeLabel": "1000+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '오늘 해외축구 중계 일정 (2026년 12월 6일) – 어디서 보나요 · 실시간 중계 채널 | All Football' (懂球帝) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "오늘 해외축구 중계 일정 (2026년 12월 6일) – 어디서 보나요 · 실시간 중계 채널 | All Football",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/where-to-watch"
+        },
+        {
+          "title": "샬케 vs 도르트문트 중계 – 분데스리가 실시간 무료 생중계 | All Football",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/live/4566468"
+        },
+        {
+          "title": "샬케 대 도르트문트 실시간 중계, TV 채널, 킥오프 & 선발 라인업 (분데스리가) | All Football",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/live/dortmund-vs-schalke/50000807-50000809"
+        }
+      ]
+    },
+    {
+      "id": "동행복권",
+      "rank": 6,
+      "keyword": "동행복권",
+      "volumeLabel": "1000+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '제1253회 로또 1등 16명…당첨금 각 16억8143만원' (경향신문) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "제1253회 로또 1등 16명…당첨금 각 16억8143만원",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612052111001"
+        },
+        {
+          "title": "로또 1253회 1등 각 16.8억…당첨번호 '6·12·16·20·32·41'",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02109046645675568&mediaCodeNo=257"
+        },
+        {
+          "title": "부처님께 공양 올린 뒤 찾아온 행운…1253회차 로또당첨번호조회 주목",
+          "source": "아주경제",
+          "url": "https://www.ajunews.com/view/20261203170211830"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "rank": 7,
+      "keyword": "f1",
+      "volumeLabel": "1000+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 'Verstappen storms to sensational victory over Piastri in Abu Dhabi thri…' (Formula 1) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "Verstappen storms to sensational victory over Piastri in Abu Dhabi thriller",
+          "source": "Formula 1",
+          "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"
+        },
+        {
+          "title": "F1 LIVE: Abu Dhabi Grand Prix 2026 reaction & result as Verstappen wins again",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/formula1/live/cvgk81wl307t"
+        },
+        {
+          "title": "Licensable picture: Formula 1 2026: Abu Dhabi Grand Prix - Verstappen Wins",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/formula-1-2026-abu-dhabi-grand-prix-verstappen-wins/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBFRFFaREY"
+        }
+      ]
+    },
+    {
+      "id": "토트넘-아스날",
+      "rank": 8,
+      "keyword": "토트넘 아스날",
       "volumeLabel": "200+",
       "startedLabel": "3시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '연산은 흉내 못 낼 '생의 이력'…'연애의 조건' 베스티, AI 곡과 1위를 겨루다' (뉴시스) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '토트넘 홋스퍼-아스널, 7일 런던서 맞대결…매디슨과 하베르츠의 득점 대결 : EPL' (재경일보) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "연산은 흉내 못 낼 '생의 이력'…'연애의 조건' 베스티, AI 곡과 1위를 겨루다",
+          "title": "토트넘 홋스퍼-아스널, 7일 런던서 맞대결…매디슨과 하베르츠의 득점 대결 : EPL",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1147651"
+        },
+        {
+          "title": "토트넘과의 더비 경기를 앞둔 미켈 아르테타의 비결",
+          "source": "Laodong.vn",
+          "url": "https://ko.laodong.vn/bong-da-quoc-te/bi-quyet-cua-mikel-arteta-truoc-nhung-tran-derby-voi-tottenham-1812403.ldo"
+        },
+        {
+          "title": "토트넘 vs 아스널 예측: 아스널의 앞길에 놓인 장애물",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-tottenham-vs-arsenal-ngang-duong-phao-thu"
+        }
+      ]
+    },
+    {
+      "id": "박은영",
+      "rank": 9,
+      "keyword": "박은영",
+      "volumeLabel": "200+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '박은영, '아들맘' 된다…\"태명은 수사자\" 깜짝 임신 발표' (머니투데이) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "박은영, '아들맘' 된다…\"태명은 수사자\" 깜짝 임신 발표",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/06/2026120622371921580"
+        },
+        {
+          "title": "'중식여신' 박은영 셰프, 내년 4월 엄마 된다…\"태명은 수사자\"",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261205_0003896932"
+          "url": "https://www.newsis.com/view/NISX20261206_0003897749"
         },
         {
-          "title": "13년 만의 '역주행'…베스티, 美 빌보드도 '주목'",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261205000061"
+          "title": "‘중식여신’ 박은영, 결혼 7개월 만 임신 발표…“내년 4월 아들 출산”",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/hot-issues/12227339"
+        }
+      ]
+    },
+    {
+      "id": "newcastle-vs-sunderland",
+      "rank": 10,
+      "keyword": "newcastle vs sunderland",
+      "volumeLabel": "100+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 'Premier League: Sunderland beat 10-man Newcastle, Fulham draw at Everton' (BBC) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "Premier League: Sunderland beat 10-man Newcastle, Fulham draw at Everton",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/ckge39g45exwt"
         },
         {
-          "title": "베스티 '연애의 조건', 5주간 음악방송 영상 합산 5000만뷰 돌파",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261204000711"
+          "title": "Newcastle 0-1 Sunderland: Black Cats relish derby joy after Amar Dedic sees red – live",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/football/live/2026/dec/06/newcastle-v-sunderland-premier-league-live"
+        },
+        {
+          "title": "Newcastle vs Sunderland Confirmed Lineups",
+          "source": "WhoScored.com",
+          "url": "https://www.whoscored.com/news/tFdExY_4c0iExwCWQ9D20w/show/cng112-20261206-newcastle-vs-sunderland-confirmed-lineup-1796561791"
         }
       ]
     }
