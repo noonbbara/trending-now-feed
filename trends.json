@@ -1,230 +1,270 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2026-12-05T23:57:21.150Z",
+  "updatedAt": "2026-12-06T07:14:14.394Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "날씨",
+      "id": "k리그",
       "rank": 1,
-      "keyword": "날씨",
-      "volumeLabel": "100000+",
+      "keyword": "k리그",
+      "volumeLabel": "2000+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '겨울비 쏟아진 주말…서울 12월 일강수량 역대 3위' (동아일보) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '대구시, K리그1 승격 대구FC 지원 강화한다' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "겨울비 쏟아진 주말…서울 12월 일강수량 역대 3위",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Society/article/all/20261205/135148167/2"
+          "title": "대구시, K리그1 승격 대구FC 지원 강화한다",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261206035000053"
         },
         {
-          "title": "겨울 호우에 '어리둥절'...12월 최고 일강우 기록도",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0115_202612060821374022"
+          "title": "[엠빅뉴스] \"레전드 세징야, 대우해 주고 싶었다\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/original/mbig/6871293_29041.html"
         },
         {
-          "title": "[오늘 날씨] 일요일 전국 흐리고 비…시속 70㎞ 강풍 주의해야",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/society/2026/12/06/2026120515412636923"
+          "title": "기뻐하는 최성용 감독",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISI20261205_0021557250"
         }
       ]
     },
     {
-      "id": "배구",
+      "id": "골프",
       "rank": 2,
-      "keyword": "배구",
-      "volumeLabel": "1000+",
-      "startedLabel": "1시간 전",
+      "keyword": "골프",
+      "volumeLabel": "2000+",
+      "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '비예나 합류 후 다시 시작된 ‘박철우 매직’' (KBS 뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '안병훈, 캐피탈닷컴 호주오픈 공동5위…니만, 연장 우승으로 3년 만 정상 탈환' (국민일보) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "비예나 합류 후 다시 시작된 ‘박철우 매직’",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8731041"
+          "title": "안병훈, 캐피탈닷컴 호주오픈 공동5위…니만, 연장 우승으로 3년 만 정상 탈환",
+          "source": "국민일보",
+          "url": "https://www.kmib.co.kr/article/20261206500768"
         },
         {
-          "title": "우리카드, OK에 진땀승…'돌아온 정지윤' 앞세운 현대건설 완승(종합)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261205042451007"
+          "title": "‘LIV 갔던’ 안병훈, 유럽 투어서 시즌 첫 ‘톱5’…이정환은 공동 29위",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612061520003"
         },
         {
-          "title": "진짜 상대 우습게 봤나 → 감독 격분! 선수들도 \"이러면 안 된다\" 느꼈는데..",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/volleyball/2026/12/06/GBRWCNZYGZSDSMTCHAYTQYJWMY/"
+          "title": "[호주오픈] 네르가르드-페테르센의 러프샷",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772488"
         }
       ]
     },
     {
-      "id": "天气",
+      "id": "앤-트로픽",
       "rank": 3,
-      "keyword": "天气",
+      "keyword": "앤 트로픽",
       "volumeLabel": "1000+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '오픈AI·앤트로픽 \"인터넷암호 약점 발견‥내년 상반기 체계 전환\"' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "오픈AI·앤트로픽 \"인터넷암호 약점 발견‥내년 상반기 체계 전환\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/world/article/6871256_36925.html"
+        },
+        {
+          "title": "비트코인, 4만달러 붕괴서 회복…앤트로픽·오픈AI “차세대 암호 전환 내년 상반기로 앞당겨”",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20123255"
+        },
+        {
+          "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+          "source": "GeekNews",
+          "url": "https://news.hada.io/topic?id=38430"
+        }
+      ]
+    },
+    {
+      "id": "수원-kt-대-부산-kcc",
+      "rank": 4,
+      "keyword": "수원 kt 대 부산 kcc",
+      "volumeLabel": "1000+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 ''1순위' 신인 이동근 데뷔한 프로농구 kt, 현대모비스에 완승' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "'1순위' 신인 이동근 데뷔한 프로농구 kt, 현대모비스에 완승",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261204172600007"
+        },
+        {
+          "title": "[AI상보] '배스 30점' KT, 현대모비스 85-69 완파…전체 1순위 신인 이동근 데뷔",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261204001164"
+        },
+        {
+          "title": "프로 데뷔전 치른 1순위 신인 이동근 “아직도 꿈같아…득점 보탬되겠다”",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/sports/basketball/1290627.html"
+        }
+      ]
+    },
+    {
+      "id": "경제",
+      "rank": 5,
+      "keyword": "경제",
+      "volumeLabel": "1000+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261205040600002"
+        },
+        {
+          "title": "한은 4.1%·노무라 2.9%… 엇갈리는 내년 韓 성장률 전망",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/policy/policy_sub/2026/12/06/TVQDPGHOCJFORFVJKAP4YAOUZ4/"
+        },
+        {
+          "title": "OECD, 올해 한국 경제 성장률 3.8%로 올려…내년엔 3.1%",
+          "source": "대한민국 정책브리핑",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977271"
+        }
+      ]
+    },
+    {
+      "id": "비건뉴스",
+      "rank": 6,
+      "keyword": "비건뉴스",
+      "volumeLabel": "500+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '식품 회수·학교납부금 안내도 앱으로 받는다··· 국민비서 알림서비스 19종 추가 : 네이버 블로그' (Naver Blog) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "식품 회수·학교납부금 안내도 앱으로 받는다··· 국민비서 알림서비스 19종 추가 : 네이버 블로그",
+          "source": "Naver Blog",
+          "url": "https://blog.naver.com/PostView.naver?blogId=mcst_pr&logNo=224501449609&redirect=Dlog"
+        },
+        {
+          "title": "놓치기 쉬운 행정정보, 국민비서 알림서비스 확대로 국민생활 편의성 높인다",
+          "source": "대구뉴스",
+          "url": "https://www.dg1news.com/news/articleView.html?idxno=25337"
+        },
+        {
+          "title": "국민비서 알림 앱 변경은 누리집 ‘알림 설정’에서",
+          "source": "비건뉴스",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=417384"
+        }
+      ]
+    },
+    {
+      "id": "대구-한국가스공사-대-썬더스",
+      "rank": 7,
+      "keyword": "대구 한국가스공사 대 썬더스",
+      "volumeLabel": "500+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "Google Trends에서 검색량이 빠르게 늘어난 검색어로 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": []
+    },
+    {
+      "id": "광산",
+      "rank": 8,
+      "keyword": "광산",
+      "volumeLabel": "200+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '파키스탄, 무장단체 광산 인질극 진압…인질 8명·군인 1명 숨져' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "파키스탄, 무장단체 광산 인질극 진압…인질 8명·군인 1명 숨져",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261206028600084"
+        },
+        {
+          "title": "파키스탄 무장단체, 광산 공격으로 호주인 등 8명 사망",
+          "source": "국민일보",
+          "url": "https://www.kmib.co.kr/article/20261206500762"
+        },
+        {
+          "title": "파키스탄 무장단체, 광산서 인질극…8명 살해",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH202612061336101jo"
+        }
+      ]
+    },
+    {
+      "id": "이정현",
+      "rank": 9,
+      "keyword": "이정현",
+      "volumeLabel": "100+",
       "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '“这下要被困住了吗？”……雨和强风袭击济州岛，预计今天航班运行受阻' (매일경제) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '이정현, 27일 비연예인 연인과 결혼한다' (뉴시스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "“这下要被困住了吗？”……雨和强风袭击济州岛，预计今天航班运行受阻",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/cn/society/12226775"
+          "title": "이정현, 27일 비연예인 연인과 결혼한다",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261206_0003897294"
         },
         {
-          "title": "[天气]本周末全国将迎强风雨……降雨强弱交替持续至下周中期 - 阿视亚经济",
-          "source": "아시아경제",
-          "url": "https://www.asiae.co.kr/cn/article/2026120513512556914"
-        },
-        {
-          "title": "【快讯】韩国气象厅：“郁陵邑附近每小时降雨量达100毫米，需确保安全”",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/cn/society/12226948"
-        }
-      ]
-    },
-    {
-      "id": "강남구",
-      "rank": 4,
-      "keyword": "강남구",
-      "volumeLabel": "1000+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '“2022년과는 다르다”…강남 집값 빠져도 대세 하락 아닌 이유' (문화일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "“2022년과는 다르다”…강남 집값 빠져도 대세 하락 아닌 이유",
-          "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11636518"
-        },
-        {
-          "title": "\"너무 올랐나\" 서울 집값 떠받친 강북, 매수심리 식는다",
+          "title": "'미스터션샤인' 속 그 일본군…배우 이정현 27일 결혼한다",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/estate/2026/12/06/2026120415080198991"
+          "url": "https://www.mt.co.kr/entertainment/2026/12/06/2026120609042191586"
         },
         {
-          "title": "은퇴자마을·공공임대 확대 소식 속, 서울은 0.02%로 숨 고르기 (11월 5주 부동산)",
-          "source": "네이버페이 머니스토리",
-          "url": "https://story.pay.naver.com/content/4135"
-        }
-      ]
-    },
-    {
-      "id": "옥주현",
-      "rank": 5,
-      "keyword": "옥주현",
-      "volumeLabel": "1000+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '현직 변호사, 남경주 재판서 탄원서 낭독에 “매우 기괴…이기적”' (문화일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "현직 변호사, 남경주 재판서 탄원서 낭독에 “매우 기괴…이기적”",
-          "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11636511"
-        },
-        {
-          "title": "송승환·유준상, '제자 성폭행' 남경주 탄원 철회서 제출",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120417151332484"
-        },
-        {
-          "title": "'탄원서' 쓰는 한국 vs '도덕성 조항' 꺼내는 영미… 공연계 위기 대응의 온도차 [박지현의 아트월드]",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612050214269159"
-        }
-      ]
-    },
-    {
-      "id": "버크셔-해서웨이",
-      "rank": 6,
-      "keyword": "버크셔 해서웨이",
-      "volumeLabel": "500+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[잇슈 컬처] ‘투자 귀재’ 워런 버핏 도서 판매량 급증' (KBS 뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "[잇슈 컬처] ‘투자 귀재’ 워런 버핏 도서 판매량 급증",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8729889"
-        },
-        {
-          "title": "209조원 남긴 버핏, 마지막 길도 조촐했다…고향 오마하서 가족장",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/international/international_general/2026/12/06/ISAIMXGWRRBYZKRTUAPFB7SDTA/"
-        },
-        {
-          "title": "\"날개 달린 주식은 사지 마라\"…여러 번 물린 버핏이 세운 철칙",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026120514157"
-        }
-      ]
-    },
-    {
-      "id": "bwf-월드투어-파이널",
-      "rank": 7,
-      "keyword": "bwf 월드투어 파이널",
-      "volumeLabel": "500+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '배드민턴 월드투어 파이널스 2026: 안세영, B조에서 왕즈이, 미야자키, 인타논 상대 - 경기 일정 및 조별 리그 대진' (Olympic Channel) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "배드민턴 월드투어 파이널스 2026: 안세영, B조에서 왕즈이, 미야자키, 인타논 상대 - 경기 일정 및 조별 리그 대진",
-          "source": "Olympic Channel",
-          "url": "https://www.olympics.com/ko/news/team-korea-preview-schedule-badminton-bwf-world-tour-finals-2026"
-        },
-        {
-          "title": "[속보] '71승 1패' 안세영에게 패배 안긴 지구상 유일한 선수와 격돌한다...왕중왕전 조 추첨 완료, 60연승 역사 도전",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/05/202612050859779084O"
-        },
-        {
-          "title": "‘71승’ 안세영, 5승이면 새 역사…60연승 도전",
-          "source": "주간한국",
-          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7197021"
-        }
-      ]
-    },
-    {
-      "id": "부산날씨",
-      "rank": 8,
-      "keyword": "부산날씨",
-      "volumeLabel": "100+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '‘바람, 심상치 않다’…부산 강풍주의보로 격상, 서울 일강수량 역대 3위 기록' (문화일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "‘바람, 심상치 않다’…부산 강풍주의보로 격상, 서울 일강수량 역대 3위 기록",
-          "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11636512"
-        },
-        {
-          "title": "강풍경보 부산서 대형간판 추락…길 가던 10대 팔 다쳐",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261206008400051"
-        },
-        {
-          "title": "경남에 최고 96㎜ 호우… 낙뢰로 507가구 한때 정전",
+          "title": "'신병' 이정현, 12월 27일 비연예인 연인과 결혼 [공식]",
           "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/topics/topics_social/2026/12/06/K34XOV55EZAAREOJOUTRKJZL7Y/"
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/06/GMYGCODCMNSDIMLBGQZWGNTDGY/"
+        }
+      ]
+    },
+    {
+      "id": "베스티",
+      "rank": 10,
+      "keyword": "베스티",
+      "volumeLabel": "200+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '연산은 흉내 못 낼 '생의 이력'…'연애의 조건' 베스티, AI 곡과 1위를 겨루다' (뉴시스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "연산은 흉내 못 낼 '생의 이력'…'연애의 조건' 베스티, AI 곡과 1위를 겨루다",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261205_0003896932"
+        },
+        {
+          "title": "13년 만의 '역주행'…베스티, 美 빌보드도 '주목'",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261205000061"
+        },
+        {
+          "title": "베스티 '연애의 조건', 5주간 음악방송 영상 합산 5000만뷰 돌파",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261204000711"
         }
       ]
     }
