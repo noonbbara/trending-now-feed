@@ -1,127 +1,211 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2026-12-12T06:03:45.145Z",
+  "updatedAt": "2026-12-12T22:38:45.802Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "한준호-논란",
+      "id": "김상식",
       "rank": 1,
-      "keyword": "한준호 논란",
-      "volumeLabel": "20000+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '“임명 땐 李지지율 ‘2’자 추락”… 범여권, 한준호 사퇴 목소리 커져' (조선일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "“임명 땐 李지지율 ‘2’자 추락”… 범여권, 한준호 사퇴 목소리 커져",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/politics/blue_house/2026/12/12/2UVED6KCYRCDNKMHYVSRCKCIMU/"
-        },
-        {
-          "title": "조희대 탄핵·한준호 후폭풍...요동치는 정국",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0101_202612121230314858"
-        },
-        {
-          "title": "\"한준호 더 엄호하지 마시길\"…박지원이 받은 문자 내용이",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12332600"
-        }
-      ]
-    },
-    {
-      "id": "광주-대-서울e",
-      "rank": 2,
-      "keyword": "광주 대 서울e",
-      "volumeLabel": "2000+",
+      "keyword": "김상식",
+      "volumeLabel": "200+",
       "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '1부 막차 티켓 잡아라…광주-서울E ’단두대 매치’ 승자는?' (연합뉴스TV) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '김상식 감독, 베트남과 동행 이어간다... 재계약 기본 합의 공식 발표, 계약 체결 행사도 예정' (머니투데이) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "1부 막차 티켓 잡아라…광주-서울E ’단두대 매치’ 승자는?",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261211201806nuL"
-        },
-        {
-          "title": "3전4기 첫 승격 도전 이랜드, 오늘 운명의 일전",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Sports/article/all/20261211/135187309/2"
-        },
-        {
-          "title": "'2026 K리그 마지막 혈전' 광주의 생존이냐, 서울E의 창단 첫 승격이냐…운명의 '창과 방패' 맞대결[오!쎈 프리뷰]",
+          "title": "김상식 감독, 베트남과 동행 이어간다... 재계약 기본 합의 공식 발표, 계약 체결 행사도 예정",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/12/202612111427774696O"
+          "url": "https://www.mt.co.kr/sports/2026/12/12/2026121211203631008"
+        },
+        {
+          "title": "김상식 감독, 베트남 대표팀과 동행 이어간다…“베트남 축구협회와 기본적 합의 도달”",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/sports/article/all/20261211/135187134/1"
+        },
+        {
+          "title": "김상식 감독, 베트남 축구대표팀과 동행 이어간다…재계약 합의",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/sports/overseas-soccer/6384547"
         }
       ]
     },
     {
-      "id": "신인감독-김연경-2",
+      "id": "박상원",
+      "rank": 2,
+      "keyword": "박상원",
+      "volumeLabel": "200+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '한화, 투수 박상원과 4년 총액 27억 원 계약' (KBS 뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "한화, 투수 박상원과 4년 총액 27억 원 계약",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8736832"
+        },
+        {
+          "title": "이글스 새 역사까지 딱 18개… \"기록 하나씩 경신하겠다\" 27억 잔류 계약, 목표도 확실하다",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/12/GJTGINRZHEYGEYJUG4ZDSMBRMQ/"
+        },
+        {
+          "title": "프로야구 한화, FA 투수 박상원과 최대 4년 27억원에 계약",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261211151200007"
+        }
+      ]
+    },
+    {
+      "id": "기소",
       "rank": 3,
-      "keyword": "신인감독 김연경 2",
-      "volumeLabel": "2000+",
+      "keyword": "기소",
+      "volumeLabel": "200+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 ''신인감독 김연경2' 단체 기합 무슨 일…다음 상대는 대학부 강팀' (이데일리) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 ''자금추적 전문가' 영입 조작기소특검…'대북송금' 뿌리 흔드나' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "'신인감독 김연경2' 단체 기합 무슨 일…다음 상대는 대학부 강팀",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01902406645677864&mediaCodeNo=257"
+          "title": "'자금추적 전문가' 영입 조작기소특검…'대북송금' 뿌리 흔드나",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261212044100004"
         },
         {
-          "title": "[MBC예능결산] 시청률·화제성·작품성…'신인감독 김연경2'에 다 있다",
-          "source": "iMBC 연예",
-          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/527741"
+          "title": "정점식 \"조작기소 특검, 수사관 모집…'탈옥특검' 협조하면 법적 책임 질 것\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261212_0003906303"
         },
         {
-          "title": "'신인감독' 김연경, 역대급 분노 폭발…원더독스 단체 기합까지 '무슨 일'",
+          "title": "정점식, 중수청·공소청 겨냥 \"탈옥특검 협조하면 쿠데타 공범\"",
           "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/broadcast-tv/6384672"
+          "url": "https://www.news1.kr/politics/assembly/6384684"
         }
       ]
     },
     {
-      "id": "창원-lg-대-울산-현대모비스",
+      "id": "중대범죄수사청",
       "rank": 4,
-      "keyword": "창원 lg 대 울산 현대모비스",
-      "volumeLabel": "200+",
+      "keyword": "중대범죄수사청",
+      "volumeLabel": "100+",
       "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[AI프리뷰] 12일 KBL 창원 LG-울산 현대모비스전, 마레이 vs 돌아온 베즐리' (뉴스핌) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '중수청 차장 회의 개최…책임수사제 확립 방안 등 논의' (머니투데이) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "[AI프리뷰] 12일 KBL 창원 LG-울산 현대모비스전, 마레이 vs 돌아온 베즐리",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261211000795"
+          "title": "중수청 차장 회의 개최…책임수사제 확립 방안 등 논의",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/society/2026/12/11/2026121119060728120"
         },
         {
-          "title": "[AI프리뷰] 12일 KBL 창원 LG-울산 현대모비스전, 마레이 vs 돌아온 베즐리",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261211000795"
+          "title": "김지용 중수청장 \"팀장, 뒷짐 지고 있지 마라\"…책임수사제 '핀셋 주문'(종합)",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/society/court-prosecution/6384587"
         },
         {
-          "title": "[KBL 2라운드 리뷰] 집으로 돌아온 LG, 연승은 아직",
-          "source": "바스켓코리아",
-          "url": "https://m.basketkorea.com/news/newsview.php?ncode=1065621344322322"
+          "title": "중수청, 팀 단위 수사·성과제 검토…책임수사제 본격화",
+          "source": "아주경제",
+          "url": "https://www.ajunews.com/view/20261211195730756"
         }
       ]
     },
     {
-      "id": "안양-정관장-대-고양-소노",
+      "id": "málaga-cf-vs-fc-barcelona-standings",
       "rank": 5,
-      "keyword": "안양 정관장 대 고양 소노",
+      "keyword": "málaga cf vs fc barcelona standings",
       "volumeLabel": "200+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 'Malaga vs Barcelona Confirmed Lineups' (WhoScored.com) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "Malaga vs Barcelona Confirmed Lineups",
+          "source": "WhoScored.com",
+          "url": "https://www.whoscored.com/news/fqrCzJ9ceUuqXKZECs-DdA/show/cng112-20261212-malaga-vs-barcelona-confirmed-lineup-1797093665"
+        },
+        {
+          "title": "Licensable picture: Malaga CF v FC Barcelona - LaLiga EA Sports 2026/27",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/malaga-cf-v-fc-barcelona-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMENCSjBCUQ"
+        },
+        {
+          "title": "Fermín López scores twice at La Rosaleda before halftime",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/en/news/fermin-lopez-scores-twice-at-la-rosaleda-before-halftime-060cc3"
+        }
+      ]
+    },
+    {
+      "id": "티비",
+      "rank": 6,
+      "keyword": "티비",
+      "volumeLabel": "100+",
       "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '2026 College Football Playoff and bowl game schedule: When and where to…' (ESPN) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "2026 College Football Playoff and bowl game schedule: When and where to watch",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games"
+        },
+        {
+          "title": "2026-27 College football bowl schedule, odds, picks: Best bets for every bowl game",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-picks-best-bets-for-every-bowl-game-151106582.html"
+        },
+        {
+          "title": "College football bowl games: Schedule, TV channels for Dec. 12",
+          "source": "FBSchedules.com",
+          "url": "https://fbschedules.com/college-football-bowl-games-schedule-tv-channels-for-dec-12/"
+        }
+      ]
+    },
+    {
+      "id": "조선소",
+      "rank": 7,
+      "keyword": "조선소",
+      "volumeLabel": "100+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '군산시, 해상풍력 전주기 산업생태계 구축 박차' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "군산시, 해상풍력 전주기 산업생태계 구축 박차",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/RPR20261210003000353"
+        },
+        {
+          "title": "내년 터빈공장 착공…군산시, 해상풍력 산업생태계 구축 박차",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1214820"
+        },
+        {
+          "title": "군산, 터빈 생산부터 유지보수까지 '해상풍력 거점' 도약",
+          "source": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026121011294509471"
+        }
+      ]
+    },
+    {
+      "id": "다시보기",
+      "rank": 8,
+      "keyword": "다시보기",
+      "volumeLabel": "100+",
+      "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
       "summary": "Google Trends에서 검색량이 빠르게 늘어난 검색어로 포착됐어요.",
@@ -129,142 +213,42 @@
       "newsSignals": []
     },
     {
-      "id": "김우빈",
-      "rank": 6,
-      "keyword": "김우빈",
-      "volumeLabel": "200+",
-      "startedLabel": "1시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '‘신민아♥’ 김우빈, 쏟아지는 미담..“23명 후배들, 밥 사주고 고민 상담” (혜리)' (조선일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "‘신민아♥’ 김우빈, 쏟아지는 미담..“23명 후배들, 밥 사주고 고민 상담” (혜리)",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GVSDAZRXMRTGENDBMQ3TOMZSGQ/"
-        },
-        {
-          "title": "'기프트' 김우빈, 올블랙 카리스마...파격적인 덕천고 리빌딩 선언",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/12/2026121208377289412"
-        },
-        {
-          "title": "주목공포증 고백한 김우빈 \"팬미팅 해도 시구는 못해\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261211_0003906136"
-        }
-      ]
-    },
-    {
-      "id": "로베르토-마르티네스",
-      "rank": 7,
-      "keyword": "로베르토 마르티네스",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 ''임시 감독' 모레노에 굴욕당하더니, 거물급 데려온다... 카타르, 마르티네스 전격 영입 '임박'' (머니투데이) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "'임시 감독' 모레노에 굴욕당하더니, 거물급 데려온다... 카타르, 마르티네스 전격 영입 '임박'",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/11/2026121113462116840"
-        },
-        {
-          "title": "‘벨기에·포르투갈’ 이끈 마르티네스 감독, 카타르 사령탑으로? “구두 합의 완료. 곧 공식 발표”",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612111542003"
-        },
-        {
-          "title": "韓 68년 만의 '아시안컵 우승' 적신호 \"HERE WE GO\" 카타르까지 칼 갈았다!...벨기에 월드컵 3위·포르투갈 우승 이끈 마르티네스 선임 임박",
-          "source": "SPOTV NEWS",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024759"
-        }
-      ]
-    },
-    {
-      "id": "교보생명보험",
-      "rank": 8,
-      "keyword": "교보생명보험",
-      "volumeLabel": "100+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '교보생명, 교보증권서 브랜드 사용료 139억 받는다' (보험매일) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "교보생명, 교보증권서 브랜드 사용료 139억 받는다",
-          "source": "보험매일",
-          "url": "https://www.fins.co.kr/news/articleView.html?idxno=110931"
-        },
-        {
-          "title": "[11월 GA 생보사 실적 M/S] BNP카디프생명…영진에셋 선두 자리 지켜내, 톱3 비중 47.3% 집중",
-          "source": "보험저널",
-          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34360"
-        },
-        {
-          "title": "보험사 GA채널, 주도 상품 부재 매출 답보",
-          "source": "보험매일",
-          "url": "https://www.fins.co.kr/news/articleView.html?idxno=110825"
-        }
-      ]
-    },
-    {
-      "id": "부안경찰서",
+      "id": "천궁",
       "rank": 9,
-      "keyword": "부안경찰서",
+      "keyword": "천궁",
       "volumeLabel": "100+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '전북경찰, 수사 피의자와 '골프 의혹' 경찰관 감찰 조사' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "Google Trends에서 검색량이 빠르게 늘어난 검색어로 포착됐어요.",
       "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "전북경찰, 수사 피의자와 '골프 의혹' 경찰관 감찰 조사",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261211086600055"
-        },
-        {
-          "title": "수사받는 피의자와 해외 골프여행 의혹… 부안경찰서 경감 감찰",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/national/incident/2026/12/11/Q5C7JIT5X5HC7HZQSVJJYVQ7TI/"
-        },
-        {
-          "title": "경찰 간부, 피고소인과 골프여행?…전북경찰청 감찰 착수",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261211_0003905295"
-        }
-      ]
+      "newsSignals": []
     },
     {
-      "id": "대한민국의-국회의장",
+      "id": "premier-league",
       "rank": 10,
-      "keyword": "대한민국의 국회의장",
+      "keyword": "premier league",
       "volumeLabel": "100+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '김형오 전 국회의장, 조희대 탄핵소추에 개헌자문위원장 사직…“권력 독주에 명분 보탤 수 없다”' (경향신문) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 'Fulham 0-2 Brentford: Bees breeze back into Premier League top four' (BBC) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "김형오 전 국회의장, 조희대 탄핵소추에 개헌자문위원장 사직…“권력 독주에 명분 보탤 수 없다”",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612111048001"
+          "title": "Fulham 0-2 Brentford: Bees breeze back into Premier League top four",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cry861z31lp3t"
         },
         {
-          "title": "\"권력독주에 명분 보탤 수 없다\" 김형오 개헌자문위원장 사퇴",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/politics/assembly/2026/12/11/KJ54Z2HOYBGTZHMP2VSK4OGGZU/"
+          "title": "'We lost the game in the first 15 minutes' - Alvaro Arbeloa blasts Fulham for conceding 'very, very easy' goals and rueing missed chances in Brentford derby defeat",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en-om/news/alvaro-arbeloa-slams-fulham-after-brentford-defeat/bltc9e63d2a44a4569c"
         },
         {
-          "title": "김형오, '조희대 탄핵'에 국회의장 직속 개헌자문위 공동위원장직 사직",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449151"
+          "title": "Igor Thiago avoids punishment for pushing opponent as Brentford beat Fulham",
+          "source": "www.essexcountynews.co.uk",
+          "url": "https://www.essexcountynews.co.uk/sport/national/26813389.igor-thiago-avoids-punishment-pushing-opponent-brentford-beat-fulham/"
         }
       ]
     }
