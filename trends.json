@@ -1,286 +1,270 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2026-12-11T12:15:13.542Z",
+  "updatedAt": "2026-12-12T06:03:45.145Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "박시후",
+      "id": "한준호-논란",
       "rank": 1,
-      "keyword": "박시후",
+      "keyword": "한준호 논란",
       "volumeLabel": "20000+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '프로야구 삼성, 구자욱 보상 선수로 좌완 박시후 지명' (KBS 뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "프로야구 삼성, 구자욱 보상 선수로 좌완 박시후 지명",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8736724"
-        },
-        {
-          "title": "삼성 라이온즈, 구자욱 FA 이적 대가로 박시후 영입…10억 원도 확보",
-          "source": "제민일보",
-          "url": ""
-        },
-        {
-          "title": "SSG 사원증 건 구자욱...\"직접 보여드리고 싶다\" [자막뉴스]",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0134_202612110859040138"
-        }
-      ]
-    },
-    {
-      "id": "문성고",
-      "rank": 2,
-      "keyword": "문성고",
-      "volumeLabel": "10000+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '올해 수능만점자 최초 공개…“친구들이 증인, 검증 자리도 적극 임할 것”' (매일경제) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "올해 수능만점자 최초 공개…“친구들이 증인, 검증 자리도 적극 임할 것”",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12231844"
-        },
-        {
-          "title": "수능 성적표 배부…얼굴공개 만점자 \"AI 불신 없애고 싶어\"",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261211201506F8Z"
-        },
-        {
-          "title": "국어·수학 '적정 변별력'...만점자 4명 신상공개 안 해",
-          "source": "YTN 사이언스",
-          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612111100307056"
-        }
-      ]
-    },
-    {
-      "id": "서울-sk-대-부산-kcc",
-      "rank": 3,
-      "keyword": "서울 sk 대 부산 kcc",
-      "volumeLabel": "2000+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[포토] 고찬유 '킹 파워 만만치 않아'' (머니투데이) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "[포토] 고찬유 '킹 파워 만만치 않아'",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/11/2026121119464826686"
-        },
-        {
-          "title": "[포토] 김동현 '오늘은 에어 동현'",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/11/2026121119094372556"
-        },
-        {
-          "title": "[포토] 안영준, 가볍게 레이업",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/11/2026121120154083580"
-        }
-      ]
-    },
-    {
-      "id": "삼성-갤럭시-폴드",
-      "rank": 4,
-      "keyword": "삼성 갤럭시 폴드",
-      "volumeLabel": "1000+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '\"갤럭시Z폴드9, 더 얇아지고 배터리 용량은 늘어난다\"' (지디넷코리아) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "\"갤럭시Z폴드9, 더 얇아지고 배터리 용량은 늘어난다\"",
-          "source": "지디넷코리아",
-          "url": "https://zdnet.co.kr/view/?no=20261211130020"
-        },
-        {
-          "title": "'갤럭시Z 폴드9·플립9' 카메라 사양 유출…전작 그대로 유지하나",
-          "source": "케이벤치",
-          "url": "https://kbench.com/?q=node/284052"
-        },
-        {
-          "title": "삼성전자, 내년 스마트폰 출하 목표 2억3000만대⋯프리미엄 제품으로 승부본다",
-          "source": "엠투데이",
-          "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602916"
-        }
-      ]
-    },
-    {
-      "id": "강호동",
-      "rank": 5,
-      "keyword": "강호동",
-      "volumeLabel": "500+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '강호동 폭로 나왔다, “‘1박2일’ 때 이승기 유독 편애” (아형)' (스포츠동아) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '“임명 땐 李지지율 ‘2’자 추락”… 범여권, 한준호 사퇴 목소리 커져' (조선일보) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "강호동 폭로 나왔다, “‘1박2일’ 때 이승기 유독 편애” (아형)",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/ent/article/all/20261211/135183627/1"
-        },
-        {
-          "title": "이승기, 강호동과 여전히 가까웠다…이수근 \"유독 편애해\" [아는형님]",
-          "source": "마이데일리",
-          "url": "https://mydaily.co.kr/page/view/2026121108463778816"
-        },
-        {
-          "title": "강호동, '1박2일' 때 이승기만 술자리 회식 안 부른 이유..\"유독 편애\"",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261210155806775"
-        }
-      ]
-    },
-    {
-      "id": "박상원",
-      "rank": 6,
-      "keyword": "박상원",
-      "volumeLabel": "500+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '프로야구 한화, 투수 박상원과 2+2년 최대 27억 원 FA 계약' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "프로야구 한화, 투수 박상원과 2+2년 최대 27억 원 FA 계약",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/sports/article/6872781_36946.html"
-        },
-        {
-          "title": "박상원, 한화 이글스 잔류 확정…4년 최대 27억원 FA 계약 체결",
-          "source": "제민일보",
-          "url": ""
-        },
-        {
-          "title": "[공식발표] 한화 류지현호 1호 FA 계약 떴다! 박상원 2+2년 27억에 잔류 확정 \"이글스 불펜 기록 경신하고파\"",
+          "title": "“임명 땐 李지지율 ‘2’자 추락”… 범여권, 한준호 사퇴 목소리 커져",
           "source": "조선일보",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/11/GEZTANRRHBSWINJRMRSDEMDEGQ/"
-        }
-      ]
-    },
-    {
-      "id": "천천히-강렬하게",
-      "rank": 7,
-      "keyword": "천천히 강렬하게",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '이번 주 넷플릭스 뭐 보지?' (톱클래스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "이번 주 넷플릭스 뭐 보지?",
-          "source": "톱클래스",
-          "url": "https://topclass.chosun.com/news/articleView.html?idxno=37178"
+          "url": "https://www.chosun.com/politics/blue_house/2026/12/12/2UVED6KCYRCDNKMHYVSRCKCIMU/"
         },
         {
-          "title": "[Y현장] 송혜교·공유, '천천히 강렬하게'로 첫 호흡 소감…\"활기찬 시간이었다\"",
+          "title": "조희대 탄핵·한준호 후폭풍...요동치는 정국",
           "source": "YTN",
-          "url": "https://www.ytn.co.kr/_sn/0117_202612031139174673"
+          "url": "https://www.ytn.co.kr/_ln/0101_202612121230314858"
         },
         {
-          "title": "\"노출 NO\"..'천천히 강렬하게' 송혜교·공유, 아역 분량도 청불 판정 '어떻길래' [공식입장]",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261210224728002"
+          "title": "\"한준호 더 엄호하지 마시길\"…박지원이 받은 문자 내용이",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12332600"
         }
       ]
     },
     {
-      "id": "birkenstock",
-      "rank": 8,
-      "keyword": "birkenstock",
-      "volumeLabel": "200+",
-      "startedLabel": "3시간 전",
+      "id": "광주-대-서울e",
+      "rank": 2,
+      "keyword": "광주 대 서울e",
+      "volumeLabel": "2000+",
+      "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 'Birkenstock Shares Plunge 23% on Boston Clog Oversupply' (Seoul Economic Daily) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '1부 막차 티켓 잡아라…광주-서울E ’단두대 매치’ 승자는?' (연합뉴스TV) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "Birkenstock Shares Plunge 23% on Boston Clog Oversupply",
-          "source": "Seoul Economic Daily",
-          "url": "https://en.sedaily.com/market/2026/12/11/birkenstock-shares-plunge-23-percent-on-boston-clog"
+          "title": "1부 막차 티켓 잡아라…광주-서울E ’단두대 매치’ 승자는?",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261211201806nuL"
         },
         {
-          "title": "Telsey cuts Birkenstock stock price target to $35 on US reset concerns",
-          "source": "Investing.com",
-          "url": "https://www.investing.com/news/analyst-ratings/telsey-cuts-birkenstock-stock-price-target-to-35-on-us-reset-concerns-93CH-5081713"
-        },
-        {
-          "title": "EX-99.1",
-          "source": "SEC.gov",
-          "url": "https://www.sec.gov/Archives/edgar/data/1977102/000119312526492602/birk-ex99_1.htm"
-        }
-      ]
-    },
-    {
-      "id": "kbl",
-      "rank": 9,
-      "keyword": "kbl",
-      "volumeLabel": "100+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[Photo] Seoul SK, KCC Meet in 2026-27 KBL Game at Jamsil Student Gymnas…' (스타뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "[Photo] Seoul SK, KCC Meet in 2026-27 KBL Game at Jamsil Student Gymnasium",
-          "source": "스타뉴스",
-          "url": "https://www.starnewskorea.com/en/sports/2026/12/11/2026121119510696270"
-        },
-        {
-          "title": "[Photo] SK Cheerleader Park Ki-ryang Rallies Fans at KCC Match in Seoul",
-          "source": "스타뉴스",
-          "url": "https://www.starnewskorea.com/en/sports/2026/12/11/2026121119494826414"
-        },
-        {
-          "title": "[Photo] Busan KCC's Sean Long Goes Up for 3-Pointer Against Seoul SK",
-          "source": "스타뉴스",
-          "url": "https://www.starnewskorea.com/en/sports/2026/12/11/2026121119133690182"
-        }
-      ]
-    },
-    {
-      "id": "차승원",
-      "rank": 10,
-      "keyword": "차승원",
-      "volumeLabel": "100+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '‘집밥 마스터’ 차승원, 밥차 오픈런 사태…엔믹스도 다녀갔다' (동아일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "‘집밥 마스터’ 차승원, 밥차 오픈런 사태…엔믹스도 다녀갔다",
+          "title": "3전4기 첫 승격 도전 이랜드, 오늘 운명의 일전",
           "source": "동아일보",
-          "url": "https://www.donga.com/news/Entertainment/article/all/20261211/135182756/1"
+          "url": "https://www.donga.com/news/Sports/article/all/20261211/135187309/2"
         },
         {
-          "title": "'제베원' 성한빈, 뮤뱅 의상으로 닭곰탕 밥차 출동…일손까지 자처",
+          "title": "'2026 K리그 마지막 혈전' 광주의 생존이냐, 서울E의 창단 첫 승격이냐…운명의 '창과 방패' 맞대결[오!쎈 프리뷰]",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/11/2026121102373654302"
+          "url": "https://www.mt.co.kr/sports/2026/12/12/202612111427774696O"
+        }
+      ]
+    },
+    {
+      "id": "신인감독-김연경-2",
+      "rank": 3,
+      "keyword": "신인감독 김연경 2",
+      "volumeLabel": "2000+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 ''신인감독 김연경2' 단체 기합 무슨 일…다음 상대는 대학부 강팀' (이데일리) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "'신인감독 김연경2' 단체 기합 무슨 일…다음 상대는 대학부 강팀",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01902406645677864&mediaCodeNo=257"
         },
         {
-          "title": "차승원, 세상 떠난 장모 향한 그리움 \"이제 김치 못 먹어\"",
+          "title": "[MBC예능결산] 시청률·화제성·작품성…'신인감독 김연경2'에 다 있다",
+          "source": "iMBC 연예",
+          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/527741"
+        },
+        {
+          "title": "'신인감독' 김연경, 역대급 분노 폭발…원더독스 단체 기합까지 '무슨 일'",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/entertain/broadcast-tv/6384672"
+        }
+      ]
+    },
+    {
+      "id": "창원-lg-대-울산-현대모비스",
+      "rank": 4,
+      "keyword": "창원 lg 대 울산 현대모비스",
+      "volumeLabel": "200+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '[AI프리뷰] 12일 KBL 창원 LG-울산 현대모비스전, 마레이 vs 돌아온 베즐리' (뉴스핌) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "[AI프리뷰] 12일 KBL 창원 LG-울산 현대모비스전, 마레이 vs 돌아온 베즐리",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261211000795"
+        },
+        {
+          "title": "[AI프리뷰] 12일 KBL 창원 LG-울산 현대모비스전, 마레이 vs 돌아온 베즐리",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261211000795"
+        },
+        {
+          "title": "[KBL 2라운드 리뷰] 집으로 돌아온 LG, 연승은 아직",
+          "source": "바스켓코리아",
+          "url": "https://m.basketkorea.com/news/newsview.php?ncode=1065621344322322"
+        }
+      ]
+    },
+    {
+      "id": "안양-정관장-대-고양-소노",
+      "rank": 5,
+      "keyword": "안양 정관장 대 고양 소노",
+      "volumeLabel": "200+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "Google Trends에서 검색량이 빠르게 늘어난 검색어로 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": []
+    },
+    {
+      "id": "김우빈",
+      "rank": 6,
+      "keyword": "김우빈",
+      "volumeLabel": "200+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '‘신민아♥’ 김우빈, 쏟아지는 미담..“23명 후배들, 밥 사주고 고민 상담” (혜리)' (조선일보) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "‘신민아♥’ 김우빈, 쏟아지는 미담..“23명 후배들, 밥 사주고 고민 상담” (혜리)",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GVSDAZRXMRTGENDBMQ3TOMZSGQ/"
+        },
+        {
+          "title": "'기프트' 김우빈, 올블랙 카리스마...파격적인 덕천고 리빌딩 선언",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/12/2026121208377289412"
+        },
+        {
+          "title": "주목공포증 고백한 김우빈 \"팬미팅 해도 시구는 못해\"",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261211_0003905007"
+          "url": "https://www.newsis.com/view/NISX20261211_0003906136"
+        }
+      ]
+    },
+    {
+      "id": "로베르토-마르티네스",
+      "rank": 7,
+      "keyword": "로베르토 마르티네스",
+      "volumeLabel": "200+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 ''임시 감독' 모레노에 굴욕당하더니, 거물급 데려온다... 카타르, 마르티네스 전격 영입 '임박'' (머니투데이) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "'임시 감독' 모레노에 굴욕당하더니, 거물급 데려온다... 카타르, 마르티네스 전격 영입 '임박'",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/11/2026121113462116840"
+        },
+        {
+          "title": "‘벨기에·포르투갈’ 이끈 마르티네스 감독, 카타르 사령탑으로? “구두 합의 완료. 곧 공식 발표”",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612111542003"
+        },
+        {
+          "title": "韓 68년 만의 '아시안컵 우승' 적신호 \"HERE WE GO\" 카타르까지 칼 갈았다!...벨기에 월드컵 3위·포르투갈 우승 이끈 마르티네스 선임 임박",
+          "source": "SPOTV NEWS",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024759"
+        }
+      ]
+    },
+    {
+      "id": "교보생명보험",
+      "rank": 8,
+      "keyword": "교보생명보험",
+      "volumeLabel": "100+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '교보생명, 교보증권서 브랜드 사용료 139억 받는다' (보험매일) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "교보생명, 교보증권서 브랜드 사용료 139억 받는다",
+          "source": "보험매일",
+          "url": "https://www.fins.co.kr/news/articleView.html?idxno=110931"
+        },
+        {
+          "title": "[11월 GA 생보사 실적 M/S] BNP카디프생명…영진에셋 선두 자리 지켜내, 톱3 비중 47.3% 집중",
+          "source": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34360"
+        },
+        {
+          "title": "보험사 GA채널, 주도 상품 부재 매출 답보",
+          "source": "보험매일",
+          "url": "https://www.fins.co.kr/news/articleView.html?idxno=110825"
+        }
+      ]
+    },
+    {
+      "id": "부안경찰서",
+      "rank": 9,
+      "keyword": "부안경찰서",
+      "volumeLabel": "100+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '전북경찰, 수사 피의자와 '골프 의혹' 경찰관 감찰 조사' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "전북경찰, 수사 피의자와 '골프 의혹' 경찰관 감찰 조사",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261211086600055"
+        },
+        {
+          "title": "수사받는 피의자와 해외 골프여행 의혹… 부안경찰서 경감 감찰",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/incident/2026/12/11/Q5C7JIT5X5HC7HZQSVJJYVQ7TI/"
+        },
+        {
+          "title": "경찰 간부, 피고소인과 골프여행?…전북경찰청 감찰 착수",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261211_0003905295"
+        }
+      ]
+    },
+    {
+      "id": "대한민국의-국회의장",
+      "rank": 10,
+      "keyword": "대한민국의 국회의장",
+      "volumeLabel": "100+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '김형오 전 국회의장, 조희대 탄핵소추에 개헌자문위원장 사직…“권력 독주에 명분 보탤 수 없다”' (경향신문) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "김형오 전 국회의장, 조희대 탄핵소추에 개헌자문위원장 사직…“권력 독주에 명분 보탤 수 없다”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612111048001"
+        },
+        {
+          "title": "\"권력독주에 명분 보탤 수 없다\" 김형오 개헌자문위원장 사퇴",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/11/KJ54Z2HOYBGTZHMP2VSK4OGGZU/"
+        },
+        {
+          "title": "김형오, '조희대 탄핵'에 국회의장 직속 개헌자문위 공동위원장직 사직",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449151"
         }
       ]
     }
