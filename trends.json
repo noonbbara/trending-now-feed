@@ -1,286 +1,286 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2026-12-14T17:11:08.973Z",
+  "updatedAt": "2026-12-15T13:26:53.999Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "뉴스",
+      "id": "내일-날씨",
       "rank": 1,
-      "keyword": "뉴스",
-      "volumeLabel": "2000+",
-      "startedLabel": "4시간 전",
+      "keyword": "내일 날씨",
+      "volumeLabel": "200000+",
+      "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '부산시, 관행 깬 적극행정 공무원 발굴…\"인사상 특전 부여\"' (국제뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '[날씨] 하늘 흐리고 곳곳 비·눈…내일 전국 비, 내륙 눈' (연합뉴스TV) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "부산시, 관행 깬 적극행정 공무원 발굴…\"인사상 특전 부여\"",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3781225"
+          "title": "[날씨] 하늘 흐리고 곳곳 비·눈…내일 전국 비, 내륙 눈",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215145454q6h"
         },
         {
-          "title": "양산시 혁신 우수사례 대회 '양산시보건소 3관왕'",
-          "source": "양산뉴스파크",
-          "url": ""
+          "title": "강원 산간 적설 1.5m...고립에 시설물 붕괴 위험",
+          "source": "YTN 사이언스",
+          "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612151603368407"
         },
         {
-          "title": "[울산소식]시설공단, 적극행정 우수사례 5건 선정 등",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261209_0003902238"
+          "title": "동해안 다시 폭설…이번 주도 잦은 눈비",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8738723"
         }
       ]
     },
     {
-      "id": "기예르모-에레디-아",
+      "id": "weather-tomorrow",
       "rank": 2,
-      "keyword": "기예르모 에레디 아",
-      "volumeLabel": "1000+",
-      "startedLabel": "3시간 전",
+      "keyword": "weather tomorrow",
+      "volumeLabel": "5000+",
+      "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 'SSG와 4년 동행 마친 에레디아 \"함께한 모든 시간에 감사\"' (뉴시스) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 'News flash: First flurries of the season' (Evanston RoundTable) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "SSG와 4년 동행 마친 에레디아 \"함께한 모든 시간에 감사\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261214_0003907152"
+          "title": "News flash: First flurries of the season",
+          "source": "Evanston RoundTable",
+          "url": "https://evanstonroundtable.com/2026/12/14/news-flash-first-flurries-of-the-season/"
         },
         {
-          "title": "\"여러분 모두 마음속에 간직하겠다\"… '타격왕·4년 연속 수비상' 에레디아, SSG·KBO 팬들에 눈물의 작별 인사",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612140954391863"
+          "title": "NW Indiana businesses that rely on snow navigate warm temperatures",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/chicago/video/nw-indiana-businesses-that-rely-on-snow-navigate-warm-temperatures/"
         },
         {
-          "title": "KBO 타격왕에 4년 연속 수비상 수상하고도 韓 떠나야 한다…\"여러분 모두를 항상 마음 속에 간직하겠다\"",
-          "source": "SPOTV NEWS",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025194"
+          "title": "Second week of mild December weather for Chicagoland, but winter realness coming soon | WGN Weekly Climate Report | 13 December 2026",
+          "source": "WGN-TV",
+          "url": "https://wgntv.com/news/second-week-of-mild-december-weather-for-chicagoland-but-winter-realness-coming-soon-wgn-weekly-climate-report-13-december-2026/"
         }
       ]
     },
     {
-      "id": "우리들의-발라드2",
+      "id": "유럽",
       "rank": 3,
-      "keyword": "우리들의 발라드2",
-      "volumeLabel": "500+",
-      "startedLabel": "4시간 전",
+      "keyword": "유럽",
+      "volumeLabel": "2000+",
+      "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '우리들의 발라드 2 : ♥[EVENT]콘서트 초대' (programs.sbs.co.kr) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '유로화 새 지폐에 유럽 토종새·강 실린다…신규 도안 선정' (KBS 뉴스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "우리들의 발라드 2 : ♥[EVENT]콘서트 초대",
-          "source": "programs.sbs.co.kr",
-          "url": "https://programs.sbs.co.kr/enter/theballad2/form/91217"
+          "title": "유로화 새 지폐에 유럽 토종새·강 실린다…신규 도안 선정",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8739589"
         },
         {
-          "title": "'정평♥' 문근영, 어쩌다 '생방송' 불참했나...알고보니 '코로나 확진' ('우발라2')",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/15/GI3GIZRSGUZTGNDGGMZDAOBQGM/"
+          "title": "\"이것이 새로운 디자인의 유로화 지폐\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISI20261215_0002320053"
         },
         {
-          "title": "‘우리들의 발라드 시즌2’ 결승 우승 투표 1위 김소연·2위 박진서",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3781899"
+          "title": "위인 대신 새…새로운 유로화 지폐 공개",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20127091"
         }
       ]
     },
     {
-      "id": "군대",
+      "id": "thời-tiết-ngày-mai",
       "rank": 4,
-      "keyword": "군대",
-      "volumeLabel": "500+",
-      "startedLabel": "4시간 전",
+      "keyword": "thời tiết ngày mai",
+      "volumeLabel": "2000+",
+      "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '여군 상관 보며 “유격의 묘미”…신체 품평한 병사 벌금 200만원' (경기일보) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 'Diện áo dài chụp ảnh dưới trời mưa lạnh ở Hà Nội' (Znews) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "여군 상관 보며 “유격의 묘미”…신체 품평한 병사 벌금 200만원",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261212580024"
+          "title": "Diện áo dài chụp ảnh dưới trời mưa lạnh ở Hà Nội",
+          "source": "Znews",
+          "url": "https://znews.vn/dien-ao-dai-chup-anh-duoi-troi-mua-lanh-o-ha-noi-post1703539.html"
         },
         {
-          "title": "“여군이 군대의 묘미”…여군 상관 모욕 20대 무죄→유죄",
-          "source": "www.dt.co.kr",
-          "url": "https://www.dt.co.kr/article/12100225"
+          "title": "Thời tiết Tuyên Quang ngày 16/12/2026",
+          "source": "Báo và Phát thanh, truyền hình Tuyên Quang",
+          "url": "https://baotuyenquang.com.vn/thoi-tiet-tuyen-quang-ngay-16-12-2026"
         },
         {
-          "title": "\"여군 숙소 훔쳐보러 가자\" 성적 발언 일삼은 20대, 항소심서 유죄",
-          "source": "한국일보",
-          "url": "https://www.hankookilbo.com/news/article/A2026121311190004069"
+          "title": "Dự báo thời tiết đêm hôm nay và ngày mai (16/11): Đông Bắc Bộ trời rét, mưa rào rải rác, vùng núi rét đậm; TP. Hồ Chí Minh nắng nóng cục bộ",
+          "source": "Báo Thế giới và Việt Nam",
+          "url": "https://baoquocte.vn/du-bao-thoi-tiet-dem-hom-nay-va-ngay-mai-16-11-dong-bac-bo-troi-ret-mua-rao-rai-rac-vung-nui-ret-dam-tp-ho-chi-minh-nang-nong-cuc-bo-481885.html"
         }
       ]
     },
     {
-      "id": "여주시",
+      "id": "강제-징수",
       "rank": 5,
-      "keyword": "여주시",
+      "keyword": "강제 징수",
+      "volumeLabel": "500+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '세탁 바구니에 현금 5000만원 은닉하고, 개문도 거부…국세청, 고액체납자 914명 집중 추적' (세계일보) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "세탁 바구니에 현금 5000만원 은닉하고, 개문도 거부…국세청, 고액체납자 914명 집중 추적",
+          "source": "세계일보",
+          "url": "https://www.segye.com/newsView/20261215507831"
+        },
+        {
+          "title": "빨래 더미 속 5천만 원 현금다발…고액체납자 914명 추적했더니",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739668"
+        },
+        {
+          "title": "[단독] 참깨왕, 체납 중에도 협회 만들어 광폭 행보‥유관기관은 '화환'",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000807_37004.html"
+        }
+      ]
+    },
+    {
+      "id": "cuaca-besok",
+      "rank": 6,
+      "keyword": "cuaca besok",
+      "volumeLabel": "500+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 'BMKG: Peringatan Dini Cuaca Jakarta dan Sekitarnya, 15 Desember 2026' (Dataloka.id) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "BMKG: Peringatan Dini Cuaca Jakarta dan Sekitarnya, 15 Desember 2026",
+          "source": "Dataloka.id",
+          "url": "https://dataloka.id/berita/21396/peringatan-dini-cuaca-jakarta-15-desember-2026/"
+        },
+        {
+          "title": "Waspada! Hujan Disertai Petir dan Angin Kencang Berpotensi Melanda Jabodetabek Hari Ini",
+          "source": "JPNN.com",
+          "url": "https://jabar.jpnn.com/jabar-terkini/34890/waspada-hujan-disertai-petir-dan-angin-kencang-berpotensi-melanda-jabodetabek-hari-ini"
+        },
+        {
+          "title": "Prakiraan Cuaca di Bogor Hari Ini, BMKG Keluarkan Peringatan Dini Cuaca Ekstrem",
+          "source": "Radar Bogor",
+          "url": "https://radarbogor.jawapos.com/bogor/2612150007/prakiraan-cuaca-di-bogor-hari-ini-bmkg-keluarkan-peringatan-dini-cuaca-ekstrem"
+        }
+      ]
+    },
+    {
+      "id": "xsmb",
+      "rank": 7,
+      "keyword": "xsmb",
+      "volumeLabel": "500+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 'kết quả xổ số hôm nay miền bắc - Ứng dụng trên Google Play' (HueNgayNay) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "kết quả xổ số hôm nay miền bắc - Ứng dụng trên Google Play",
+          "source": "HueNgayNay",
+          "url": "https://huengaynay.vn/diemdanh-20261215/ket-qua-xo-so-hom-nay-mien-bac/"
+        },
+        {
+          "title": "XSMB 15/12 - Kết quả xổ số miền Bắc hôm nay 15/12/2026",
+          "source": "CafeF",
+          "url": "https://cafef.vn/xsmb-15-12-ket-qua-xo-so-mien-bac-hom-nay-15-12-2026-188261215174037514.chn"
+        },
+        {
+          "title": "XSMN 15/12 - Kết quả xổ số miền Nam ngày 15/12",
+          "source": "Báo Giáo dục và Thời đại Online",
+          "url": "https://giaoducthoidai.vn/xsmn-1512-ket-qua-xo-so-mien-nam-ngay-1512-post802840.html"
+        }
+      ]
+    },
+    {
+      "id": "장유빈",
+      "rank": 8,
+      "keyword": "장유빈",
       "volumeLabel": "200+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '여주시 흥천면 문장2리,' (하나로신문/일보) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '골프존 차이나 오픈, PGA 임성재·LPGA 황유민·KPGA 장유빈 등 출전' (브릿지경제) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "여주시 흥천면 문장2리,",
-          "source": "하나로신문/일보",
-          "url": "https://hnrsm.com/news/view.php?no=183953"
+          "title": "골프존 차이나 오픈, PGA 임성재·LPGA 황유민·KPGA 장유빈 등 출전",
+          "source": "브릿지경제",
+          "url": "https://m.viva100.com/article/20261214501325"
         },
         {
-          "title": "여주시 흥천면 문장2리, 진입도로 확포장공사 개통식 열려",
-          "source": "웹이코노미",
-          "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2415162"
+          "title": "임성재, 스크린골프 대회에 뜬다…'골프존 차이나 오픈' 출격",
+          "source": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026121511034645616"
         },
         {
-          "title": "여주시, 흥천면 문장2리 숙원사업 해결, 진입도로 개통",
-          "source": "경기도민일보 미디어",
-          "url": "https://www.kgdm.co.kr/news/articleView.html?idxno=2020305"
+          "title": "임성재·황유민·장유빈 출전하는 ‘총상금 40억원’ 실내 골프 대회 열린다…골프존 차이나 오픈 17일 개막",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612141446013"
         }
       ]
     },
     {
-      "id": "12-3-내란",
-      "rank": 6,
-      "keyword": "12 3 내란",
-      "volumeLabel": "200+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 ''언론사 단전·단수' 이상민 징역 9년 확정' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "'언론사 단전·단수' 이상민 징역 9년 확정",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nw2500/article/10000525_36989.html"
-        },
-        {
-          "title": "'12·3 내란' 첫 확정…'단전·단수' 이상민 징역 9년",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892756"
-        },
-        {
-          "title": "'12·3 계엄=내란' 첫 확정판결…尹 우두머리 재판 등 영향줄 듯",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261214088300004"
-        }
-      ]
-    },
-    {
-      "id": "kbs",
-      "rank": 7,
-      "keyword": "kbs",
-      "volumeLabel": "100+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'Shin Dong-yup, Sung Si-kyung and Twice's Nayeon Host KBS Entertainment …' (조선일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "Shin Dong-yup, Sung Si-kyung and Twice's Nayeon Host KBS Entertainment Awards",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/14/JPZOTMKG75AJRKRZDWEIXNDYCA/"
-        },
-        {
-          "title": "From Insooni to RESCENE, 2026 KBS Entertainment Awards to Feature Cross-Generational Celebratory Performances",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/en/broadcasting-service/12230770"
-        },
-        {
-          "title": "[Official] Shin Dong-yup, Sung Si-kyung, TWICE's Nayeon to Host KBS Awards 40th Anniversary Party",
-          "source": "스타뉴스",
-          "url": "https://www.starnewskorea.com/en/star/2026/12/14/2026121411424227856"
-        }
-      ]
-    },
-    {
-      "id": "알렉시스-디아즈",
-      "rank": 8,
-      "keyword": "알렉시스 디아즈",
-      "volumeLabel": "100+",
-      "startedLabel": "4시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '‘통산 75SV’ 올스타 출신 알렉시스 디아즈, 보스턴과 마이너 계약' (매일경제) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "‘통산 75SV’ 올스타 출신 알렉시스 디아즈, 보스턴과 마이너 계약",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/sports/12233255"
-        },
-        {
-          "title": "'ML 올스타' 선정됐던 다저스 911억 마무리 동생 대굴욕…콜업도 안 되더니, 급기야 마이너 계약이라니",
-          "source": "SPOTV NEWS",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025124"
-        },
-        {
-          "title": "보스턴, 알렉시스 디아즈와 마이너리그 계약…스프링캠프 초청권 포함 재기 도전",
-          "source": "데일리스포츠한국",
-          "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436676"
-        }
-      ]
-    },
-    {
-      "id": "조현아",
+      "id": "이마트-트레이더스",
       "rank": 9,
-      "keyword": "조현아",
+      "keyword": "이마트 트레이더스",
       "volumeLabel": "100+",
-      "startedLabel": "4시간 전",
+      "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '\"조현아 맞아?\" 위고비 요요 후 17㎏ 감량, 긴생머리까지 '청순'' (머니투데이) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '트레이더스 의정부점, 나흘간 10만명 방문…외부고객 비중 44%' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "\"조현아 맞아?\" 위고비 요요 후 17㎏ 감량, 긴생머리까지 '청순'",
+          "title": "트레이더스 의정부점, 나흘간 10만명 방문…외부고객 비중 44%",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261215112000030"
+        },
+        {
+          "title": "딸기 9톤·위스키 3300병 팔렸다…트레이더스 의정부점, 나흘간 10만명 발길",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/14/2026121410480845694"
+          "url": "https://www.mt.co.kr/living/2026/12/15/2026121515533667668"
         },
         {
-          "title": "조현아, 맞아?…17㎏ 감량 후 확 달라진 얼굴",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261214_0003907171"
-        },
-        {
-          "title": "'위고비 요요 극복' 조현아, 17kg 빼고 리즈 경신…긴 머리 휘날리며 '물오른 미모'",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/14/G42GEZRVGE4DCMTBMU2WINBQGA/"
+          "title": "트레이더스 거침없는 확장, 코스트코 텃밭까지 흔든다",
+          "source": "스트레이트뉴스",
+          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317769"
         }
       ]
     },
     {
-      "id": "경상북도교육청",
+      "id": "공유",
       "rank": 10,
-      "keyword": "경상북도교육청",
+      "keyword": "공유",
       "volumeLabel": "100+",
-      "startedLabel": "4시간 전",
+      "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '옹진군의회, 청렴·폭력 예방교육으로 의정 책임성 강화' (뉴스타운) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '공유·장도연, 3년 만에 전화번호 주고받았다…‘살롱드립’ 재회에 설렘 가득' (제민일보) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "옹진군의회, 청렴·폭력 예방교육으로 의정 책임성 강화",
-          "source": "뉴스타운",
-          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=725485"
+          "title": "공유·장도연, 3년 만에 전화번호 주고받았다…‘살롱드립’ 재회에 설렘 가득",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=852113"
         },
         {
-          "title": "영양군 폭력예방 교육서 고위직 역할 강조…상호 존중 조직문화 조성",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3781275"
+          "title": "공유도 피해자였다..신인시절 방송국 갑질 폭로 \"무례함, 잊지 못해\" ('살롱드립')",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/15/MEZGCY3BGY3TGMJVG43DSMRZGA/"
         },
         {
-          "title": "경북교육청, 고위직 공직자 110여 명 대상 폭력 예방 교육 실시",
-          "source": "글로벌경제신문",
-          "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890661"
+          "title": "공유 \"방송국서 겪은 무례함을 기억해\"…데뷔 초 회상",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/entertain/broadcast-tv/6387985"
         }
       ]
     }
