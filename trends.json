@@ -1,286 +1,258 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2026-12-15T13:26:53.999Z",
+  "updatedAt": "2026-12-16T06:45:36.858Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "내일-날씨",
+      "id": "이은애",
       "rank": 1,
-      "keyword": "내일 날씨",
-      "volumeLabel": "200000+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[날씨] 하늘 흐리고 곳곳 비·눈…내일 전국 비, 내륙 눈' (연합뉴스TV) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "[날씨] 하늘 흐리고 곳곳 비·눈…내일 전국 비, 내륙 눈",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215145454q6h"
-        },
-        {
-          "title": "강원 산간 적설 1.5m...고립에 시설물 붕괴 위험",
-          "source": "YTN 사이언스",
-          "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612151603368407"
-        },
-        {
-          "title": "동해안 다시 폭설…이번 주도 잦은 눈비",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8738723"
-        }
-      ]
-    },
-    {
-      "id": "weather-tomorrow",
-      "rank": 2,
-      "keyword": "weather tomorrow",
-      "volumeLabel": "5000+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'News flash: First flurries of the season' (Evanston RoundTable) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "News flash: First flurries of the season",
-          "source": "Evanston RoundTable",
-          "url": "https://evanstonroundtable.com/2026/12/14/news-flash-first-flurries-of-the-season/"
-        },
-        {
-          "title": "NW Indiana businesses that rely on snow navigate warm temperatures",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/chicago/video/nw-indiana-businesses-that-rely-on-snow-navigate-warm-temperatures/"
-        },
-        {
-          "title": "Second week of mild December weather for Chicagoland, but winter realness coming soon | WGN Weekly Climate Report | 13 December 2026",
-          "source": "WGN-TV",
-          "url": "https://wgntv.com/news/second-week-of-mild-december-weather-for-chicagoland-but-winter-realness-coming-soon-wgn-weekly-climate-report-13-december-2026/"
-        }
-      ]
-    },
-    {
-      "id": "유럽",
-      "rank": 3,
-      "keyword": "유럽",
-      "volumeLabel": "2000+",
+      "keyword": "이은애",
+      "volumeLabel": "1000+",
       "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '유로화 새 지폐에 유럽 토종새·강 실린다…신규 도안 선정' (KBS 뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '헌법재판소, 내일 전원재판부 평의‥조희대 탄핵심판 논의' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "유로화 새 지폐에 유럽 토종새·강 실린다…신규 도안 선정",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8739589"
-        },
-        {
-          "title": "\"이것이 새로운 디자인의 유로화 지폐\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISI20261215_0002320053"
-        },
-        {
-          "title": "위인 대신 새…새로운 유로화 지폐 공개",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20127091"
-        }
-      ]
-    },
-    {
-      "id": "thời-tiết-ngày-mai",
-      "rank": 4,
-      "keyword": "thời tiết ngày mai",
-      "volumeLabel": "2000+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'Diện áo dài chụp ảnh dưới trời mưa lạnh ở Hà Nội' (Znews) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "Diện áo dài chụp ảnh dưới trời mưa lạnh ở Hà Nội",
-          "source": "Znews",
-          "url": "https://znews.vn/dien-ao-dai-chup-anh-duoi-troi-mua-lanh-o-ha-noi-post1703539.html"
-        },
-        {
-          "title": "Thời tiết Tuyên Quang ngày 16/12/2026",
-          "source": "Báo và Phát thanh, truyền hình Tuyên Quang",
-          "url": "https://baotuyenquang.com.vn/thoi-tiet-tuyen-quang-ngay-16-12-2026"
-        },
-        {
-          "title": "Dự báo thời tiết đêm hôm nay và ngày mai (16/11): Đông Bắc Bộ trời rét, mưa rào rải rác, vùng núi rét đậm; TP. Hồ Chí Minh nắng nóng cục bộ",
-          "source": "Báo Thế giới và Việt Nam",
-          "url": "https://baoquocte.vn/du-bao-thoi-tiet-dem-hom-nay-va-ngay-mai-16-11-dong-bac-bo-troi-ret-mua-rao-rai-rac-vung-nui-ret-dam-tp-ho-chi-minh-nang-nong-cuc-bo-481885.html"
-        }
-      ]
-    },
-    {
-      "id": "강제-징수",
-      "rank": 5,
-      "keyword": "강제 징수",
-      "volumeLabel": "500+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '세탁 바구니에 현금 5000만원 은닉하고, 개문도 거부…국세청, 고액체납자 914명 집중 추적' (세계일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "세탁 바구니에 현금 5000만원 은닉하고, 개문도 거부…국세청, 고액체납자 914명 집중 추적",
-          "source": "세계일보",
-          "url": "https://www.segye.com/newsView/20261215507831"
-        },
-        {
-          "title": "빨래 더미 속 5천만 원 현금다발…고액체납자 914명 추적했더니",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739668"
-        },
-        {
-          "title": "[단독] 참깨왕, 체납 중에도 협회 만들어 광폭 행보‥유관기관은 '화환'",
+          "title": "헌법재판소, 내일 전원재판부 평의‥조희대 탄핵심판 논의",
           "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000807_37004.html"
+          "url": "https://imnews.imbc.com/news/2026/society/article/10000926_36918.html"
+        },
+        {
+          "title": "기자회견하는 국민의힘 법사위원들",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISI20261216_0021570396"
+        },
+        {
+          "title": "'대법원장 법률대리인' 답변하는 이종석 전 헌재소장",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/PYH20261216047000013"
         }
       ]
     },
     {
-      "id": "cuaca-besok",
+      "id": "평택시",
+      "rank": 2,
+      "keyword": "평택시",
+      "volumeLabel": "1000+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '가평군, 지역사회 나눔이 복지 성과로…‘그냥드림’ 최우수 선정' (경기일보) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "가평군, 지역사회 나눔이 복지 성과로…‘그냥드림’ 최우수 선정",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261216580300"
+        },
+        {
+          "title": "평택시, '그냥드림' 사업 특별교부세 1500만 원 확보",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261216_0003911477"
+        },
+        {
+          "title": "태안군, 취약계층 2천352명 그냥드림 지원…1주년 평가 A등급",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261215033600063"
+        }
+      ]
+    },
+    {
+      "id": "임영웅-아임-히어로-더-스타디움",
+      "rank": 3,
+      "keyword": "임영웅 아임 히어로 더 스타디움",
+      "volumeLabel": "500+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '‘임영웅ㅣ아임 히어로 더 스타디움 2’ 16일(수) 14만명 돌파…매출 37억원' (ER 이코노믹리뷰) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "‘임영웅ㅣ아임 히어로 더 스타디움 2’ 16일(수) 14만명 돌파…매출 37억원",
+          "source": "ER 이코노믹리뷰",
+          "url": "https://www.econovill.com/news/articleView.html?idxno=760980"
+        },
+        {
+          "title": "임영웅 공연 영화, TVOD 서비스 시작 D-2",
+          "source": "비즈엔터",
+          "url": "https://enter.etoday.co.kr/news/view/306628"
+        },
+        {
+          "title": "[영웅신문] 임영웅, 10년을 사랑해도 그리운 사람",
+          "source": "톱스타뉴스",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16300898"
+        }
+      ]
+    },
+    {
+      "id": "비음산",
+      "rank": 4,
+      "keyword": "비음산",
+      "volumeLabel": "200+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '동부경남 숙원 ‘비음산터널’ 뚫린다…국토부 종합계획 발표' (경남신문) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "동부경남 숙원 ‘비음산터널’ 뚫린다…국토부 종합계획 발표",
+          "source": "경남신문",
+          "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1557637"
+        },
+        {
+          "title": "여수∼순천 고속도로 국가계획 반영…물류 경쟁력 강화",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261216126300054"
+        },
+        {
+          "title": "강원 국도·국지도 14개 사업 국가계획 반영…1조1천741억 규모",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1218349"
+        }
+      ]
+    },
+    {
+      "id": "임웅순",
+      "rank": 5,
+      "keyword": "임웅순",
+      "volumeLabel": "200+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '이 대통령 \"한미회담에 신임 외교 참석해야\"‥임웅순 등 재송부 요청' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "이 대통령 \"한미회담에 신임 외교 참석해야\"‥임웅순 등 재송부 요청",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10000973_36911.html"
+        },
+        {
+          "title": "국힘, 외교·안보 3인 청문보고서 송부 요청에 “인사 폭주 멈추라”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Politics/article/all/20261216/135211629/2"
+        },
+        {
+          "title": "이 대통령, 강금실·임웅순·홍익표 청문보고서 재송부 요청",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR202612161142383Ja"
+        }
+      ]
+    },
+    {
+      "id": "직원",
       "rank": 6,
-      "keyword": "cuaca besok",
-      "volumeLabel": "500+",
-      "startedLabel": "2시간 전",
+      "keyword": "직원",
+      "volumeLabel": "200+",
+      "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 'BMKG: Peringatan Dini Cuaca Jakarta dan Sekitarnya, 15 Desember 2026' (Dataloka.id) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '계룡시, 직소민원 대응 직원들 공예활동으로 재충전' (금강일보) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "BMKG: Peringatan Dini Cuaca Jakarta dan Sekitarnya, 15 Desember 2026",
-          "source": "Dataloka.id",
-          "url": "https://dataloka.id/berita/21396/peringatan-dini-cuaca-jakarta-15-desember-2026/"
+          "title": "계룡시, 직소민원 대응 직원들 공예활동으로 재충전",
+          "source": "금강일보",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199929"
         },
         {
-          "title": "Waspada! Hujan Disertai Petir dan Angin Kencang Berpotensi Melanda Jabodetabek Hari Ini",
-          "source": "JPNN.com",
-          "url": "https://jabar.jpnn.com/jabar-terkini/34890/waspada-hujan-disertai-petir-dan-angin-kencang-berpotensi-melanda-jabodetabek-hari-ini"
+          "title": "계룡시 민원 담당자, 가죽공예로 재충전",
+          "source": "투데이충남",
+          "url": "https://www.todaychungnam.net/news/articleView.html?idxno=483453"
         },
         {
-          "title": "Prakiraan Cuaca di Bogor Hari Ini, BMKG Keluarkan Peringatan Dini Cuaca Ekstrem",
-          "source": "Radar Bogor",
-          "url": "https://radarbogor.jawapos.com/bogor/2612150007/prakiraan-cuaca-di-bogor-hari-ini-bmkg-keluarkan-peringatan-dini-cuaca-ekstrem"
+          "title": "계룡시, '민원 현장 스트레스 해소'... 10개 부서 직원 20명 소통워크숍",
+          "source": "뉴스워커",
+          "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520027"
         }
       ]
     },
     {
-      "id": "xsmb",
+      "id": "변호사",
       "rank": 7,
-      "keyword": "xsmb",
-      "volumeLabel": "500+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'kết quả xổ số hôm nay miền bắc - Ứng dụng trên Google Play' (HueNgayNay) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "kết quả xổ số hôm nay miền bắc - Ứng dụng trên Google Play",
-          "source": "HueNgayNay",
-          "url": "https://huengaynay.vn/diemdanh-20261215/ket-qua-xo-so-hom-nay-mien-bac/"
-        },
-        {
-          "title": "XSMB 15/12 - Kết quả xổ số miền Bắc hôm nay 15/12/2026",
-          "source": "CafeF",
-          "url": "https://cafef.vn/xsmb-15-12-ket-qua-xo-so-mien-bac-hom-nay-15-12-2026-188261215174037514.chn"
-        },
-        {
-          "title": "XSMN 15/12 - Kết quả xổ số miền Nam ngày 15/12",
-          "source": "Báo Giáo dục và Thời đại Online",
-          "url": "https://giaoducthoidai.vn/xsmn-1512-ket-qua-xo-so-mien-nam-ngay-1512-post802840.html"
-        }
-      ]
-    },
-    {
-      "id": "장유빈",
-      "rank": 8,
-      "keyword": "장유빈",
+      "keyword": "변호사",
       "volumeLabel": "200+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '골프존 차이나 오픈, PGA 임성재·LPGA 황유민·KPGA 장유빈 등 출전' (브릿지경제) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '변호사 없이 AI로 '나홀로 소송'‥대형 보험사 상대 1심 승소' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "골프존 차이나 오픈, PGA 임성재·LPGA 황유민·KPGA 장유빈 등 출전",
-          "source": "브릿지경제",
-          "url": "https://m.viva100.com/article/20261214501325"
+          "title": "변호사 없이 AI로 '나홀로 소송'‥대형 보험사 상대 1심 승소",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10001000_36918.html"
         },
         {
-          "title": "임성재, 스크린골프 대회에 뜬다…'골프존 차이나 오픈' 출격",
-          "source": "아시아경제",
-          "url": "https://view.asiae.co.kr/article/2026121511034645616"
+          "title": "변호사 없이 챗GPT로 소송 준비...보험사 상대 승소",
+          "source": "YTN 사이언스",
+          "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612161100542678"
         },
         {
-          "title": "임성재·황유민·장유빈 출전하는 ‘총상금 40억원’ 실내 골프 대회 열린다…골프존 차이나 오픈 17일 개막",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612141446013"
+          "title": "“변호사 없이 챗GPT로”…보험금 소송서 대형 보험사 이겼다",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Society/article/all/20261216/135210305/1"
         }
       ]
     },
     {
-      "id": "이마트-트레이더스",
-      "rank": 9,
-      "keyword": "이마트 트레이더스",
-      "volumeLabel": "100+",
-      "startedLabel": "1시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '트레이더스 의정부점, 나흘간 10만명 방문…외부고객 비중 44%' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "트레이더스 의정부점, 나흘간 10만명 방문…외부고객 비중 44%",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261215112000030"
-        },
-        {
-          "title": "딸기 9톤·위스키 3300병 팔렸다…트레이더스 의정부점, 나흘간 10만명 발길",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/living/2026/12/15/2026121515533667668"
-        },
-        {
-          "title": "트레이더스 거침없는 확장, 코스트코 텃밭까지 흔든다",
-          "source": "스트레이트뉴스",
-          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317769"
-        }
-      ]
-    },
-    {
-      "id": "공유",
-      "rank": 10,
-      "keyword": "공유",
-      "volumeLabel": "100+",
+      "id": "두산-베어스",
+      "rank": 8,
+      "keyword": "두산 베어스",
+      "volumeLabel": "200+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '공유·장도연, 3년 만에 전화번호 주고받았다…‘살롱드립’ 재회에 설렘 가득' (제민일보) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '대형 FA 수혈 기회 놓친 두산의 레벨업 위한 선결과제…‘30홈런 거포’ 양석환 부활' (스포츠동아) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "공유·장도연, 3년 만에 전화번호 주고받았다…‘살롱드립’ 재회에 설렘 가득",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=852113"
+          "title": "대형 FA 수혈 기회 놓친 두산의 레벨업 위한 선결과제…‘30홈런 거포’ 양석환 부활",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/sports/article/all/20261215/135202884/1"
         },
         {
-          "title": "공유도 피해자였다..신인시절 방송국 갑질 폭로 \"무례함, 잊지 못해\" ('살롱드립')",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/15/MEZGCY3BGY3TGMJVG43DSMRZGA/"
+          "title": "또 한 번의 황금기를 꿈꾸며… 두산의 내일 밝히는 ‘두 살 터울’ 네 남자",
+          "source": "스포츠월드",
+          "url": "https://www.sportsworldi.com/newsView/20261216510471"
         },
         {
-          "title": "공유 \"방송국서 겪은 무례함을 기억해\"…데뷔 초 회상",
+          "title": "'구자욱→홍창기 불발' 두산, 낭보 터지나…'잠실 아이돌+고속 사이드암' 내부 FA 잔류 매듭 짓는다?→\"이번 주 내 만나 타결 노력\"",
+          "source": "엑스포츠뉴스",
+          "url": "https://www.xportsnews.com/article/2229230"
+        }
+      ]
+    },
+    {
+      "id": "임영웅",
+      "rank": 9,
+      "keyword": "임영웅",
+      "volumeLabel": "200+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '시흥시 \"별빛웅바라기 영웅시대, 후원금 300만원 기부\"' (뉴스1) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "시흥시 \"별빛웅바라기 영웅시대, 후원금 300만원 기부\"",
           "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/broadcast-tv/6387985"
+          "url": "https://www.news1.kr/local/gyeonggi/6388767"
+        },
+        {
+          "title": "임영웅 대구·경북 팬클럽, 미혼 한부모 가정 겨울나기 지원",
+          "source": "한국일보",
+          "url": "https://www.hankookilbo.com/news/article/A2026121510100001225"
+        },
+        {
+          "title": "영웅시대 부산봉사방, 이웃돕기 성금 500만원 기부",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612161051027236"
         }
       ]
     }
