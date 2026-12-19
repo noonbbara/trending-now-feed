@@ -1,286 +1,258 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2026-12-19T04:52:32.287Z",
+  "updatedAt": "2026-12-19T10:36:35.471Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "공무원",
+      "id": "치지직",
       "rank": 1,
-      "keyword": "공무원",
-      "volumeLabel": "5000+",
+      "keyword": "치지직",
+      "volumeLabel": "10000+",
+      "startedLabel": "4시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '네이버 치지직 출범 3주년…내년 오리지널 콘텐츠 강화한다' (전자신문) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "네이버 치지직 출범 3주년…내년 오리지널 콘텐츠 강화한다",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261217000197"
+        },
+        {
+          "title": "4년 동안 2차례 우승 주역 포수였는데…FA 박동원, 4년 계약 제안도 못 받고 홀대 받나, 타 구단 제안 받으면 떠날 시나리오",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/17/GFSTEMBYMU2WGZTFMU2TKMLEMQ/"
+        },
+        {
+          "title": "고려대 학생총회 소식에 여러 커뮤니티가 들썩",
+          "source": "시사매거진",
+          "url": "https://www.sisamagazine.co.kr/hot/3a3c4931-287a-45e0-8474-f08ba84cff02"
+        }
+      ]
+    },
+    {
+      "id": "sri-lanka-vs-india",
+      "rank": 2,
+      "keyword": "sri lanka vs india",
+      "volumeLabel": "2000+",
       "startedLabel": "3시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 ''진상 민원인이 그리워요'…요즘 공무원들 멘붕에 빠진 이유' (한국경제) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 'Cricbuzz Live: India opt to bowl in series decider | IND v SL, 3rd ODI' (Cricbuzz) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "'진상 민원인이 그리워요'…요즘 공무원들 멘붕에 빠진 이유",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026121895141"
+          "title": "Cricbuzz Live: India opt to bowl in series decider | IND v SL, 3rd ODI",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/cricket-videos/225036/cricbuzz-live-india-opt-to-bowl-in-series-decider-ind-v-sl-3rd-odi"
         },
         {
-          "title": "AI 비서 춘추전국 일주일…'출시 효과' 빠지자 남은 건 피클",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450456"
+          "title": "IND vs SL 2026/27, IND vs SL 3rd ODI Match Preview - Sri Lanka seek a slice of history in Ahmedabad decider",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview"
         },
         {
-          "title": "피클 \"AI 에이전트 활용 역량이 국가 경쟁력\"",
-          "source": "지디넷코리아",
-          "url": "https://zdnet.co.kr/view/?no=20261218145022"
+          "title": "Bumrah Claims Two Wickets as Sri Lanka Slips to 95 for 3",
+          "source": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/bumrah-two-wickets-sri-lanka"
         }
       ]
     },
     {
-      "id": "국민연금공단",
-      "rank": 2,
-      "keyword": "국민연금공단",
-      "volumeLabel": "2000+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '기준소득월액 변경 신청서, 국민연금 전용으로 바뀐다' (간호사신문) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "기준소득월액 변경 신청서, 국민연금 전용으로 바뀐다",
-          "source": "간호사신문",
-          "url": "https://www.nursenews.co.kr/news/articleView.html?idxno=48533"
-        },
-        {
-          "title": "제대하면 국민연금 12개월에서 18개월로…내년 1월 1일부터 군 복무·둘째 크레딧 확대",
-          "source": "CBC뉴스",
-          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637748"
-        },
-        {
-          "title": "2027년부터 군 복무기간 전체 국민연금 크레딧 인정",
-          "source": "제주교통복지신문",
-          "url": "https://www.jejutwn.com/news/article.html?no=465419"
-        }
-      ]
-    },
-    {
-      "id": "딸기",
+      "id": "수원-kt-대-창원-lg",
       "rank": 3,
-      "keyword": "딸기",
-      "volumeLabel": "2000+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '“4만원→15만원”…성심당 딸기시루 구매대행 ‘논란’' (동아일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "“4만원→15만원”…성심당 딸기시루 구매대행 ‘논란’",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Society/article/all/20261218/135227721/1"
-        },
-        {
-          "title": "\"케이크 원가 별도\"…성심당 딸기시루 대행료 15만원에 '술렁'",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026121897567"
-        },
-        {
-          "title": "4만원대 성심당 딸기시루, 출시 전 ‘수고비 5만원’ 구매대행 등장",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=04526406645679832&mediaCodeNo=257"
-        }
-      ]
-    },
-    {
-      "id": "경주시",
-      "rank": 4,
-      "keyword": "경주시",
+      "keyword": "수원 kt 대 창원 lg",
       "volumeLabel": "1000+",
       "startedLabel": "3시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '경주시,APEC 열기를 사계절 관광·글로벌 MICE 도시 도약 모색' (이투데이) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '17점 23리바운드 10도움 5스틸' 마레이, 공수 완벽 지배! LG, 배스 37점 폭격에도 KT에 101-90 역전승' (머니투데이) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "경주시,APEC 열기를 사계절 관광·글로벌 MICE 도시 도약 모색",
-          "source": "이투데이",
-          "url": "https://www.etoday.co.kr/news/view/2662662"
+          "title": "17점 23리바운드 10도움 5스틸' 마레이, 공수 완벽 지배! LG, 배스 37점 폭격에도 KT에 101-90 역전승",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/19/202612191818772133O"
         },
         {
-          "title": "[패트롤]경주시-경산시-청도군-영남이공대-대구남구-대구보건대",
-          "source": "에너지경제신문",
-          "url": "https://m.ekn.kr/view.php?key=20261218022245413"
+          "title": "‘배스 46점 감각 vs 마레이 골밑’…KT·LG, 19일 수원서 3라운드 맞대결",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853217"
         },
         {
-          "title": "경주시, 관광객 6천만 시대·미래 첨단산업 육성에 2조2천억 투입",
-          "source": "뉴데일리 대구경북",
-          "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/18/2026121850256.html"
+          "title": "[AI프리뷰] 19일 KBL KT-LG전, '절정의 슛 감각' 베스 '4연승 도전' LG 막을까",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261218001097"
         }
       ]
     },
     {
-      "id": "화재",
-      "rank": 5,
-      "keyword": "화재",
+      "id": "리센느",
+      "rank": 4,
+      "keyword": "리센느",
       "volumeLabel": "500+",
-      "startedLabel": "2시간 전",
+      "startedLabel": "3시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '대전 모텔서 전열기 발화 추정 불…의식불명 1명 등 7명 병원 이송(종합2보)' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '리센느 원이, 감기-발열에 스케줄 불참…미나미 “매일 1시간 잔다”' (동아일보) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "대전 모텔서 전열기 발화 추정 불…의식불명 1명 등 7명 병원 이송(종합2보)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261219027752063"
+          "title": "리센느 원이, 감기-발열에 스케줄 불참…미나미 “매일 1시간 잔다”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Culture/article/all/20261219/135230284/2"
         },
         {
-          "title": "한 총리, 대전 숙박시설 화재에 \"인명구조 최선\" 긴급지시",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/10001754_36911.html"
+          "title": "리센느 원이, 건강 이상으로 팬사인회 불참",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261219_0003915973"
         },
         {
-          "title": "대전 숙박시설에서 불...1명 심정지·5명 연기 흡입",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0115_202612191102423917"
-        }
-      ]
-    },
-    {
-      "id": "스테픈-커리",
-      "rank": 6,
-      "keyword": "스테픈 커리",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '뛰면 여전히 정상급인데…잦은 부상에 발목 잡히는 38세 커리' (쿠키뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "뛰면 여전히 정상급인데…잦은 부상에 발목 잡히는 38세 커리",
-          "source": "쿠키뉴스",
-          "url": "https://www.kukinews.com/article/view/kuk202612180046"
-        },
-        {
-          "title": "골든스테이트 큰일났다! 커리, 이번에는 팔꿈치 부상으로 이탈",
+          "title": "리센느 원이, 건강 이상으로 팬사인회 불참…“충분한 휴식 필요” [공식]",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/sports/12236291"
-        },
-        {
-          "title": "`슈퍼스타` 커리 또 부상 결장! 골든스테이트 2연패…원정서 인디애나에 23점 차 대패",
-          "source": "마이데일리",
-          "url": "https://mydaily.co.kr/page/view/2026121716170552792"
+          "url": "https://www.mk.co.kr/news/musics/12238355"
         }
       ]
     },
     {
-      "id": "경산시",
-      "rank": 7,
-      "keyword": "경산시",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[인사] 경산시' (스트레이트뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "[인사] 경산시",
-          "source": "스트레이트뉴스",
-          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318099"
-        },
-        {
-          "title": "[인사] 경산시",
-          "source": "오늘경제",
-          "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822485"
-        },
-        {
-          "title": "[인사] 경산시 승진",
-          "source": "웹플러스뉴스",
-          "url": ""
-        }
-      ]
-    },
-    {
-      "id": "south-korea",
-      "rank": 8,
-      "keyword": "south korea",
+      "id": "대구-도시철도-1호선",
+      "rank": 5,
+      "keyword": "대구 도시철도 1호선",
       "volumeLabel": "200+",
       "startedLabel": "3시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 'Trump Warns U.S. Forces May Leave if Trade Deficit Continues' (조선일보) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 'R]대구 도시철도 1호선, 경북 영천 도심까지 연장?..1,2호선 서쪽 연장은?' (안동MBC) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "Trump Warns U.S. Forces May Leave if Trade Deficit Continues",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/english/national-en/2026/12/19/ZXHX3IPFTVE2PHDH2XASWWSSIE/"
+          "title": "R]대구 도시철도 1호선, 경북 영천 도심까지 연장?..1,2호선 서쪽 연장은?",
+          "source": "안동MBC",
+          "url": "https://andongmbc.co.kr/main/news/news_view.php?num=86300"
         },
         {
-          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+          "title": "영천 연장 노선, 예타안에 가깝게 조정…사업비 분담도 진전",
+          "source": "Tbc.co.kr",
+          "url": "https://www.tbc.co.kr/news/view?pno=20261218175011AE00392&id=214745"
         },
         {
-          "title": "Trump Avoids Direct Answer on S. Korea Nuclear Submarines, Says 'We Are Doing a Lot of Things'",
-          "source": "news.sbs.co.kr",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900631"
+          "title": "대구도시철도 1호선 영천 연장 노선 조정…마을 단절 우려 줄인다",
+          "source": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094833"
         }
       ]
     },
     {
-      "id": "멤피스-대-휴스턴",
-      "rank": 9,
-      "keyword": "멤피스 대 휴스턴",
-      "volumeLabel": "100+",
-      "startedLabel": "1시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[NBA] ‘듀랜트 21점’ 휴스턴, 밀워키 122-111 제압…시즌 20승 달성' (뉴스플릭스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "[NBA] ‘듀랜트 21점’ 휴스턴, 밀워키 122-111 제압…시즌 20승 달성",
-          "source": "뉴스플릭스",
-          "url": "https://www.newsflix.co.kr/news/articleView.html?idxno=33753"
-        },
-        {
-          "title": "휴스턴, 멤피스에 131-104 승리…센군 25점 7도움 활약",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1178287"
-        },
-        {
-          "title": "휴스턴, 밀워키 122-111 완파…20승 고지 올라",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1172967"
-        }
-      ]
-    },
-    {
-      "id": "1기-신도시",
-      "rank": 10,
-      "keyword": "1기 신도시",
+      "id": "구성환",
+      "rank": 6,
+      "keyword": "구성환",
       "volumeLabel": "100+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[1기 신도시, 다시 뛴다 | 중동] 부천시, 1기 新 첫 마스터플랜 수립해 가이드라인 제시' (한국주택경제신문) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '구성환, '13살 차' 노재원과 친구 됐다…남다른 친화력 눈길 (나혼산)' (MBC) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "[1기 신도시, 다시 뛴다 | 중동] 부천시, 1기 新 첫 마스터플랜 수립해 가이드라인 제시",
-          "source": "한국주택경제신문",
-          "url": "https://www.arunews.com/news/articleView.html?idxno=70894"
+          "title": "구성환, '13살 차' 노재원과 친구 됐다…남다른 친화력 눈길 (나혼산)",
+          "source": "MBC",
+          "url": "https://m.imbc.com/enews/view/528611"
         },
         {
-          "title": "중동신도시 은하마을, 19일 전체회의 열고 시공자 입찰 준비",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1177748"
+          "title": "'나 혼자 산다' 46세 구성환, 아침부터 혈압약·식도염약 한 움큼…\"약 조절해요\" 고흥 출장기",
+          "source": "제민일보",
+          "url": ""
         },
         {
-          "title": "[부동산 인사이트] 30년 된 중동신도시, 부천의 미래는 새 아파트에 있다",
-          "source": "비즈한국",
-          "url": "https://bizhankook.com/articles/bucheon-new-apartments-future.html"
+          "title": "구성환, 식단·피부 관리 동시에 하다 깜짝..마스크팩까지 먹을 뻔 \"헤비하지 않게\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/19/GFSTKNRSMQZGMNBWHBQTIZRWGI/"
+        }
+      ]
+    },
+    {
+      "id": "민혜연",
+      "rank": 7,
+      "keyword": "민혜연",
+      "volumeLabel": "100+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '주진모, 자신 곁 지켜준 ♥민혜연에 “여보랑 함께할 수 있어 행복해” 고백' (Chosunbiz) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "주진모, 자신 곁 지켜준 ♥민혜연에 “여보랑 함께할 수 있어 행복해” 고백",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/MYZTENBRGIZWEMJXGA4TSZBWMY/"
+        },
+        {
+          "title": "주진모♥민혜연, 결혼 7년 만 자연 임신…삿포로 여행 중 찾아온 2세",
+          "source": "일간스포츠",
+          "url": "https://isplus.com/article/view/isp202612180093"
+        },
+        {
+          "title": "'예비 아빠' 주진모, 2세 성별 확인 후 함박웃음⋯\"아들이길 원했다\"",
+          "source": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2659997"
+        }
+      ]
+    },
+    {
+      "id": "메르스",
+      "rank": 8,
+      "keyword": "메르스",
+      "volumeLabel": "100+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '중국서 11년 만에 메르스 발생‥확진자 3명 중 1명 사망' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "중국서 11년 만에 메르스 발생‥확진자 3명 중 1명 사망",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/world/article/10001757_36925.html"
+        },
+        {
+          "title": "중국서 11년 만에 메르스 확진자 3명 발생…여성 1명 사망",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/world/2026/12/19/2026121917353118569"
+        },
+        {
+          "title": "원인불명 폐렴 3명, 알고 보니 메르스…中서 11년 만에 확진·1명 사망",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01843366645680160"
+        }
+      ]
+    },
+    {
+      "id": "태양광-발전",
+      "rank": 9,
+      "keyword": "태양광 발전",
+      "volumeLabel": "100+",
+      "startedLabel": "4시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '\"충남도유지서 전력 생산해 1천억대 수익 올리고 주민에도 분배\"' (연합뉴스TV) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "\"충남도유지서 전력 생산해 1천억대 수익 올리고 주민에도 분배\"",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218110255qvq"
+        },
+        {
+          "title": "충남도, 도유지에 태양광 발전단지…20년간 360억원 수입 기대",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261218076100063"
+        },
+        {
+          "title": "농지에 태양광 깔아 수입 10배로···충남도, 주민에겐 ‘햇빛연금’",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612181041001"
         }
       ]
     }
