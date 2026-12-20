@@ -1,258 +1,276 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2026-12-20T18:44:42.878Z",
+  "updatedAt": "2026-12-20T22:13:42.003Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "맨유",
+      "id": "데포르티보-대-레알-마드리드",
       "rank": 1,
-      "keyword": "맨유",
+      "keyword": "데포르티보 대 레알 마드리드",
+      "volumeLabel": "2000+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '데포르티보 라 코루냐 vs 레알 마드리드 예측: 좋은 컨디션을 유지하고 있는 두 팀의 맞대결.' (Vietnam.vn) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "데포르티보 라 코루냐 vs 레알 마드리드 예측: 좋은 컨디션을 유지하고 있는 두 팀의 맞대결.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-deportivo-la-coruna-vs-real-madrid-man-so-tai-cua-hai-doi-vao-phom"
+        },
+        {
+          "title": "경기 프리뷰: 데포르티보 vs 레알 마드리드, 12월 21일 새벽 3시: 실수는 용납되지 않는다.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-deportivo-vs-real-madrid-3h00-ngay-21-12-khong-duoc-phep-buoc-hut"
+        },
+        {
+          "title": "데포르티보 vs 레알 마드리드 경기 예측, 12월 21일 오전 3시: 반드시 이겨야 하는 경기.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-deportivo-vs-real-madrid-3h00-ngay-21-12-menh-lenh-phai-thang"
+        }
+      ]
+    },
+    {
+      "id": "아탈란타-대-나폴리",
+      "rank": 2,
+      "keyword": "아탈란타 대 나폴리",
       "volumeLabel": "1000+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[PL STAR] 맨유 땅 치고 후회한다…‘이적료 0원’으로 합류한 칼버트 르윈, 최근 6G 6골 폭발→리즈 25년 만의 최고 …' (인터풋볼) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '호펜하임, 우니온 베를린 5-1 대파…아탈란타·나폴리는 2-2 무승부' (재경일보) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "[PL STAR] 맨유 땅 치고 후회한다…‘이적료 0원’으로 합류한 칼버트 르윈, 최근 6G 6골 폭발→리즈 25년 만의 최고 순위 견인",
-          "source": "인터풋볼",
-          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701087"
+          "title": "호펜하임, 우니온 베를린 5-1 대파…아탈란타·나폴리는 2-2 무승부",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1181787"
         },
         {
-          "title": "'리즈 시절과 맨유 시절이 뒤바뀌었나' 그야말로 격세지감!…맨유는 강등 걱정하는데, 리즈는 PL 5위!",
-          "source": "포포투",
-          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102579"
+          "title": "우니온 베를린, 호펜하임에 1-5 대패…리그 6연패",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1181674"
         },
         {
-          "title": "리즈 vs 풀럼 예측: 상위권 경쟁의 뜨거운 승부",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/nhan-dinh-leeds-vs-fulham-diem-nong-cuoc-dua-top-dau"
+          "title": "우니온 베를린, 호펜하임에 1-5 완패…정우영 선발 출전",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1181671"
         }
       ]
     },
     {
-      "id": "arsenal-vs-man-utd",
-      "rank": 2,
-      "keyword": "arsenal vs man utd",
+      "id": "손태영",
+      "rank": 3,
+      "keyword": "손태영",
       "volumeLabel": "1000+",
-      "startedLabel": "3시간 전",
+      "startedLabel": "4시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 'Arsenal vs Manchester United: Premier League preview, team news, stats …' (BBC) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '와, 진짜 붕어빵이네…손태영·권상우 11살 딸 최초 공개' (뉴시스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt"
+          "title": "와, 진짜 붕어빵이네…손태영·권상우 11살 딸 최초 공개",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261220_0003916479"
         },
         {
-          "title": "Team news: Konsa and Hincapie come into defence",
-          "source": "Arsenal.com",
-          "url": "https://www.arsenal.com/news/team-news-konsa-and-hincapie-come-into-defence-amjaq6t9ymZu"
+          "title": "권상우·손태영 딸 리호 얼굴 공개…뉴욕 전시회서 '붕어빵 닮은꼴'",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853763"
         },
         {
-          "title": "Arsenal v Manchester United: Premier League – live",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates"
+          "title": "인형이야? '뉴욕대 합격' 아들은 권상우, 딸은 손태영 '똑닮'..붕어빵 가족 [핫피플]",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/20/MM3DSODBHBRWCN3GGI2DCYTDMY/"
         }
       ]
     },
     {
-      "id": "우니온-베를린-대-호펜하임",
-      "rank": 3,
-      "keyword": "우니온 베를린 대 호펜하임",
+      "id": "샬케-대-묀헨글라트바흐",
+      "rank": 4,
+      "keyword": "샬케 대 묀헨글라트바흐",
+      "volumeLabel": "1000+",
+      "startedLabel": "4시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '‘황희찬 선제골·아이한 90+4분 극장골’ 샬케, 묀헨글라트바흐 2-1 제압…홈 첫 승' (제민일보) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "‘황희찬 선제골·아이한 90+4분 극장골’ 샬케, 묀헨글라트바흐 2-1 제압…홈 첫 승",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853796"
+        },
+        {
+          "title": "16위 황희찬·17위 정우영·18위 카스트로프…약속이나 한 듯 '코리안 분데스리거' 나란히 강등권",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/football/2026-12-20/202612200100117510009013"
+        },
+        {
+          "title": "韓 국대 카스트로프, 황희찬과 정면 충돌! \"두럽지 않다\" 당찬 각오 내놨다…분데스리가 잔류 경쟁 속 '코리안 더비' 앞두고 자신감",
+          "source": "www.xportsnews.com",
+          "url": "https://www.xportsnews.com/article/2230330"
+        }
+      ]
+    },
+    {
+      "id": "deportivo-vs-real-madrid",
+      "rank": 5,
+      "keyword": "deportivo vs real madrid",
       "volumeLabel": "500+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 'Union Berlin - TSG Hoffenheim LIVE. Bundesliga latest updates' (MARCA) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 'Mourinho vuelve a la delantera de gala; Vinicius es suplente: el once d…' (madridistahoy.com) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "Union Berlin - TSG Hoffenheim LIVE. Bundesliga latest updates",
-          "source": "MARCA",
-          "url": "https://www.marca.com/en/soccer/bundesliga/union-berlin-tsg-hoffenheim/2026/12/20/01_0108_20261220_816_1902-live.html"
+          "title": "Mourinho vuelve a la delantera de gala; Vinicius es suplente: el once del Real Madrid ante el RC Deportivo",
+          "source": "madridistahoy.com",
+          "url": "https://madridistahoy.com/2026/12/20/mourinho-vuelve-a-la-delantera-de-gala-vinicius-es-suplente-el-once-del-real-madrid-ante-el-rc-deportivo/"
         },
         {
-          "title": "Preview: Union Berlin vs Hoffenheim - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/union-berlin/preview/union-berlin-vs-hoffenheim-prediction-team-news-lineups_611472.html"
+          "title": "EN VIVO: Real Madrid le gana a Deportivo 1 a 0",
+          "source": "DSports",
+          "url": "https://www.directvsports.com/futbol/en-vivo-real-madrid-le-gana-a-deportivo-1-a-0-20261217-0019.html"
         },
         {
-          "title": "Licensable picture: 1. FC Union Berlin vs TSG Hoffenheim, 1. Bundesliga, 14. Spieltag, Saison 2026 2027",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/1-fc-union-berlin-vs-tsg-hoffenheim-1-bundesliga-14-spieltag-saison-2026-2027/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDRUhYUjQ"
+          "title": "Regalo de Soriano, asistencia de Güler, gol de Mbappé",
+          "source": "BeSoccer ES",
+          "url": "https://es.besoccer.com/noticia/cuantos-goles-marca-mbappe-madrid-deportivo-riazor-1448881"
         }
       ]
     },
     {
-      "id": "pl",
-      "rank": 4,
-      "keyword": "pl",
+      "id": "로베르트-레반도프스키",
+      "rank": 6,
+      "keyword": "로베르트 레반도프스키",
       "volumeLabel": "200+",
       "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '15°C w Polsce tuż przed Bożym Narodzeniem. Temperatury jak na Saharze' (Polskie Radio 24) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '레반도프스키, 깜짝 바이에른 뮌헨 복귀?···드레센 CEO “이 비즈니스에서 절대 안 된다는 법 없어”' (스포츠경향) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "15°C w Polsce tuż przed Bożym Narodzeniem. Temperatury jak na Saharze",
-          "source": "Polskie Radio 24",
-          "url": "https://polskieradio24.pl/pogoda/15-w-polsce-tuz-przed-bozym-narodzeniem-temperatury-jak-na-saharze"
+          "title": "레반도프스키, 깜짝 바이에른 뮌헨 복귀?···드레센 CEO “이 비즈니스에서 절대 안 된다는 법 없어”",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612191141003"
         },
         {
-          "title": "Historyczny moment: Polska po 14 latach przerwy otworzyła ambasadę w Damaszku",
-          "source": "RMF24",
-          "url": "https://www.rmf24.pl/fakty/swiat/news-historyczny-moment-polska-po-14-latach-przerwy-otworzyla-amb,nIdn,1031145"
+          "title": "손흥민과 달라도 너무 다른 행보...MLS 입성 반년 만에 이적설, '월드클래스' 레반돕 멕시코행도 불발되나",
+          "source": "포포투",
+          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102485"
         },
         {
-          "title": "Radosław Sikorski na Bliskim Wschodzie. \"Historyczny moment\" po 14 latach",
-          "source": "Wiadomości Onet",
-          "url": "https://wiadomosci.onet.pl/kraj/radoslaw-sikorski-na-bliskim-wschodzie-historyczny-moment-po-14-latach/3fnwqge"
+          "title": "'민재야 내가 갈게'…'폴란드 레전드 ST' 뮌헨 복귀 가능성 시사! 'SON 절친' 부상 공백 메울까, \"나를 필요로 하면 기꺼이 도울 것\"",
+          "source": "네이트",
+          "url": "https://m.news.nate.com/view/20261218n23624"
         }
       ]
     },
     {
-      "id": "อาร-เซนอล-พบ-แมนย",
-      "rank": 5,
-      "keyword": "อาร เซนอล พบ แมนย",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'LIVE ดูบอลสด อาร์เซนอล พบ แมนยู บอลวันนี้ (20 ธ.ค. 69) 23.30 น. พรีเมีย…' (Thairath.co.th) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "LIVE ดูบอลสด อาร์เซนอล พบ แมนยู บอลวันนี้ (20 ธ.ค. 69) 23.30 น. พรีเมียร์ลีก 2026-27",
-          "source": "Thairath.co.th",
-          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2976999"
-        },
-        {
-          "title": "\"ผีแดง\" บุกแพ้ \"ปืนใหญ่\" จมบ๊วยรับคริสต์มาส",
-          "source": "เดลินิวส์",
-          "url": "https://www.dailynews.co.th/news/6452478/"
-        },
-        {
-          "title": "\"เต้ยเป๋าตุง\" ฟันธง (20 ธ.ค.69) ชี้ 7 คู่เด่น ทีมลุ้นเข้าวิน เน้นๆ 3 บอลเต็ง",
-          "source": "สยามรัฐ",
-          "url": "https://siamrath.co.th/sports/342828"
-        }
-      ]
-    },
-    {
-      "id": "arsenal-đấu-với-man-utd",
-      "rank": 6,
-      "keyword": "arsenal đấu với man utd",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'Pochettino bày tỏ về Rashford và hàng thủ MU trước trận Arsenal' (yeuthethao.net.vn) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "Pochettino bày tỏ về Rashford và hàng thủ MU trước trận Arsenal",
-          "source": "yeuthethao.net.vn",
-          "url": "https://yeuthethao.net.vn/pochettino-bay-to-ve-rashford-va-hang-thu-mu-truoc-tran-arsenal-d907055.html"
-        },
-        {
-          "title": "Arsenal 1-0 Man United: Tzolis mở tỷ số cho Pháo thủ",
-          "source": "bongda.com.vn",
-          "url": "https://bongda.com.vn/arsenal-1-0-man-united-tzolis-mo-ty-so-cho-phao-thu-d859555.html"
-        },
-        {
-          "title": "Arsenal giữ ngôi đầu, Manchester United mắc kẹt cuối bảng",
-          "source": "Báo Lâm Đồng",
-          "url": "https://baolamdong.vn/arsenal-giu-ngoi-dau-manchester-united-mac-ket-cuoi-bang-480577.html"
-        }
-      ]
-    },
-    {
-      "id": "al-nassr-vs-al-kholood",
+      "id": "자산",
       "rank": 7,
-      "keyword": "al-nassr vs al kholood",
-      "volumeLabel": "200+",
+      "keyword": "자산",
+      "volumeLabel": "100+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '프랑스 하원, 2027년 예산안서 가상자산 과세안 제외…스테이블코인 전환·10만유로 자기보관 신고 빠졌다' (제민일보) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "프랑스 하원, 2027년 예산안서 가상자산 과세안 제외…스테이블코인 전환·10만유로 자기보관 신고 빠졌다",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853487"
+        },
+        {
+          "title": "프랑스, 진통 끝 내년 예산안 확정…정부불신임안 4건 부결",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261219018600009"
+        },
+        {
+          "title": "佛의회, 진통끝에 내년 예산안 통과…정부불신임안 4건 부결",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261219_0003915897"
+        }
+      ]
+    },
+    {
+      "id": "레알마드리드",
+      "rank": 8,
+      "keyword": "레알마드리드",
+      "volumeLabel": "100+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 'How Mané and João Félix sparked Al-Nassr into the Saudi Super Cup final…' (VAVEL.com) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '두바이 최초 자선 갈라 디너 개최… 레알 마드리드 재단 후원 위해 스타·레전드 한자리에' (뉴스와이어) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "How Mané and João Félix sparked Al-Nassr into the Saudi Super Cup final in Kuwait",
-          "source": "VAVEL.com",
-          "url": "https://www.vavel.com/en-us/soccer/2026/12/20/1284594-al-nassr-vs-al-kholood-live-score-saudi-pro-league.html"
+          "title": "두바이 최초 자선 갈라 디너 개최… 레알 마드리드 재단 후원 위해 스타·레전드 한자리에",
+          "source": "뉴스와이어",
+          "url": "https://www.newswire.co.kr/newsRead.php?no=1049965"
         },
         {
-          "title": "Video: historic welcome as Ronaldo sends Kuwaiti fans wild before the Super Cup",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/video-historic-welcome-as-ronaldo-sends-kuwaiti-fans-wild-before-the-super-cup/blt4def1f0876916767"
+          "title": "‘하피냐 멀티골’ 바르셀로나, 소시에다드 3-0 제압…10명으로 12연승",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853429"
         },
         {
-          "title": "Licensable picture: Al Kholood v Al Nassr - Saudi Super Cup",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/al-kholood-v-al-nassr-saudi-super-cup/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVE02"
+          "title": "화끈하게 몰아치고, 시원하게 꽂는다",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/21/ST3HDLO7IJC7ZLLJW2FQAJ25KI/"
         }
       ]
     },
     {
-      "id": "celta-vs-atlético",
-      "rank": 8,
-      "keyword": "celta vs atlético",
-      "volumeLabel": "100+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'La asistencia involuntaria de Cuti Romero hizo reencontrar con el triun…' (Clarin.com) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "La asistencia involuntaria de Cuti Romero hizo reencontrar con el triunfo al Atlético de Madrid, sin Julián Alvarez, contra el Celta",
-          "source": "Clarin.com",
-          "url": "https://www.clarin.com/deportes/celta-vigo-vs-atletico-madrid-cuti-romero-julian-alvarez-resultado-va-minuto-minuto_0_vaFutVkils.html"
-        },
-        {
-          "title": "Marcos Llorente rompe 847 días sin marcar en LaLiga con un golazo",
-          "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/novedades/marcos-llorente-rompe-847-dias-sin-marcar-en-laliga-con-un-g-3bceff"
-        },
-        {
-          "title": "¡EN VIVO! Arsenal y Manchester United juegan un partidazo en la Premier League",
-          "source": "ESPN Deportes",
-          "url": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17661804/arsenal-vs-manchester-united-por-la-premier-league-equipo-fecha-hora-y-tv-en-vivo"
-        }
-      ]
-    },
-    {
-      "id": "대진연",
+      "id": "알라베스-대-엘체",
       "rank": 9,
-      "keyword": "대진연",
+      "keyword": "알라베스 대 엘체",
       "volumeLabel": "100+",
-      "startedLabel": "3시간 전",
+      "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '캠퍼스 난입한 유튜버·외부단체…대학생들 \"정쟁의 도구 불쾌\"' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '알라베스, 엘체 2-0 제압…9경기 연속 무패' (재경일보) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "캠퍼스 난입한 유튜버·외부단체…대학생들 \"정쟁의 도구 불쾌\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261219038900004"
+          "title": "알라베스, 엘체 2-0 제압…9경기 연속 무패",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1181694"
+        }
+      ]
+    },
+    {
+      "id": "프리미어리그-순위",
+      "rank": 10,
+      "keyword": "프리미어리그 순위",
+      "volumeLabel": "100+",
+      "startedLabel": "4시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '탐색전 할 시간이 어딨어? ‘초전박살’ EPL···“킥오프 후 15분이 무섭다” 확 바뀐 득점공식, 왜?' (경향신문) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "탐색전 할 시간이 어딨어? ‘초전박살’ EPL···“킥오프 후 15분이 무섭다” 확 바뀐 득점공식, 왜?",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612161548011"
         },
         {
-          "title": "조희대 대법원장 탄핵 찬반 집회 대학가 확산…외부 정치세력 개입 우려",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787700"
+          "title": "2026/27 잉글랜드 프리미어 리그 순위 - 16라운드 (최신)",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/bxh-ngoai-hang-anh-2026-27-vong-16-moi-nhat"
         },
         {
-          "title": "시국선언 논란의 대진연…혈세 1500만원의 연결고리 [혈세 누수 탐지기]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612189286H"
+          "title": "프리미어리그 경기 결과 (12월 15일): 최신 스코어·일정·기록 | All Football",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/competition/4"
         }
       ]
     }
