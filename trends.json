@@ -1,286 +1,242 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2026-12-27T05:26:17.698Z",
+  "updatedAt": "2026-12-27T11:59:30.858Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "퇴직",
+      "id": "이다현",
       "rank": 1,
-      "keyword": "퇴직",
-      "volumeLabel": "2000+",
-      "startedLabel": "1시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '정부, 2조원 규모 중기퇴직연기금 벤처투자 허용 추진' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "정부, 2조원 규모 중기퇴직연기금 벤처투자 허용 추진",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261224159000030"
-        },
-        {
-          "title": "'1.9조원' 중기 퇴직연기금, 벤처투자 빗장 푼다",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261227_0003924716"
-        },
-        {
-          "title": "정부, 2조 규모 중기퇴직연금기금 벤처투자조합 출자 허용",
-          "source": "글로벌경제신문",
-          "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892053"
-        }
-      ]
-    },
-    {
-      "id": "손태진",
-      "rank": 2,
-      "keyword": "손태진",
+      "keyword": "이다현",
       "volumeLabel": "1000+",
       "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[ET포토] 손태진, '조각 수트핏'' (전자신문) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '\"나 하나 때문에 한국 선수들이 욕먹을까 봐…\" 日 진출한 女배구 국대의 고백…힘들어도 티조차 못 내는 이유' (조선일보) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "[ET포토] 손태진, '조각 수트핏'",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261227000119"
-        },
-        {
-          "title": "[포토] 지상렬, 유쾌한 남자",
+          "title": "\"나 하나 때문에 한국 선수들이 욕먹을까 봐…\" 日 진출한 女배구 국대의 고백…힘들어도 티조차 못 내는 이유",
           "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/GBRTANLCGM2DKOBXGBRTCZBRHA/"
+          "url": "https://www.chosun.com/sports/volleyball/2026/12/27/GA3DIOLEMMYGCYTGHA2DOZLDME/"
         },
         {
-          "title": "연예대상 참석한 엄지인 아나운서",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISI20261226_0021580310"
+          "title": "일본 국대 많은 팀 소속 진출 첫해 올스타 선정 “난 한국에서 온 22번”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612271925015"
+        },
+        {
+          "title": "\"그냥 배구에 미쳐 있다\"…이다현이 일본에서 마주한 충격과 깨달음",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261227000141"
         }
       ]
     },
     {
-      "id": "조세",
+      "id": "sll",
+      "rank": 2,
+      "keyword": "sll",
+      "volumeLabel": "2000+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "Google Trends에서 검색량이 빠르게 늘어난 검색어로 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": []
+    },
+    {
+      "id": "소방관",
       "rank": 3,
-      "keyword": "조세",
-      "volumeLabel": "500+",
+      "keyword": "소방관",
+      "volumeLabel": "1000+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[전문가 칼럼] 싸우지 않고도 이기는 사람' (조세금융신문) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '혈관육종 공상 인정받은 김영국 소방관, 8년 투병 끝 별세' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "[전문가 칼럼] 싸우지 않고도 이기는 사람",
-          "source": "조세금융신문",
-          "url": "https://tfmedia.co.kr/mobile/article.html?no=210119"
-        },
-        {
-          "title": "10년 거주 1주택 양도 기본공제 2500만원⋯다주택 중과 한시 완화 [2027 새해부터 달라지는 세법]",
-          "source": "조세일보",
-          "url": "https://m.joseilbo.com/news/view.htm?newsid=582527"
-        },
-        {
-          "title": "[경제포커스] 부동산 세금의 시간, 선거의 시간",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/opinion/economic_focus/2026/12/23/3EYTN6RTYJAUDMDLFMTRGKXQMI/"
-        }
-      ]
-    },
-    {
-      "id": "음주-운전",
-      "rank": 4,
-      "keyword": "음주 운전",
-      "volumeLabel": "500+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '고창 30㎝ 폭설 속 만취 역주행…미성년 손녀 등 3명 다쳐' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "고창 30㎝ 폭설 속 만취 역주행…미성년 손녀 등 3명 다쳐",
+          "title": "혈관육종 공상 인정받은 김영국 소방관, 8년 투병 끝 별세",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261226051800055"
+          "url": "https://www.yna.co.kr/view/AKR20261227034600065"
         },
         {
-          "title": "어린 아이 태우고…음주운전한 엄마·할아버지",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261227132003nwh"
-        },
-        {
-          "title": "4세 손녀 태우고 음주운전…역주행하다 SUV 들이받은 60대 남성",
+          "title": "소방관 첫 혈관육종 공무상 재해 인정…김영국 소방관 별세",
           "source": "동아일보",
-          "url": "https://www.donga.com/news/Society/article/all/20261227/135269941/2"
+          "url": "https://www.donga.com/news/People/article/all/20261227/135272969/1"
+        },
+        {
+          "title": "혈관육종암 첫 공상 인정 인천 김영국 소방관 별세…동료 권익 향상에도 헌신",
+          "source": "기호일보",
+          "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045328"
         }
       ]
     },
     {
-      "id": "보험-사기",
-      "rank": 5,
-      "keyword": "보험 사기",
-      "volumeLabel": "500+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '“멀쩡한 내 차가 사고차라네요”…AI로 파손사진 ‘뚝딱’ 보험금 청구' (매일경제) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "“멀쩡한 내 차가 사고차라네요”…AI로 파손사진 ‘뚝딱’ 보험금 청구",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12243454"
-        },
-        {
-          "title": "\"이빨 깨졌어요\"···다친 사람 없는데, 진료기록은 50회 [거짓을 청구하다]",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612181009288802"
-        },
-        {
-          "title": "실비로 피부 시술받은 환자, 보험사기로 조사받는다면",
-          "source": "로톡",
-          "url": "https://www.lawtalk.co.kr/posts/235643"
-        }
-      ]
-    },
-    {
-      "id": "계엄",
-      "rank": 6,
-      "keyword": "계엄",
-      "volumeLabel": "500+",
+      "id": "달력",
+      "rank": 4,
+      "keyword": "달력",
+      "volumeLabel": "1000+",
       "startedLabel": "3시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '전국 법원 2주 휴정…윤석열 등 계엄 재판은 계속' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '“2021년 다이어리 버리지 말걸” 2027년 달력과 완전 똑같아…이런 이유였네' (경향신문) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "전국 법원 2주 휴정…윤석열 등 계엄 재판은 계속",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261226048300004"
+          "title": "“2021년 다이어리 버리지 말걸” 2027년 달력과 완전 똑같아…이런 이유였네",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612261200001"
         },
         {
-          "title": "전국 법원, 2주간 휴정기…내란 혐의 재판은 계속",
-          "source": "아시아투데이",
-          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010457"
+          "title": "2021년 달력, 내년에 또 쓴다?…날짜·요일 `판박이`지만 주의할 점은",
+          "source": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122710051221246"
         },
         {
-          "title": "격동의 법원 2주 휴정기, 내란 재판 계속…판사 사표 이어질지 주목",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612260600237724"
-        }
-      ]
-    },
-    {
-      "id": "lng선",
-      "rank": 7,
-      "keyword": "lng선",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'HD현대·한화오션에 도전장…日, 5조원 투입해 LNG선 부활' (한국경제) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "HD현대·한화오션에 도전장…日, 5조원 투입해 LNG선 부활",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612273665i"
-        },
-        {
-          "title": "한화오션, '초대형 돛' 단 두 번째 LNG선 日 선사에 인도",
-          "source": "리드경제",
-          "url": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=12203"
-        },
-        {
-          "title": "日, 조선업 지원 재원에 외국무역선 과세 활용…세수증가분 투입",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261221082800073"
-        }
-      ]
-    },
-    {
-      "id": "한국경제",
-      "rank": 8,
-      "keyword": "한국경제",
-      "volumeLabel": "200+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '\"AI 거품 터지면 韓·대만 최대 피해…세계 경제 1조7000억달러 증발\"' (한국경제) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "\"AI 거품 터지면 韓·대만 최대 피해…세계 경제 1조7000억달러 증발\"",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612273498i"
-        },
-        {
-          "title": "AI 데이터센터 투자 경쟁의 그늘…S&P 신용평가에 기업 부채 부담 부각",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855306"
-        },
-        {
-          "title": "내년 한 해만 1000조 빌린다…美테크기업 빚, 한국 덮치나 [팩플]",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261223120042565"
-        }
-      ]
-    },
-    {
-      "id": "강원랜드",
-      "rank": 9,
-      "keyword": "강원랜드",
-      "volumeLabel": "100+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '강원랜드, 하이원 승강기에 ‘디지털 안전망’…AIoT 장치 50대 도입[PS]' (스포츠동아) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "강원랜드, 하이원 승강기에 ‘디지털 안전망’…AIoT 장치 50대 도입[PS]",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/economy/article/all/20261226/135268924/1"
-        },
-        {
-          "title": "승강기안전공단, 하이원리조트 승강기 원격 관리",
-          "source": "메트로신문",
-          "url": "https://www.metroseoul.co.kr/article/20261224500421"
-        },
-        {
-          "title": "강원랜드, 동계시즌 안전사고 예방 특별점검",
-          "source": "강원도민일보",
-          "url": "https://www.kado.net/news/curationView.html?idxno=2092159"
-        }
-      ]
-    },
-    {
-      "id": "12월-27일",
-      "rank": 10,
-      "keyword": "12월 27일",
-      "volumeLabel": "100+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[오늘의 운세] 2026년 12월 26일 띠별 운세' (이데일리) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "[오늘의 운세] 2026년 12월 26일 띠별 운세",
+          "title": "\"2021년 달력 있나요?\"…내년엔 새 달력 안 사도 되는 까닭",
           "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01108646645682456&mediaCodeNo=257"
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01085686645682784&mediaCodeNo=257"
+        }
+      ]
+    },
+    {
+      "id": "김재중",
+      "rank": 5,
+      "keyword": "김재중",
+      "volumeLabel": "500+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '김재중 “母 암 투병 중, 오래오래 사셨으면” [2026 KBS 연예대상] - 스타투데이' (매일경제) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "김재중 “母 암 투병 중, 오래오래 사셨으면” [2026 KBS 연예대상] - 스타투데이",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12243410"
         },
         {
-          "title": "[오늘의 운세] 12월 27일 띠별-별자리 운세",
-          "source": "남도일보",
-          "url": "https://www.namdonews.com/news/articleView.html?idxno=933048"
+          "title": "김재중·이찬원, 인기상 수상! | KBS 261226 방송",
+          "source": "대한민국 대표 공영미디어 KBS",
+          "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026219287-01-000_MFSC6&program_code=T2026-0720&program_id=PS-2026219287-01-000&section_code=04&broadcast_complete_yn=N&section_id=28882"
         },
         {
-          "title": "[백운산 오늘의 운세] 2026년 12월 27일",
-          "source": "한국일보",
-          "url": "https://www.hankookilbo.com/news/article/A2026122410550000905"
+          "title": "[포토] 이정현, 사랑하는 딸과 함께",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/GY3TMMJYHEZGEY3EGI3DIN3EG4/"
+        }
+      ]
+    },
+    {
+      "id": "아프리카",
+      "rank": 6,
+      "keyword": "아프리카",
+      "volumeLabel": "500+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '[오피셜]'김민재 대충격' 결국 돈 때문에 아프리카행 공식발표! 휴가 복귀 하루만 케냐 간다…왕복 16시간 비행' (스포츠조선) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "[오피셜]'김민재 대충격' 결국 돈 때문에 아프리카행 공식발표! 휴가 복귀 하루만 케냐 간다…왕복 16시간 비행",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/football/2026-12-27/202612270100156240011744"
+        },
+        {
+          "title": "‘김민재, 겨울 휴식기에 아프리카로 떠난다’…뮌헨, 주축 선수 줄부상에도 ‘72억’ 친선경기 강행→“몸 상태 좋은 모든 선수 출전할 것”",
+          "source": "인터풋볼",
+          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701550"
+        },
+        {
+          "title": "팀은 만신창이인데 돈 벌러 아프리카 간다...김민재의 바이에른, 72억 친선경기 강행, 콤파니 \"가야 한다\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/19/GRSWMNRSGQ3DKZTFMVSTMMJUGM/"
+        }
+      ]
+    },
+    {
+      "id": "메가프로젝트",
+      "rank": 7,
+      "keyword": "메가프로젝트",
+      "volumeLabel": "100+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 'AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수' (지디넷코리아) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수",
+          "source": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261224225112"
+        },
+        {
+          "title": "\"R&D 새로운 판과 철학 필요\"···3대 메가 프로젝트 성공 방안 토론",
+          "source": "헬로디디",
+          "url": "https://www.hellodd.com/news/articleView.html?idxno=114329"
+        },
+        {
+          "title": "\"韓 마지막 골든타임 2년…인프라 확충·국산화로 판 뒤집어야\"",
+          "source": "연합뉴스 한민족센터",
+          "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1457984"
+        }
+      ]
+    },
+    {
+      "id": "영탁",
+      "rank": 8,
+      "keyword": "영탁",
+      "volumeLabel": "100+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 ''열린음악회 라인업' 김장훈·영탁·이은결 총출동' (국제뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "'열린음악회 라인업' 김장훈·영탁·이은결 총출동",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793675"
+        },
+        {
+          "title": "열린음악회 오늘(27일) 출연진·곡명…김장훈, 이은결, 영탁",
+          "source": "더페어",
+          "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98893"
+        },
+        {
+          "title": "김장훈 열린음악회서 영탁과 “조인트 콘서트 형식”",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1200938"
+        }
+      ]
+    },
+    {
+      "id": "허찬미",
+      "rank": 9,
+      "keyword": "허찬미",
+      "volumeLabel": "100+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '허찬미 송가인표 진도 대파김치 팬 5명에 쏜다' (전남일보|진일보) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "허찬미 송가인표 진도 대파김치 팬 5명에 쏜다",
+          "source": "전남일보|진일보",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098625"
+        },
+        {
+          "title": "‘불금’ 허찬미, 립싱크 의심 부른 라이브…김용빈과 재대결서 승리",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261226/135268845/1"
+        },
+        {
+          "title": "‘불타는 금요일’ 크리스마스 특집 2주 연속 무승부 기록",
+          "source": "전남일보|진일보",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098615"
         }
       ]
     }
