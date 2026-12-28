@@ -1,286 +1,286 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2026-12-28T10:14:25.299Z",
+  "updatedAt": "2026-12-28T21:02:54.160Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "탄핵",
+      "id": "삼성",
       "rank": 1,
-      "keyword": "탄핵",
-      "volumeLabel": "20000+",
-      "startedLabel": "2시간 전",
+      "keyword": "삼성",
+      "volumeLabel": "2000+",
+      "startedLabel": "6시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[속보] 헌재, 재판관 회피 않기로…\"현재 구성 그대로 조희대 탄핵심판 진행\"' (연합뉴스TV) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점…삼성과 정면 승부' (한국경제) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "[속보] 헌재, 재판관 회피 않기로…\"현재 구성 그대로 조희대 탄핵심판 진행\"",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261228182028ahU"
+          "title": "[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점…삼성과 정면 승부",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612285925i"
         },
         {
-          "title": "[속보] 헌법재판소 \"조희대 탄핵심판, 재판관 회피 없이 진행\"",
+          "title": "삼전닉스, 7세대 AI메모리 ‘HBM4E’ 패권전쟁 본격화",
+          "source": "동아비즈니스리뷰",
+          "url": "https://dbr.donga.com/kfocus/view/article_no/4244"
+        },
+        {
+          "title": "SK하닉 \"HBM4E 8단 양산\"‥주도권 경쟁 치열",
           "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/10003689_36918.html"
-        },
-        {
-          "title": "\"대법관 불러야\" vs \"재판독립 문제\"…曺탄핵 양측 논리 팽팽",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261228127500004"
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003496_37012.html"
         }
       ]
     },
     {
-      "id": "권력-분립",
+      "id": "옥주현",
       "rank": 2,
-      "keyword": "권력 분립",
-      "volumeLabel": "5000+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[단독] 대학 공동행동 “정치권, 유의미한 응답 없다…대화 요건 충족 안 돼”' (한겨레) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "[단독] 대학 공동행동 “정치권, 유의미한 응답 없다…대화 요건 충족 안 돼”",
-          "source": "한겨레",
-          "url": "https://www.hani.co.kr/arti/society/society_general/1294023.html"
-        },
-        {
-          "title": "세종대 99.6% '탄핵규탄' 결의 가결…27개 대학으로 늘어(종합)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261228043951004"
-        },
-        {
-          "title": "與 만난 대학생들, '조희대 탄핵' 쓴소리 \"청취가 소통인 건 아냐\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/10003615_36911.html"
-        }
-      ]
-    },
-    {
-      "id": "강남구",
-      "rank": 3,
-      "keyword": "강남구",
+      "keyword": "옥주현",
       "volumeLabel": "2000+",
-      "startedLabel": "2시간 전",
+      "startedLabel": "7시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '고가 아파트 톱50, 47개월 만에 최대 하락' (조선일보) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '핑클, 22년 만에 완전체 활동 재개…KBS, 설 특집 ‘나우핑클’ 편성' (KBS 뉴스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "고가 아파트 톱50, 47개월 만에 최대 하락",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/real_estate/2026/12/28/GEMQIAECPJBS3G2FPY4ZEC64GE/"
-        },
-        {
-          "title": "[포토]서울 아파트값 상승 둔화",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=04050806645683112&mediaCodeNo=257"
-        },
-        {
-          "title": "서울 아파트값, 3주째 내리고 전셋값은 97주째 올랐다",
-          "source": "네이버페이 머니스토리",
-          "url": "https://story.pay.naver.com/content/4272"
-        }
-      ]
-    },
-    {
-      "id": "방탄소년단",
-      "rank": 4,
-      "keyword": "방탄소년단",
-      "volumeLabel": "2000+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[NOTICE] Update on Legal Proceedings Aga' (Weverse) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "[NOTICE] Update on Legal Proceedings Aga",
-          "source": "Weverse",
-          "url": "https://weverse.io/tws/notice/42099"
-        },
-        {
-          "title": "방탄소년단, 악성 게시물·스토킹·사칭 싹 다 '법적 조치' 취한다[공식]",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MU2WCM3BGEZDMM3GGE3GCNTDGA/"
-        },
-        {
-          "title": "방탄소년단, 악플러 끝까지 추적…\"익명 뒤에 숨어도 처벌된다\"",
-          "source": "디스패치",
-          "url": "https://www.dispatch.co.kr/2352735"
-        }
-      ]
-    },
-    {
-      "id": "이해욱",
-      "rank": 5,
-      "keyword": "이해욱",
-      "volumeLabel": "1000+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'DL이앤씨 노조, '갑질 논란' 이해욱 회장 경찰 고소' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "DL이앤씨 노조, '갑질 논란' 이해욱 회장 경찰 고소",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/10003642_36918.html"
-        },
-        {
-          "title": "'갑질 논란' 회장에 경고 \"31일까지 사과 없으면 셧다운\"",
-          "source": "OhmyNews",
-          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297984"
-        },
-        {
-          "title": "한겨울 바닥에 앉은 건설노동자",
-          "source": "노컷뉴스",
-          "url": "https://www.nocutnews.co.kr/news/6627797"
-        }
-      ]
-    },
-    {
-      "id": "장동혁",
-      "rank": 6,
-      "keyword": "장동혁",
-      "volumeLabel": "500+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[단독] 여당 최고위서 “탄핵소추·법률대리인단, 정치적 메시지·SNS 자제해야”…여론전 속 내부 단속' (경향신문) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "[단독] 여당 최고위서 “탄핵소추·법률대리인단, 정치적 메시지·SNS 자제해야”…여론전 속 내부 단속",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612281728001"
-        },
-        {
-          "title": "국민의힘, 시국선언 대학생들 만난다…30일 국회서 좌담회",
-          "source": "매일신문",
-          "url": "https://www.imaeil.com/page/view/2026122817390750854"
-        },
-        {
-          "title": "4박 5일 도보투쟁 마친 장동혁 \"커다란 들불 만들 때\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/politics/assembly/2026/12/28/67BYMQ3HFFBQDNAOHEWZCWGNUI/"
-        }
-      ]
-    },
-    {
-      "id": "황연주",
-      "rank": 7,
-      "keyword": "황연주",
-      "volumeLabel": "500+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '여자 프로배구 현대건설, 31일 홈경기서 황연주 은퇴식' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "여자 프로배구 현대건설, 31일 홈경기서 황연주 은퇴식",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261228122300007"
-        },
-        {
-          "title": "[기고] 꽃은 한 번만 피는 것이 아니다",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261228000130"
-        },
-        {
-          "title": "V-리그 레전드! '꽃사슴' 황연주 은퇴식 열린다...2026년 마지막 날 개최 [공식발표]",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261227230103846"
-        }
-      ]
-    },
-    {
-      "id": "이스라엘",
-      "rank": 8,
-      "keyword": "이스라엘",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '추경호 대구광역시장, 이스라엘 신임 대사 접견...경제·문화 교류 논의' (국제뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "추경호 대구광역시장, 이스라엘 신임 대사 접견...경제·문화 교류 논의",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794461"
-        },
-        {
-          "title": "대구시·이스라엘, AI·사이버보안·반도체·바이오 기술 협력 확대 논의",
-          "source": "경북일보",
-          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095834"
-        },
-        {
-          "title": "추경호 대구시장, 주한 이스라엘 대사 접견… 첨단산업·문화예술 교류 확대 논의",
-          "source": "OMATE 시니어",
-          "url": "https://www.omate.kr/news/articleView.html?idxno=60703"
-        }
-      ]
-    },
-    {
-      "id": "노종면",
-      "rank": 9,
-      "keyword": "노종면",
-      "volumeLabel": "100+",
-      "startedLabel": "1시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '노종면 \"李 파기환송 때‥판사 탄핵해 손발 묶자는 얘기 나와\"' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "노종면 \"李 파기환송 때‥판사 탄핵해 손발 묶자는 얘기 나와\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/10003618_36911.html"
-        },
-        {
-          "title": "與, 李 재판 막으려 고법 판사 탄핵까지 논의 했다 … \"판사 '손발' 묶어야\"",
-          "source": "뉴데일리",
-          "url": "https://www.newdaily.co.kr/site/data/html/2026/12/28/2026122850140.html"
-        },
-        {
-          "title": "노종면 “이재명 파기환송 당시 ‘고법 판사 탄핵’ 당내 주장도”",
+          "title": "핑클, 22년 만에 완전체 활동 재개…KBS, 설 특집 ‘나우핑클’ 편성",
           "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8749737"
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8749736"
+        },
+        {
+          "title": "이효리→성유리, 22년 만 '핑클' 컴백에 진심..멤버들 나란히 '열혈' 홍보",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/MM4GIMBSG5TGCYZZMEZTGMDBG4/"
+        },
+        {
+          "title": "핑클, 2월 설특집쇼 ‘나우핑클’ 선보인다",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11641729"
         }
       ]
     },
     {
-      "id": "파라타항공",
-      "rank": 10,
-      "keyword": "파라타항공",
-      "volumeLabel": "100+",
-      "startedLabel": "2시간 전",
+      "id": "서울-이랜드-fc",
+      "rank": 3,
+      "keyword": "서울 이랜드 fc",
+      "volumeLabel": "1000+",
+      "startedLabel": "7시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '진격의 파라타항공…대한항공 다음으로 국제선 손님 늘었다' (파이낸셜뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '[공식발표] \"목표는 오직 승격뿐!\" 서울E, 양발 풀백 김주성 품었다...'K리그2 베스트 11급' 수비수로 측면 보강 성공' (조선일보) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "진격의 파라타항공…대한항공 다음으로 국제선 손님 늘었다",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612271259243664"
+          "title": "[공식발표] \"목표는 오직 승격뿐!\" 서울E, 양발 풀백 김주성 품었다...'K리그2 베스트 11급' 수비수로 측면 보강 성공",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/football/2026/12/28/HFRWCM3FMRRWKZTDGJRTONRWGM/"
         },
         {
-          "title": "파라타항공, 국제선 운항 신뢰성 ‘A+’… 취항 1년여 만에 국적사 평균 상회",
-          "source": "브릿지경제",
-          "url": "https://www.viva100.com/article/20261227500472"
+          "title": "K리그2 서울이랜드, 측면 수비수 김주성 영입",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261228_0003926662"
         },
         {
-          "title": "파라타항공, 정시성·운항 신뢰성 입증…국제선 A+·국내선 A 등급",
-          "source": "아시아투데이",
-          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010578"
+          "title": "서울 이랜드, ‘공격형 풀백’ 김주성 영입 “목표는 오직 승격뿐”",
+          "source": "스포츠월드",
+          "url": "https://www.sportsworldi.com/newsView/20261228511765"
+        }
+      ]
+    },
+    {
+      "id": "달-착륙",
+      "rank": 4,
+      "keyword": "달 착륙",
+      "volumeLabel": "500+",
+      "startedLabel": "7시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거' (주간경향) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거",
+          "source": "주간경향",
+          "url": "https://weekly.khan.co.kr/article/202612281611001"
+        },
+        {
+          "title": "달 착륙 조작설, AI가 54년 전 영상을 분석했더니…중력가속도 1.75의 의미는? > 뉴스",
+          "source": "진해신문",
+          "url": "https://www.xn--z92b13lg5f73m.com/bbs/board.php?bo_table=news&wr_id=3625"
+        },
+        {
+          "title": "달 착륙 조작설 반박할 새 단서…AI가 계산한 중력가속도",
+          "source": "Dosya Haber",
+          "url": "https://dosyahaber.com/post/ko-c054af3a-17537384628869"
+        }
+      ]
+    },
+    {
+      "id": "카카오",
+      "rank": 5,
+      "keyword": "카카오",
+      "volumeLabel": "200+",
+      "startedLabel": "7시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '카카오모빌리티, 서울시 자율주행 사업 연장…안전 기능 강화' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "카카오모빌리티, 서울시 자율주행 사업 연장…안전 기능 강화",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228037900017"
+        },
+        {
+          "title": "카카오T 텃밭 흔드는 티머니GO·셔클…강남 심야 자율주행택시 '3파전'",
+          "source": "Daum",
+          "url": "https://v.daum.net/v/KO1fb7tWdM"
+        },
+        {
+          "title": "티머니모빌리티, 티머니GO서 서울 자율주행택시 호출 서비스 개시",
+          "source": "로이슈",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612281146597809204ead0791_12"
+        }
+      ]
+    },
+    {
+      "id": "서울-경전철-서부선",
+      "rank": 6,
+      "keyword": "서울 경전철 서부선",
+      "volumeLabel": "200+",
+      "startedLabel": "8시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '[속보]서부선 민자투자사업자 재공고 불발···서울시 ‘재정사업’ 전환한다' (경향신문) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "[속보]서부선 민자투자사업자 재공고 불발···서울시 ‘재정사업’ 전환한다",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612281828001"
+        },
+        {
+          "title": "서울 서부선 민간사업자 모집 재공고에도 유찰…\"재정사업 전환\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228155800004"
+        },
+        {
+          "title": "서울 서부선 민자사업 끝내 무산…재정사업으로 전환 추진",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20131854"
+        }
+      ]
+    },
+    {
+      "id": "전라남도",
+      "rank": 7,
+      "keyword": "전라남도",
+      "volumeLabel": "100+",
+      "startedLabel": "6시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '함평군, 감염병 예방부터 결핵 관리까지…감염병 예방관리사업 평가 우수기관 선정' (스포츠동아) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "함평군, 감염병 예방부터 결핵 관리까지…감염병 예방관리사업 평가 우수기관 선정",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/region/article/all/20261228/135276659/1"
+        },
+        {
+          "title": "화순군보건소, 보건사업 평가 6관왕…특별교부세 5천만 원 확보",
+          "source": "아시아경제",
+          "url": "https://www.asiae.co.kr/realtime/sokbo_viewNew.htm?idxno=2026122816574470163"
+        },
+        {
+          "title": "영광군보건소, 보건의료 우수…기관 표창 5개 수상",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261222_0003918856"
+        }
+      ]
+    },
+    {
+      "id": "롯데그룹",
+      "rank": 8,
+      "keyword": "롯데그룹",
+      "volumeLabel": "100+",
+      "startedLabel": "6시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '2027년 새해 카운트다운, 광화문·명동 전광판 16곳서 동시에' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "2027년 새해 카운트다운, 광화문·명동 전광판 16곳서 동시에",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228050700004"
+        },
+        {
+          "title": "새해 창립 60주년 롯데…‘롯데월드타워’ 카운트다운 빛으로 물든다",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612281438001"
+        },
+        {
+          "title": "[포토타임] 롯데월드타워서 2만8000발 불꽃쇼…‘붉은 양의 해’ 밝힌다",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261227232318471"
+        }
+      ]
+    },
+    {
+      "id": "화사",
+      "rank": 9,
+      "keyword": "화사",
+      "volumeLabel": "100+",
+      "startedLabel": "7시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '젠슨 황이 좋아해서?…화사 30분 공연에 4억 원 썼다는 기업' (연합뉴스TV) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "젠슨 황이 좋아해서?…화사 30분 공연에 4억 원 썼다는 기업",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261228145411Oi7"
+        },
+        {
+          "title": "‘젠슨 황 픽’ 화사, 대만 행사 4억 출연료설에…프로모터 측 “전혀 사실 아냐”",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/hot-issues/12244593"
+        },
+        {
+          "title": "화사 공연료 4억원설…젠슨 황이 좋아하는 가수 부른 대만 기업",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02574806645683112"
+        }
+      ]
+    },
+    {
+      "id": "에이티즈",
+      "rank": 10,
+      "keyword": "에이티즈",
+      "volumeLabel": "100+",
+      "startedLabel": "7시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '에이티즈 소속사, 멤버 열애설에 \"허위 사실 유포 법적 대응\"' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "에이티즈 소속사, 멤버 열애설에 \"허위 사실 유포 법적 대응\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228080400005"
+        },
+        {
+          "title": "인천 투어 앞둔 에이티즈, 악플 전쟁 돌입...소속사 \"악성게시물·루머에 선처 없다\"",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261228580524"
+        },
+        {
+          "title": "“에이티즈 산, 연인과 성탄절 식사” 의혹에…소속사 “법적 대응”",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261228061611457"
         }
       ]
     }
