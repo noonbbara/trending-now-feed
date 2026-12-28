@@ -1,258 +1,286 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2026-12-27T22:06:39.822Z",
+  "updatedAt": "2026-12-28T02:19:24.467Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "박서진",
+      "id": "장례",
       "rank": 1,
-      "keyword": "박서진",
-      "volumeLabel": "1000+",
+      "keyword": "장례",
+      "volumeLabel": "5000+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '‘생애 첫 대상’ 김영희, “긴 터널 속, 지독히 외롭게 힘들었다”' (문화일보) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '3일장 치르는데 1700만원… 유족들은 장례 영수증에 한숨' (조선일보) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "‘생애 첫 대상’ 김영희, “긴 터널 속, 지독히 외롭게 힘들었다”",
-          "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11641380"
+          "title": "3일장 치르는데 1700만원… 유족들은 장례 영수증에 한숨",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/welfare-medical/2026/12/28/FWYONVQ2MNBB5JXUXCNBQIKLVA/"
         },
         {
-          "title": "박서진, ‘KBS 연예대상’ 대상 후보까지 올랐다…3년 연속 수상 쾌거",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/hot-issues/12243545"
-        },
-        {
-          "title": "[ET포토] 김종민, '올해의 예능인상 수상'",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261227000162"
-        }
-      ]
-    },
-    {
-      "id": "신인감독-김연경",
-      "rank": 2,
-      "keyword": "신인감독 김연경",
-      "volumeLabel": "500+",
-      "startedLabel": "1시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '오늘 밤 9시 마지막 승부…김연경 원더독스, 수퍼스 꺾고 기적 완성할까' (제민일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "오늘 밤 9시 마지막 승부…김연경 원더독스, 수퍼스 꺾고 기적 완성할까",
-          "source": "제민일보",
+          "title": "[장례식장의 경영학 1] 사망자 늘어도 장례식장 경영환경은 제각각",
+          "source": "상조장례뉴스",
           "url": ""
         },
         {
-          "title": "황연주, 이대로 은퇴하나…'신인감독 김연경', 대망의 마지막 경기",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01518646645682128&mediaCodeNo=257"
-        },
-        {
-          "title": "김연경·필승 원더독스, 77일간의 도전 마침표…프로 구단 창단 꿈 이룰까(‘신인감독2’)",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/HEZDENJRG5RDAMZWGQ4TKNZVG4/"
+          "title": "2026년 올해 상조·장례업계에 울린 가장 큰 경고음",
+          "source": "장례인뉴스",
+          "url": "https://www.sjtv.co.kr/m/view.php?idx=1769"
         }
       ]
     },
     {
-      "id": "ล-าด-บของ-แมนย-พบ-ฟอเรสต",
+      "id": "수출규제",
+      "rank": 2,
+      "keyword": "수출규제",
+      "volumeLabel": "500+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '트럼프 \"대중 반도체 수출통제법 서명 않고 발효 허용\"' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "트럼프 \"대중 반도체 수출통제법 서명 않고 발효 허용\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/world/article/10003492_36925.html"
+        },
+        {
+          "title": "코스피 소폭 하락 출발…외국인·기관, 장 초반 3500억 순매도",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1224056"
+        },
+        {
+          "title": "[특징주] 삼전·닉스, 미중 반도체 전운에 장초반 1%대 약세",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228034100008"
+        }
+      ]
+    },
+    {
+      "id": "연세대학교",
       "rank": 3,
-      "keyword": "ล าด บของ แมนย พบ ฟอเรสต",
+      "keyword": "연세대학교",
       "volumeLabel": "500+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 'ดูบอลสด แมนยู พบ น็อตติ้งแฮม ฟอเรสต์ ฟุตบอลพรีเมียร์ลีก อังกฤษ คืนนี้ เ…' (Sanook) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '교육부, 전국 대학에 '해외 IP 접속 제한' 등 보안 강화 권고' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "ดูบอลสด แมนยู พบ น็อตติ้งแฮม ฟอเรสต์ ฟุตบอลพรีเมียร์ลีก อังกฤษ คืนนี้ เวลา 23.30 น.",
-          "source": "Sanook",
-          "url": "https://www.sanook.com/sport/1674897/"
+          "title": "교육부, 전국 대학에 '해외 IP 접속 제한' 등 보안 강화 권고",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10003531_36918.html"
         },
         {
-          "title": "พรีเมียร์ลีก: แมนฯ ยูไนเต็ด ชนะ 2 นัดในเดือนเดียวเป็นครั้งแรกของฤดูกาล",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/th/article/100107963"
+          "title": "연세대서 계좌번호 등 개인정보 유출…수사 의뢰",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/MYH20261227008300038"
         },
         {
-          "title": "โปเช็ตติโน โว แมนยู สมควรชนะ ฟอเรสต์ แล้ว - หวัง แรชฟอร์ด อยู่กับทีมต่อ | Khaosod",
-          "source": "LINE TODAY",
-          "url": "https://today.line.me/th/v3/article/mWvYgoe"
+          "title": "연세대 두달만에 또 개인정보 사고…주민번호·병역정보까지 유출",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612271432001"
         }
       ]
     },
     {
-      "id": "재판",
+      "id": "이효리",
       "rank": 4,
-      "keyword": "재판",
-      "volumeLabel": "500+",
-      "startedLabel": "3시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '대법 \"법관 기피신청 기각 결정 전 재판절차 진행하면 무효\"' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "대법 \"법관 기피신청 기각 결정 전 재판절차 진행하면 무효\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261226043300004"
-        },
-        {
-          "title": "대법원, 기피신청 받은 법관 그대로 소송 진행 유죄 내린 원심 파기환송",
-          "source": "로이슈",
-          "url": "https://www.lawissue.co.kr/view.php?ud=2026122713104648029a8c8bf58f_12"
-        },
-        {
-          "title": "법관 기피신청 불복 중 재판 진행은 위법… 대법 “절차 효력 없어”",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/topics/law_firm/2026/12/28/6MM2QNO2MFGNBLFBGTNNCMAZHM/"
-        }
-      ]
-    },
-    {
-      "id": "프리미어리그",
-      "rank": 5,
-      "keyword": "프리미어리그",
-      "volumeLabel": "500+",
-      "startedLabel": "4시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 ''손흥민 넘어선' 맨시티 홀란, EPL 통산 149경기서 128골' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "'손흥민 넘어선' 맨시티 홀란, EPL 통산 149경기서 128골",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261227014900007"
-        },
-        {
-          "title": "뉴캐슬 1-2 시티, 2분 하이라이트",
-          "source": "Manchester City FC",
-          "url": "https://kr.mancity.com/citytv/mens/newcastle-1-2-city-2-minute-highlights-63933938"
-        },
-        {
-          "title": "'도나룸마가 또 사고 쳤다!' 상대에게 공 던져주고 철퍼덕→홀란 1골 1도움으로 수습...맨시티, 뉴캐슬 2-1 격파·2위 탈환",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261226170024921"
-        }
-      ]
-    },
-    {
-      "id": "คร-สต-ลพาเลซ-พบ-อาร-เซนอล",
-      "rank": 6,
-      "keyword": "คร สต ลพาเลซ พบ อาร เซนอล",
+      "keyword": "이효리",
       "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'พรีเมียร์ลีก: มิเกล อาร์เตตา กับ โทมัส แฟรงก์ เตรียมดวลกันเป็นครั้งที่ …' (懂球帝) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "พรีเมียร์ลีก: มิเกล อาร์เตตา กับ โทมัส แฟรงก์ เตรียมดวลกันเป็นครั้งที่ 11",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/th/article/100106742"
-        },
-        {
-          "title": "จ่าฝูงสะดุด อาร์เซนอล แค่เจ๊า พาเลซ ศึกพรีเมียร์ลีกนัด ลอนดอน ดาร์บีแมตช์ | Khaosod",
-          "source": "LINE TODAY",
-          "url": "https://today.line.me/th/v3/article/Yar2q6j"
-        },
-        {
-          "title": "ราย่า รับผิดหวัง อาร์เซน่อล โดน พาเลซ ตีเจ๊า ชี้ต้องใจเย็นกว่านี้",
-          "source": "Siamsport",
-          "url": "https://www.siamsport.co.th/football-international/premierleague/113794/"
-        }
-      ]
-    },
-    {
-      "id": "palace-vs-arsenal",
-      "rank": 7,
-      "keyword": "palace vs arsenal",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd a…' (BBC) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
-        },
-        {
-          "title": "Crystal Palace vs Bournemouth Premier League Match Centre",
-          "source": "Dave.Sport",
-          "url": "https://dave.sport/football/premier-league/2026-27/match/crystal-palace-vs-bournemouth/"
-        },
-        {
-          "title": "Crystal Palace v Arsenal Bet Builder Stats & Player Hit Rates",
-          "source": "Andy's Bet Club",
-          "url": "https://andysbetclub.co.uk/football-fixtures/crystal-palace-v-arsenal-20261227/bet-builder/"
-        }
-      ]
-    },
-    {
-      "id": "김다현",
-      "rank": 8,
-      "keyword": "김다현",
-      "volumeLabel": "100+",
       "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '\"재능 없이 노력하면 시간 낭비?\"---열일곱 가수 김다현 “시간이 늦는 거죠”' (하이테크정보) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '이상순, 미주신경 기능 저하 후유증 고백 “아직 괜찮지 않아”' (동아일보) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "\"재능 없이 노력하면 시간 낭비?\"---열일곱 가수 김다현 “시간이 늦는 거죠”",
-          "source": "하이테크정보",
-          "url": "https://www.hitech.co.kr/news/articleView.html?idxno=64345"
+          "title": "이상순, 미주신경 기능 저하 후유증 고백 “아직 괜찮지 않아”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Entertainment/article/all/20261227/135273349/1"
         },
         {
-          "title": "진안군, 김다현 자작곡 ‘마이산’으로 전국에 알린다",
-          "source": "동방일보",
-          "url": "https://www.dongbangilbo.co.kr/news/articleView.html?idxno=119670"
+          "title": "'이효리♥' 이상순, 미주신경기능저하 투병 후 안타까운 근황 \"아무것도 못하고 누워있어\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MI2GKNTFGUZGIOBQGY4DCOJYGE/"
         },
         {
-          "title": "미스트롯2 출신 가수 김다현, 노래로 ‘진안 마이산’ 전국에 알린다",
-          "source": "전북일보 인터넷신문",
-          "url": "https://www.jjan.kr/article/20261227500116"
+          "title": "“이 집을 누가 샀는데”라던 이상순…건강 이상 겪은 남편에게 2층 작업실 내준 이효리",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/entertain/12243864"
         }
       ]
     },
     {
-      "id": "이라크",
+      "id": "극우",
+      "rank": 5,
+      "keyword": "극우",
+      "volumeLabel": "200+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '김민석 친형 김민웅, 재계 총수 겨냥 ‘曺 탄핵반대 배후설’ 주장' (조선일보) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "김민석 친형 김민웅, 재계 총수 겨냥 ‘曺 탄핵반대 배후설’ 주장",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/28/MDYERZSTBZANJO6S5X4ETBT3AM/"
+        },
+        {
+          "title": "박원석 “김어준, 대학생 시위 ‘배후 조종’ 빌드업…지금 그 방송 나가면 안 돼”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612261136001"
+        },
+        {
+          "title": "잇따라 민주당 흔드는 친여 스피커... 野 “절연 선언부터”",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01804006645682784&mediaCodeNo=257"
+        }
+      ]
+    },
+    {
+      "id": "정치",
+      "rank": 6,
+      "keyword": "정치",
+      "volumeLabel": "200+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '김민석, 이언주·곽상언 ‘조희대 탄핵소추 취소’ 주장에 “징계 갈 수도”' (경향신문) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "김민석, 이언주·곽상언 ‘조희대 탄핵소추 취소’ 주장에 “징계 갈 수도”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612280959001"
+        },
+        {
+          "title": "박지원 \"호남서 曺 탄핵 강하게 지지…인사문제는 걱정\"",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612280949021838"
+        },
+        {
+          "title": "김민석 ‘曺 탄핵 기각’ 질문에 “내 거취 연결할 사안 아냐”",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/28/WNP5Q7YID5HJFAS4K66ZLU37YA/"
+        }
+      ]
+    },
+    {
+      "id": "연말정산",
+      "rank": 7,
+      "keyword": "연말정산",
+      "volumeLabel": "200+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '李대통령 \"언제까지 무료 보장될지 누가 알겠나\"...연일 AI 자립 강조' (지디넷코리아) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "李대통령 \"언제까지 무료 보장될지 누가 알겠나\"...연일 AI 자립 강조",
+          "source": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261227070602"
+        },
+        {
+          "title": "靑 AI수석 \"AI 독자기술 유무, 핵무기 보유 여부만큼 차이\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227032600001"
+        },
+        {
+          "title": "[단독] ‘독자 모델’ 강조 ‘모두의 AI’, ‘미국 GPT’로 이미지 생성",
+          "source": "시사저널",
+          "url": "https://www.sisajournal.com/news/articleView.html?idxno=398849"
+        }
+      ]
+    },
+    {
+      "id": "지역화폐",
+      "rank": 8,
+      "keyword": "지역화폐",
+      "volumeLabel": "200+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '아산시, 아산페이 올해 추진시책 중 으뜸' (브릿지경제) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "아산시, 아산페이 올해 추진시책 중 으뜸",
+          "source": "브릿지경제",
+          "url": "https://www.viva100.com/article/20261228500014"
+        },
+        {
+          "title": "천안·아산 시민 “지역화폐가 올해 최대뉴스”",
+          "source": "쿠키뉴스",
+          "url": "https://www.kukinews.com/article/view/kuk202612280019"
+        },
+        {
+          "title": "아산시민이 뽑은 올해 최고 시책은 '아산페이'…반도체·삼성 투자 뒤이어",
+          "source": "더팩트",
+          "url": "https://news.tf.co.kr/read/national/2405883.htm"
+        }
+      ]
+    },
+    {
+      "id": "중동",
       "rank": 9,
-      "keyword": "이라크",
+      "keyword": "중동",
+      "volumeLabel": "100+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '美밴스·베선트, 이란에 직접협상 제안 서한‥이란은 무응답' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "美밴스·베선트, 이란에 직접협상 제안 서한‥이란은 무응답",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/world/article/10003537_36925.html"
+        },
+        {
+          "title": "[국제경제 10대 뉴스-①] 미·이란 전쟁과 워시號 출범",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451459"
+        },
+        {
+          "title": "미국 밴스·베센트, 이란에 직접협상 제안 서한…이란은 무응답",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8749253"
+        }
+      ]
+    },
+    {
+      "id": "구제역",
+      "rank": 10,
+      "keyword": "구제역",
       "volumeLabel": "100+",
       "startedLabel": "3시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '유조선 5척 피격된 이라크…천궁-II 결제 지연 틈타 튀르키예·프랑스 공략' (글로벌이코노믹) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '청주·충주 농장 5곳서 구제역 추가 발생…가축 151마리 처분' (충청매일) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "유조선 5척 피격된 이라크…천궁-II 결제 지연 틈타 튀르키예·프랑스 공략",
-          "source": "글로벌이코노믹",
-          "url": "https://www.g-enews.com/article/Politics/2026/12/20261225184853692fbbec65dfb_1"
+          "title": "청주·충주 농장 5곳서 구제역 추가 발생…가축 151마리 처분",
+          "source": "충청매일",
+          "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120071"
         },
         {
-          "title": "이란 매체 \"호르무즈 인근서 유조선 4척 기뢰와 충돌\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261226051100109"
+          "title": "신용한 지사, 구제역 예방 특별지시 시군 시달…\"방역 강화\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261228_0003925488"
         },
         {
-          "title": "이란군 “호르무즈 해협서 유조선 4척 기뢰 충돌…화재 발생”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Inter/article/all/20261226/135269355/1"
+          "title": "충북도, 구제역 확산 방지 특별지시…추가 백신접종 나서",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794077"
         }
       ]
     }
