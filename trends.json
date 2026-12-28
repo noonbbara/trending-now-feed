@@ -1,286 +1,286 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2026-12-28T02:19:24.467Z",
+  "updatedAt": "2026-12-28T10:14:25.299Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "장례",
+      "id": "탄핵",
       "rank": 1,
-      "keyword": "장례",
-      "volumeLabel": "5000+",
+      "keyword": "탄핵",
+      "volumeLabel": "20000+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '3일장 치르는데 1700만원… 유족들은 장례 영수증에 한숨' (조선일보) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '[속보] 헌재, 재판관 회피 않기로…\"현재 구성 그대로 조희대 탄핵심판 진행\"' (연합뉴스TV) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "3일장 치르는데 1700만원… 유족들은 장례 영수증에 한숨",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/national/welfare-medical/2026/12/28/FWYONVQ2MNBB5JXUXCNBQIKLVA/"
+          "title": "[속보] 헌재, 재판관 회피 않기로…\"현재 구성 그대로 조희대 탄핵심판 진행\"",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261228182028ahU"
         },
         {
-          "title": "[장례식장의 경영학 1] 사망자 늘어도 장례식장 경영환경은 제각각",
-          "source": "상조장례뉴스",
-          "url": ""
+          "title": "[속보] 헌법재판소 \"조희대 탄핵심판, 재판관 회피 없이 진행\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10003689_36918.html"
         },
         {
-          "title": "2026년 올해 상조·장례업계에 울린 가장 큰 경고음",
-          "source": "장례인뉴스",
-          "url": "https://www.sjtv.co.kr/m/view.php?idx=1769"
+          "title": "\"대법관 불러야\" vs \"재판독립 문제\"…曺탄핵 양측 논리 팽팽",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228127500004"
         }
       ]
     },
     {
-      "id": "수출규제",
+      "id": "권력-분립",
       "rank": 2,
-      "keyword": "수출규제",
-      "volumeLabel": "500+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '트럼프 \"대중 반도체 수출통제법 서명 않고 발효 허용\"' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "트럼프 \"대중 반도체 수출통제법 서명 않고 발효 허용\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/world/article/10003492_36925.html"
-        },
-        {
-          "title": "코스피 소폭 하락 출발…외국인·기관, 장 초반 3500억 순매도",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1224056"
-        },
-        {
-          "title": "[특징주] 삼전·닉스, 미중 반도체 전운에 장초반 1%대 약세",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261228034100008"
-        }
-      ]
-    },
-    {
-      "id": "연세대학교",
-      "rank": 3,
-      "keyword": "연세대학교",
-      "volumeLabel": "500+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '교육부, 전국 대학에 '해외 IP 접속 제한' 등 보안 강화 권고' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "교육부, 전국 대학에 '해외 IP 접속 제한' 등 보안 강화 권고",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/10003531_36918.html"
-        },
-        {
-          "title": "연세대서 계좌번호 등 개인정보 유출…수사 의뢰",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/MYH20261227008300038"
-        },
-        {
-          "title": "연세대 두달만에 또 개인정보 사고…주민번호·병역정보까지 유출",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612271432001"
-        }
-      ]
-    },
-    {
-      "id": "이효리",
-      "rank": 4,
-      "keyword": "이효리",
-      "volumeLabel": "200+",
-      "startedLabel": "1시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '이상순, 미주신경 기능 저하 후유증 고백 “아직 괜찮지 않아”' (동아일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "이상순, 미주신경 기능 저하 후유증 고백 “아직 괜찮지 않아”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Entertainment/article/all/20261227/135273349/1"
-        },
-        {
-          "title": "'이효리♥' 이상순, 미주신경기능저하 투병 후 안타까운 근황 \"아무것도 못하고 누워있어\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MI2GKNTFGUZGIOBQGY4DCOJYGE/"
-        },
-        {
-          "title": "“이 집을 누가 샀는데”라던 이상순…건강 이상 겪은 남편에게 2층 작업실 내준 이효리",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/entertain/12243864"
-        }
-      ]
-    },
-    {
-      "id": "극우",
-      "rank": 5,
-      "keyword": "극우",
-      "volumeLabel": "200+",
-      "startedLabel": "1시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '김민석 친형 김민웅, 재계 총수 겨냥 ‘曺 탄핵반대 배후설’ 주장' (조선일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "김민석 친형 김민웅, 재계 총수 겨냥 ‘曺 탄핵반대 배후설’ 주장",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/politics/assembly/2026/12/28/MDYERZSTBZANJO6S5X4ETBT3AM/"
-        },
-        {
-          "title": "박원석 “김어준, 대학생 시위 ‘배후 조종’ 빌드업…지금 그 방송 나가면 안 돼”",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612261136001"
-        },
-        {
-          "title": "잇따라 민주당 흔드는 친여 스피커... 野 “절연 선언부터”",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01804006645682784&mediaCodeNo=257"
-        }
-      ]
-    },
-    {
-      "id": "정치",
-      "rank": 6,
-      "keyword": "정치",
-      "volumeLabel": "200+",
-      "startedLabel": "1시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '김민석, 이언주·곽상언 ‘조희대 탄핵소추 취소’ 주장에 “징계 갈 수도”' (경향신문) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "김민석, 이언주·곽상언 ‘조희대 탄핵소추 취소’ 주장에 “징계 갈 수도”",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612280959001"
-        },
-        {
-          "title": "박지원 \"호남서 曺 탄핵 강하게 지지…인사문제는 걱정\"",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612280949021838"
-        },
-        {
-          "title": "김민석 ‘曺 탄핵 기각’ 질문에 “내 거취 연결할 사안 아냐”",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/politics/assembly/2026/12/28/WNP5Q7YID5HJFAS4K66ZLU37YA/"
-        }
-      ]
-    },
-    {
-      "id": "연말정산",
-      "rank": 7,
-      "keyword": "연말정산",
-      "volumeLabel": "200+",
-      "startedLabel": "1시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '李대통령 \"언제까지 무료 보장될지 누가 알겠나\"...연일 AI 자립 강조' (지디넷코리아) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "李대통령 \"언제까지 무료 보장될지 누가 알겠나\"...연일 AI 자립 강조",
-          "source": "지디넷코리아",
-          "url": "https://zdnet.co.kr/view/?no=20261227070602"
-        },
-        {
-          "title": "靑 AI수석 \"AI 독자기술 유무, 핵무기 보유 여부만큼 차이\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261227032600001"
-        },
-        {
-          "title": "[단독] ‘독자 모델’ 강조 ‘모두의 AI’, ‘미국 GPT’로 이미지 생성",
-          "source": "시사저널",
-          "url": "https://www.sisajournal.com/news/articleView.html?idxno=398849"
-        }
-      ]
-    },
-    {
-      "id": "지역화폐",
-      "rank": 8,
-      "keyword": "지역화폐",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '아산시, 아산페이 올해 추진시책 중 으뜸' (브릿지경제) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "아산시, 아산페이 올해 추진시책 중 으뜸",
-          "source": "브릿지경제",
-          "url": "https://www.viva100.com/article/20261228500014"
-        },
-        {
-          "title": "천안·아산 시민 “지역화폐가 올해 최대뉴스”",
-          "source": "쿠키뉴스",
-          "url": "https://www.kukinews.com/article/view/kuk202612280019"
-        },
-        {
-          "title": "아산시민이 뽑은 올해 최고 시책은 '아산페이'…반도체·삼성 투자 뒤이어",
-          "source": "더팩트",
-          "url": "https://news.tf.co.kr/read/national/2405883.htm"
-        }
-      ]
-    },
-    {
-      "id": "중동",
-      "rank": 9,
-      "keyword": "중동",
-      "volumeLabel": "100+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '美밴스·베선트, 이란에 직접협상 제안 서한‥이란은 무응답' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "美밴스·베선트, 이란에 직접협상 제안 서한‥이란은 무응답",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/world/article/10003537_36925.html"
-        },
-        {
-          "title": "[국제경제 10대 뉴스-①] 미·이란 전쟁과 워시號 출범",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451459"
-        },
-        {
-          "title": "미국 밴스·베센트, 이란에 직접협상 제안 서한…이란은 무응답",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8749253"
-        }
-      ]
-    },
-    {
-      "id": "구제역",
-      "rank": 10,
-      "keyword": "구제역",
-      "volumeLabel": "100+",
+      "keyword": "권력 분립",
+      "volumeLabel": "5000+",
       "startedLabel": "3시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '청주·충주 농장 5곳서 구제역 추가 발생…가축 151마리 처분' (충청매일) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '[단독] 대학 공동행동 “정치권, 유의미한 응답 없다…대화 요건 충족 안 돼”' (한겨레) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "청주·충주 농장 5곳서 구제역 추가 발생…가축 151마리 처분",
-          "source": "충청매일",
-          "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120071"
+          "title": "[단독] 대학 공동행동 “정치권, 유의미한 응답 없다…대화 요건 충족 안 돼”",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/society/society_general/1294023.html"
         },
         {
-          "title": "신용한 지사, 구제역 예방 특별지시 시군 시달…\"방역 강화\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261228_0003925488"
+          "title": "세종대 99.6% '탄핵규탄' 결의 가결…27개 대학으로 늘어(종합)",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228043951004"
         },
         {
-          "title": "충북도, 구제역 확산 방지 특별지시…추가 백신접종 나서",
+          "title": "與 만난 대학생들, '조희대 탄핵' 쓴소리 \"청취가 소통인 건 아냐\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10003615_36911.html"
+        }
+      ]
+    },
+    {
+      "id": "강남구",
+      "rank": 3,
+      "keyword": "강남구",
+      "volumeLabel": "2000+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '고가 아파트 톱50, 47개월 만에 최대 하락' (조선일보) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "고가 아파트 톱50, 47개월 만에 최대 하락",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/real_estate/2026/12/28/GEMQIAECPJBS3G2FPY4ZEC64GE/"
+        },
+        {
+          "title": "[포토]서울 아파트값 상승 둔화",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04050806645683112&mediaCodeNo=257"
+        },
+        {
+          "title": "서울 아파트값, 3주째 내리고 전셋값은 97주째 올랐다",
+          "source": "네이버페이 머니스토리",
+          "url": "https://story.pay.naver.com/content/4272"
+        }
+      ]
+    },
+    {
+      "id": "방탄소년단",
+      "rank": 4,
+      "keyword": "방탄소년단",
+      "volumeLabel": "2000+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '[NOTICE] Update on Legal Proceedings Aga' (Weverse) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "[NOTICE] Update on Legal Proceedings Aga",
+          "source": "Weverse",
+          "url": "https://weverse.io/tws/notice/42099"
+        },
+        {
+          "title": "방탄소년단, 악성 게시물·스토킹·사칭 싹 다 '법적 조치' 취한다[공식]",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MU2WCM3BGEZDMM3GGE3GCNTDGA/"
+        },
+        {
+          "title": "방탄소년단, 악플러 끝까지 추적…\"익명 뒤에 숨어도 처벌된다\"",
+          "source": "디스패치",
+          "url": "https://www.dispatch.co.kr/2352735"
+        }
+      ]
+    },
+    {
+      "id": "이해욱",
+      "rank": 5,
+      "keyword": "이해욱",
+      "volumeLabel": "1000+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 'DL이앤씨 노조, '갑질 논란' 이해욱 회장 경찰 고소' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "DL이앤씨 노조, '갑질 논란' 이해욱 회장 경찰 고소",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10003642_36918.html"
+        },
+        {
+          "title": "'갑질 논란' 회장에 경고 \"31일까지 사과 없으면 셧다운\"",
+          "source": "OhmyNews",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297984"
+        },
+        {
+          "title": "한겨울 바닥에 앉은 건설노동자",
+          "source": "노컷뉴스",
+          "url": "https://www.nocutnews.co.kr/news/6627797"
+        }
+      ]
+    },
+    {
+      "id": "장동혁",
+      "rank": 6,
+      "keyword": "장동혁",
+      "volumeLabel": "500+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '[단독] 여당 최고위서 “탄핵소추·법률대리인단, 정치적 메시지·SNS 자제해야”…여론전 속 내부 단속' (경향신문) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "[단독] 여당 최고위서 “탄핵소추·법률대리인단, 정치적 메시지·SNS 자제해야”…여론전 속 내부 단속",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612281728001"
+        },
+        {
+          "title": "국민의힘, 시국선언 대학생들 만난다…30일 국회서 좌담회",
+          "source": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122817390750854"
+        },
+        {
+          "title": "4박 5일 도보투쟁 마친 장동혁 \"커다란 들불 만들 때\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/28/67BYMQ3HFFBQDNAOHEWZCWGNUI/"
+        }
+      ]
+    },
+    {
+      "id": "황연주",
+      "rank": 7,
+      "keyword": "황연주",
+      "volumeLabel": "500+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '여자 프로배구 현대건설, 31일 홈경기서 황연주 은퇴식' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "여자 프로배구 현대건설, 31일 홈경기서 황연주 은퇴식",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228122300007"
+        },
+        {
+          "title": "[기고] 꽃은 한 번만 피는 것이 아니다",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261228000130"
+        },
+        {
+          "title": "V-리그 레전드! '꽃사슴' 황연주 은퇴식 열린다...2026년 마지막 날 개최 [공식발표]",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261227230103846"
+        }
+      ]
+    },
+    {
+      "id": "이스라엘",
+      "rank": 8,
+      "keyword": "이스라엘",
+      "volumeLabel": "200+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '추경호 대구광역시장, 이스라엘 신임 대사 접견...경제·문화 교류 논의' (국제뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "추경호 대구광역시장, 이스라엘 신임 대사 접견...경제·문화 교류 논의",
           "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794077"
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794461"
+        },
+        {
+          "title": "대구시·이스라엘, AI·사이버보안·반도체·바이오 기술 협력 확대 논의",
+          "source": "경북일보",
+          "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095834"
+        },
+        {
+          "title": "추경호 대구시장, 주한 이스라엘 대사 접견… 첨단산업·문화예술 교류 확대 논의",
+          "source": "OMATE 시니어",
+          "url": "https://www.omate.kr/news/articleView.html?idxno=60703"
+        }
+      ]
+    },
+    {
+      "id": "노종면",
+      "rank": 9,
+      "keyword": "노종면",
+      "volumeLabel": "100+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '노종면 \"李 파기환송 때‥판사 탄핵해 손발 묶자는 얘기 나와\"' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "노종면 \"李 파기환송 때‥판사 탄핵해 손발 묶자는 얘기 나와\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10003618_36911.html"
+        },
+        {
+          "title": "與, 李 재판 막으려 고법 판사 탄핵까지 논의 했다 … \"판사 '손발' 묶어야\"",
+          "source": "뉴데일리",
+          "url": "https://www.newdaily.co.kr/site/data/html/2026/12/28/2026122850140.html"
+        },
+        {
+          "title": "노종면 “이재명 파기환송 당시 ‘고법 판사 탄핵’ 당내 주장도”",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8749737"
+        }
+      ]
+    },
+    {
+      "id": "파라타항공",
+      "rank": 10,
+      "keyword": "파라타항공",
+      "volumeLabel": "100+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '진격의 파라타항공…대한항공 다음으로 국제선 손님 늘었다' (파이낸셜뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "진격의 파라타항공…대한항공 다음으로 국제선 손님 늘었다",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612271259243664"
+        },
+        {
+          "title": "파라타항공, 국제선 운항 신뢰성 ‘A+’… 취항 1년여 만에 국적사 평균 상회",
+          "source": "브릿지경제",
+          "url": "https://www.viva100.com/article/20261227500472"
+        },
+        {
+          "title": "파라타항공, 정시성·운항 신뢰성 입증…국제선 A+·국내선 A 등급",
+          "source": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010578"
         }
       ]
     }
