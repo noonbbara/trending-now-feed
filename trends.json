@@ -1,288 +1,272 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2026-12-30T01:30:08.953Z",
+  "updatedAt": "2026-12-30T08:34:27.128Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "김정은",
+      "id": "ces",
       "rank": 1,
-      "keyword": "김정은",
+      "keyword": "ces",
+      "volumeLabel": "1000+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 'Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027' (samsung.com) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027",
+          "source": "samsung.com",
+          "url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027"
+        },
+        {
+          "title": "Samsung preps first 1,100 Hz QD-OLED panel for CES 2027 — new lineup also includes 5K and ultrawide displays",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/monitors/samsung-preps-first-1-100-hz-qd-oled-panel-for-ces-2027-new-lineup-also-includes-5k-and-ultrawide-displays"
+        },
+        {
+          "title": "Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027",
+          "source": "Samsung Display Newsroom",
+          "url": "https://global.samsungdisplay.com/31509"
+        }
+      ]
+    },
+    {
+      "id": "손태승",
+      "rank": 2,
+      "keyword": "손태승",
+      "volumeLabel": "1000+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '[단독] 공소청, ‘517억 부당대출’ 손태승 전 우리금융 회장 징역 10년 구형… 처남은 17년' (조선일보) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "[단독] 공소청, ‘517억 부당대출’ 손태승 전 우리금융 회장 징역 10년 구형… 처남은 17년",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/national_general/2026/12/30/BRRPJMJFMBGYZECGAA6F3DZI3E/"
+        },
+        {
+          "title": "'친인척 부당대출' 손태승 전 우리금융 회장 징역 10년 구형",
+          "source": "더팩트",
+          "url": "https://news.tf.co.kr/read/life/2407254.htm"
+        },
+        {
+          "title": "손태승 전 우리금융 회장 징역 10년 구형…현 경영진 취임 후에도 부당대출 1438억",
+          "source": "https://www.ppss.kr/",
+          "url": "https://www.ppss.kr/news/articleView.html?idxno=329319"
+        }
+      ]
+    },
+    {
+      "id": "김의겸",
+      "rank": 3,
+      "keyword": "김의겸",
+      "volumeLabel": "1000+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '“탄핵 인용 자신없다” 발언 논란에…김의겸, 사과 후 탄핵소추단서 자진 사임' (경향신문) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "“탄핵 인용 자신없다” 발언 논란에…김의겸, 사과 후 탄핵소추단서 자진 사임",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612301637001"
+        },
+        {
+          "title": "\"조희대 답변 회피\" vs \"위헌적 소추\"…장외 공방 계속",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261230164629il9"
+        },
+        {
+          "title": "\"사법부 공격! 유튜브만 봐도\" \"법률가가 어찌‥\" 탄식 [현장영상]",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10004235_36918.html"
+        }
+      ]
+    },
+    {
+      "id": "검찰",
+      "rank": 4,
+      "keyword": "검찰",
+      "volumeLabel": "500+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '[3보] 李대통령, 검찰총장 후보에 이정현 지명…공석 1년반 만' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "[3보] 李대통령, 검찰총장 후보에 이정현 지명…공석 1년반 만",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230126900001"
+        },
+        {
+          "title": "[속보] 이 대통령, 신임 검찰총장 후보에 이정현 현 직무대행 지명",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12335496"
+        },
+        {
+          "title": "이 대통령, 초대 공소청 수장에 이정현 현 직무대행 지명",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10004207_36911.html"
+        }
+      ]
+    },
+    {
+      "id": "박나래",
+      "rank": 5,
+      "keyword": "박나래",
+      "volumeLabel": "1000+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '박나래 ‘매니저 갑질’ 불기소…미등록 기획사 운영은 기소유예' (KBS 뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "박나래 ‘매니저 갑질’ 불기소…미등록 기획사 운영은 기소유예",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8751888"
+        },
+        {
+          "title": "박나래 ’매니저 갑질’ 불기소…미등록 기획사 운영은 기소유예",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261230171638Sjo"
+        },
+        {
+          "title": "\"술잔에 맞아\" 박나래 ‘매니저 갑질’ 무혐의…‘주사이모’ 의혹은?",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12335494"
+        }
+      ]
+    },
+    {
+      "id": "서경석",
+      "rank": 6,
+      "keyword": "서경석",
       "volumeLabel": "500+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '북한 김정은 \"트럼프에 여전히 좋은 감정…한국은 무조건 배척\"' (JTBC) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '‘육사 수석·서울대’ 서경석, 14세 딸 공부 안 시키는 이유…“알아서 하게 둬”' (스포츠동아) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "북한 김정은 \"트럼프에 여전히 좋은 감정…한국은 무조건 배척\"",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12335415"
-        },
-        {
-          "title": "김정은 \"트럼프에 여전히 좋은 감정‥한국은 무조건 배척해야\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/10004100_36911.html"
-        },
-        {
-          "title": "北 주창일 국무위원회 부위원장에…박정천 국무위원 재진입",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261230023300504"
-        }
-      ]
-    },
-    {
-      "id": "이란",
-      "rank": 2,
-      "keyword": "이란",
-      "volumeLabel": "200+",
-      "startedLabel": "1시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '국회 문턱넘은 청해부대 확대안…軍, 현지협조단 파견 등 준비' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "국회 문턱넘은 청해부대 확대안…軍, 현지협조단 파견 등 준비",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261229178100504"
-        },
-        {
-          "title": "청해부대 국회 동의안 통과에 이란 반발…임웅순, 이란 외교채널과 소통하나",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612300951516105"
-        },
-        {
-          "title": "이란, 파병연장안 가결에 “한국, 근시안적 결정 책임져야”",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751451"
-        }
-      ]
-    },
-    {
-      "id": "총학생회",
-      "rank": 3,
-      "keyword": "총학생회",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '제주대 총학생회장 사상 첫 탄핵…출석 579명 중 441명 찬성' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "제주대 총학생회장 사상 첫 탄핵…출석 579명 중 441명 찬성",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261230004800056"
-        },
-        {
-          "title": "대법원장 탄핵 ‘규탄’ 빼더니... 제주대 총학생회장 결국 탄핵됐다",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/national/regional/2026/12/30/ODPY7ETIB5HJREOGUR6VZSFIYE/"
-        },
-        {
-          "title": "曺탄핵 ‘규탄’ 뺀 제주대 총학회장, 학생들이 탄핵해 퇴진",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Politics/article/all/20261230/135289067/1"
-        }
-      ]
-    },
-    {
-      "id": "동구",
-      "rank": 4,
-      "keyword": "동구",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[오산소식] 독산성에서 2027 정미년 새해맞이 행사' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "[오산소식] 독산성에서 2027 정미년 새해맞이 행사",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261229148000061"
-        },
-        {
-          "title": "\"새해 첫 해 어디서 볼까\" 전국 해돋이 명소와 일출시간 정리",
-          "source": "이투데이",
-          "url": "https://bravo.etoday.co.kr/view/atc_view/20867"
-        },
-        {
-          "title": "하남시, 내년 1월 1일 유니온타워 전망대 조기 개방…‘2027 신년 해맞이’ 진행",
-          "source": "인천일보",
-          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340393"
-        }
-      ]
-    },
-    {
-      "id": "김대호",
-      "rank": 5,
-      "keyword": "김대호",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[사진]전현무,'나혼산으로 왔어요'' (Chosunbiz) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "[사진]전현무,'나혼산으로 왔어요'",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/29/GUYTSYZZMU3DAODFMRSTIZTGGY/"
-        },
-        {
-          "title": "유재석 10번째냐 김연경 첫 대상이냐…전현무 “2파전” 기안84 “연경이가 받을 것 같다”",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=856135"
-        },
-        {
-          "title": "'MBC 방송연예대상' 김신영, 故 전유성 언급하며 울컥 \"하늘에서 보고 계실 것\"",
-          "source": "한국일보",
-          "url": "https://www.hankookilbo.com/news/article/A2026123000070002729"
-        }
-      ]
-    },
-    {
-      "id": "나영석",
-      "rank": 6,
-      "keyword": "나영석",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '나영석, 우울증·번아웃 호소…“병원 가볼 생각하고 있어”' (동아일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "나영석, 우울증·번아웃 호소…“병원 가볼 생각하고 있어”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Entertainment/article/all/20261229/135287882/1"
-        },
-        {
-          "title": "나영석 PD, 우울증·번아웃 고백…“심각하게 병원 고민 중”",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/broadcasting-service/12245542"
-        },
-        {
-          "title": "나영석PD, 과로했나…\"우울증·번아웃으로 병원 가볼 생각\"",
-          "source": "스포츠월드",
-          "url": "https://www.sportsworldi.com/newsView/20261229517880"
-        }
-      ]
-    },
-    {
-      "id": "박승수",
-      "rank": 7,
-      "keyword": "박승수",
-      "volumeLabel": "200+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '‘전역모 논란’ 박승수, EPL 데뷔 무산되나→‘부진 끝 임대 이적 논의’' (스포츠동아) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "‘전역모 논란’ 박승수, EPL 데뷔 무산되나→‘부진 끝 임대 이적 논의’",
+          "title": "‘육사 수석·서울대’ 서경석, 14세 딸 공부 안 시키는 이유…“알아서 하게 둬”",
           "source": "스포츠동아",
-          "url": "https://sports.donga.com/sports/article/all/20261229/135283377/1"
+          "url": "https://sports.donga.com/ent/article/all/20261230/135289226/1"
         },
         {
-          "title": "'전역모 세리머니' 뉴캐슬 박승수, 겨울 임대 가능성…英 하부리그행 거론",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261229000566"
+          "title": "‘육사→서울대’ 서경석 “공부, 유전·노력보다 절실함” (‘신여성’)",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12245701"
         },
         {
-          "title": "전역모 후폭풍에 경기력도 흔들? 박승수, 출전 시간 '반토막'... \"1월 임대 가능성\" 英 2·3부리그 임대설",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/28/2026122816503079954"
+          "title": "서경석, 육사 수석 입학 두 달 만에 자퇴…\"평생 군인을 할 자신이 없더라고요\" ('롤링썬더')",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/HE4TAMJWHE4DSNBZMJQTAMRWGE/"
         }
       ]
     },
     {
-      "id": "나이스",
-      "rank": 8,
-      "keyword": "나이스",
+      "id": "배우",
+      "rank": 7,
+      "keyword": "배우",
       "volumeLabel": "200+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '\"겨울철 집 안에서 보내는 시간 느는데\"... 청호나이스, '온기·위생·숙면'에 초점' (녹색경제신문) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '[사진]김혜윤, '빛나는 미소로'' (Chosunbiz) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "\"겨울철 집 안에서 보내는 시간 느는데\"... 청호나이스, '온기·위생·숙면'에 초점",
-          "source": "녹색경제신문",
-          "url": "https://www.greened.kr/news/articleView.html?idxno=358963"
+          "title": "[사진]김혜윤, '빛나는 미소로'",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/30/HAZGCOJQMQ4DCZTCGZRWCYZSME/"
         },
         {
-          "title": "‘엉뜨의 계절’ 비데부터 정수기까지 … 청호나이스, 겨울철 특수 겨냥 마케팅 강화",
-          "source": "뉴데일리 경제",
-          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950281.html"
-        },
-        {
-          "title": "SK매직, 크기 40% 줄인 초소형 라이트 직수 정수기 시장서 호평",
-          "source": "데이터뉴스",
-          "url": "https://datanews.co.kr/news/article.html?no=148368"
-        }
-      ]
-    },
-    {
-      "id": "대장-홍대선",
-      "rank": 9,
-      "keyword": "대장-홍대선",
-      "volumeLabel": "100+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '인천계양에서 서울 홍대까지 29분…대장홍대선 연장 방안 추진' (KBS 뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "인천계양에서 서울 홍대까지 29분…대장홍대선 연장 방안 추진",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8750700"
-        },
-        {
-          "title": "3기 신도시 첫 입주 코앞인데… 교통대책 31개 중 착공 4개뿐",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Economy/article/all/20261228/135279150/2"
-        },
-        {
-          "title": "철도 없는 3기 신도시 계양 첫 입주…홍지선 “버스 늘리겠다”",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02712566645683440"
-        }
-      ]
-    },
-    {
-      "id": "anthony-davis",
-      "rank": 10,
-      "keyword": "anthony davis",
-      "volumeLabel": "100+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'Golden State Trades 'Dynasty Core' Green for Davis in Blockbuster Deal' (news.sbs.co.kr) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "Golden State Trades 'Dynasty Core' Green for Davis in Blockbuster Deal",
-          "source": "news.sbs.co.kr",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008915793"
-        },
-        {
-          "title": "Washington Agrees to Trade Anthony Davis to Warriors for Draymond Green",
+          "title": "[포토] ‘고딩형사’, 새해 첫 코미디는 우리가",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/en/sports/12245654"
+          "url": "https://www.mk.co.kr/news/photos/12246103"
         },
         {
-          "title": "After trading Anthony Davis, Wizards now must find out who and what they really are",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7896677/2026/12/29/wizards-anthony-davis-trade-young-players-core/"
+          "title": "있지 신류진, 배우로 인사",
+          "source": "뉴시스",
+          "url": "https://mobile.newsis.com/photo/NISI20261230_0021582372"
         }
       ]
+    },
+    {
+      "id": "전재수",
+      "rank": 8,
+      "keyword": "전재수",
+      "volumeLabel": "200+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '국민 4명 중 3명 \"해수부 부산 이전, 긍정적 효과 기대\"' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "국민 4명 중 3명 \"해수부 부산 이전, 긍정적 효과 기대\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229129300051"
+        },
+        {
+          "title": "“해양수도 성과, 시민 일자리·삶의 변화로 잇겠다”",
+          "source": "한국일보",
+          "url": "https://www.hankookilbo.com/news/article/A2026123009370001251"
+        },
+        {
+          "title": "공공기관 유치 등 ‘올해의 시정’ 선정",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612291915326400"
+        }
+      ]
+    },
+    {
+      "id": "나주시",
+      "rank": 9,
+      "keyword": "나주시",
+      "volumeLabel": "200+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '[패트롤] 나주시-화순군-고흥군-보성군' (에너지경제신문) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "[패트롤] 나주시-화순군-고흥군-보성군",
+          "source": "에너지경제신문",
+          "url": "https://www.ekn.kr/web/view.php?key=20261230026029591"
+        },
+        {
+          "title": "명칭 사라졌던 나주 영산포읍…45년 만에 부활했다",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/politics/12245988"
+        },
+        {
+          "title": "나주 영산포읍 45년만에 부활···관련 조례 공포",
+          "source": "중도일보",
+          "url": "https://m.joongdo.co.kr/view.php?key=20261231010010269"
+        }
+      ]
+    },
+    {
+      "id": "미래",
+      "rank": 10,
+      "keyword": "미래",
+      "volumeLabel": "100+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "Google Trends에서 검색량이 빠르게 늘어난 검색어로 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": []
     }
   ]
 }
