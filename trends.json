@@ -1,270 +1,281 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2026-12-31T20:07:22.561Z",
+  "updatedAt": "2027-01-01T01:34:21.803Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "새해-첫날",
+      "id": "용암",
       "rank": 1,
-      "keyword": "새해 첫날",
-      "volumeLabel": "200000+",
-      "startedLabel": "4시간 전",
+      "keyword": "용암",
+      "volumeLabel": "2000+",
+      "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '새해 연휴 꽁꽁… 서울 오늘 체감 영하 23도' (동아일보) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '[잇슈 SNS] 또다시 분화한 킬라우에아 화산 “관측 기록 2개 경신”' (KBS 뉴스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "새해 연휴 꽁꽁… 서울 오늘 체감 영하 23도",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Society/article/all/20261231/135300750/2"
+          "title": "[잇슈 SNS] 또다시 분화한 킬라우에아 화산 “관측 기록 2개 경신”",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8751456"
         },
         {
-          "title": "새해 첫날 영하 16도 강추위⋯충남ㆍ호남ㆍ제주 눈 [날씨]",
-          "source": "이투데이",
-          "url": "https://www.etoday.co.kr/news/view/2667431"
+          "title": "시뻘건 용암이 하늘로…7300m 솟구쳤다",
+          "source": "채널A",
+          "url": "https://ichannela.com/news/detail/000000566849.do"
         },
         {
-          "title": "추미애 “한파·대설 피해 없도록”…연말연시 안전관리 특별지시",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261231580245"
+          "title": "[영상] 단 2시간 분화했는데…하와이 킬라우에아 화산, 용암 분출 속도 신기록",
+          "source": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261230094631"
         }
       ]
     },
     {
-      "id": "주가",
+      "id": "김준수",
       "rank": 2,
-      "keyword": "주가",
-      "volumeLabel": "2000+",
-      "startedLabel": "5시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '中만 그런 줄 알았더니… 머스크도 ‘AI 무단 증류’ 논란' (조선일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "中만 그런 줄 알았더니… 머스크도 ‘AI 무단 증류’ 논란",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/tech_it/2026/12/31/IZZMGVXQS5AEHKOPJXCLFYVPCE/"
-        },
-        {
-          "title": "스페이스X, 램리서치, 크라우드스트라이크 外",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01823686645684096"
-        },
-        {
-          "title": "\"스페이스X, 앤트로픽 AI 도용했다가 적발\"",
-          "source": "YTN 사이언스",
-          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612311101405958"
-        }
-      ]
-    },
-    {
-      "id": "황정음",
-      "rank": 3,
-      "keyword": "황정음",
-      "volumeLabel": "2000+",
-      "startedLabel": "5시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”' (서울경제) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20133108"
-        },
-        {
-          "title": "황정음, '예쁜 후배들' 속출에 위기감 \"내가 제일 예쁜줄..연기로 승부해야\"",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/HFSGEMZZGQ3WIY3GHA4TANJVMQ/"
-        },
-        {
-          "title": "황정음, 두 아들 키우다 빠진 살…그 두 아들과 네 끼 먹고 다시 찌웠다",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/entertain/12246625"
-        }
-      ]
-    },
-    {
-      "id": "new-year-s-day",
-      "rank": 4,
-      "keyword": "new year s day",
+      "keyword": "김준수",
       "volumeLabel": "1000+",
-      "startedLabel": "4시간 전",
+      "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 'What stores close early on New Year’s Eve? Who’s open on New Year’s Day?' (Gulf Coast News and Weather) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 'XIA(김준수) 축하무대 | KBS 261231 방송' (대한민국 대표 공영미디어 KBS) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "What stores close early on New Year’s Eve? Who’s open on New Year’s Day?",
-          "source": "Gulf Coast News and Weather",
-          "url": "https://www.gulfcoastnewsnow.com/article/businesses-closed-new-years-day-eve-walmart-hours/74822994"
+          "title": "XIA(김준수) 축하무대 | KBS 261231 방송",
+          "source": "대한민국 대표 공영미디어 KBS",
+          "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026207531-01-000_MFSC15&program_code=T2026-0659&program_id=PS-2026207531-01-000&section_code=03&broadcast_complete_yn=N&section_id=28911"
         },
         {
-          "title": "Three US grocery store chains to close for New Year’s Day",
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/bulletin/lifestyle/trader-joes-costco-aldi-store-closures-new-years-day-b3110803.html"
-        },
-        {
-          "title": "Is Costco open on New Year’s Day 2027? Store hours for Jan. 1 & more",
-          "source": "NJ.com",
-          "url": "https://www.nj.com/news/2026/12/is-costco-open-on-new-years-day-2027-store-hours-for-jan-1-more.html"
-        }
-      ]
-    },
-    {
-      "id": "이상미",
-      "rank": 5,
-      "keyword": "이상미",
-      "volumeLabel": "1000+",
-      "startedLabel": "5시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "Google Trends에서 검색량이 빠르게 늘어난 검색어로 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": []
-    },
-    {
-      "id": "디스패치",
-      "rank": 6,
-      "keyword": "디스패치",
-      "volumeLabel": "1000+",
-      "startedLabel": "5시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산' (매일경제) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/entertain/12246832"
-        },
-        {
-          "title": "2027년 1월 1일 디스패치 첫 열애설 주인공은? 역대 커플·보도 시간 보니",
-          "source": "아주경제",
-          "url": "https://www.ajunews.com/view/20261229151851100"
-        },
-        {
-          "title": "디스패치 2027년 신년 열애 보도, 공식 예고 없어",
-          "source": "제주교통복지신문",
-          "url": "https://www.jejutwn.com/news/article.html?no=466252"
-        }
-      ]
-    },
-    {
-      "id": "오늘",
-      "rank": 7,
-      "keyword": "오늘",
-      "volumeLabel": "500+",
-      "startedLabel": "5시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)' (조선일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/"
-        },
-        {
-          "title": "[오늘의 운세] 1월 1일 띠별-별자리 운세",
-          "source": "남도일보",
-          "url": "https://www.namdonews.com/news/articleView.html?idxno=933500"
-        },
-        {
-          "title": "[오늘의 운세/1월 1일]",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Culture/article/all/20270101/135300662/2"
-        }
-      ]
-    },
-    {
-      "id": "멜론",
-      "rank": 8,
-      "keyword": "멜론",
-      "volumeLabel": "200+",
-      "startedLabel": "5시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '음원 차트 돌풍 ‘천강’ 김설현 “아직도 민희에서 벗어나지 못해” 종영 소감' (매일경제) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "음원 차트 돌풍 ‘천강’ 김설현 “아직도 민희에서 벗어나지 못해” 종영 소감",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/hot-issues/12246671"
-        },
-        {
-          "title": "'천천히 강렬하게' 설현, '별이 떨어지네' 라이브 공개…화제성 1위 등극",
+          "title": "'2026 KBS 연기대상' 김준수, 16년 만의 축하무대…송중기 주연작 OST 메들리",
           "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=856149"
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856645"
         },
         {
-          "title": "김설현 \"아직도 민희에서 벗어나지 못해\"..명장면은 '군부대 공연신'",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MYYDGYJZGUZWMYJRMJTGGMLBME/"
+          "title": "김준수·안희연(하니), 이별 후 10년 만에 재회[순간포착]",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/GA2GIM3BMM4DCNJQHE2TENDCMQ/"
         }
       ]
     },
     {
-      "id": "이찬원",
-      "rank": 9,
-      "keyword": "이찬원",
-      "volumeLabel": "200+",
-      "startedLabel": "5시간 전",
+      "id": "철도",
+      "rank": 3,
+      "keyword": "철도",
+      "volumeLabel": "1000+",
+      "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '마스터 예심 眞에 권태하... 장르 파괴 \"국보급 목소리\"' (조선일보) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '추미애 지사 “도민의 소망 이루는 것이 가장 값진 성과”' (인천일보) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "마스터 예심 眞에 권태하... 장르 파괴 \"국보급 목소리\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/"
+          "title": "추미애 지사 “도민의 소망 이루는 것이 가장 값진 성과”",
+          "source": "인천일보",
+          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340610"
         },
         {
-          "title": "‘미스터트롯4’ 최초 삼인전 도입…장윤정 “큰일 났다”",
-          "source": "이투데이",
-          "url": "https://www.etoday.co.kr/news/view/2667350"
+          "title": "경원선 연천∼백마고지 전철화 국가철도망 확정·고시",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261231057700060"
         },
         {
-          "title": "[트롯돋보기] ‘국악 트롯’ 권태하 眞·‘4수생’ 임찬 善·‘용접공’ 신우혁 美…현역 판도 뒤집은 ‘미스터트롯4’ 예심 결산",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/entertain/12247555"
+          "title": "성남시 철도망에 켜진 '청신호'…경기남부광역철도 등 4개 사업 반영",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261231000136"
         }
       ]
     },
     {
-      "id": "이도현",
-      "rank": 10,
-      "keyword": "이도현",
+      "id": "한화-이글스",
+      "rank": 4,
+      "keyword": "한화 이글스",
+      "volumeLabel": "1000+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 'KBO 출신 외인, 대만행 러시 이어진다! '前 한화' 화이트도 푸방행 가능성 제기' (머니투데이) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "KBO 출신 외인, 대만행 러시 이어진다! '前 한화' 화이트도 푸방행 가능성 제기",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/31/2026123023180649308"
+        },
+        {
+          "title": "이럴수가! KBO 러브콜에도 대만 잔류…'日 독립리그 MVP' 출신 투수, 심지어 아시아쿼터 아닌 외인 대우였다니!",
+          "source": "스포탈코리아",
+          "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820485"
+        },
+        {
+          "title": "한화 떠난 오웬 화이트, 대만 푸방行?… 'MLB 3시즌·KBO 경력' 힌트에 대만 술렁→두산 잭 로그라는 설도",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/baseball/2026-12-31/202612310100177510013172"
+        }
+      ]
+    },
+    {
+      "id": "전북-현대-모터스-fc",
+      "rank": 5,
+      "keyword": "전북 현대 모터스 fc",
+      "volumeLabel": "500+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '해외 진출 고민한 김진규, 전북에 남는다…재계약 합의' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "해외 진출 고민한 김진규, 전북에 남는다…재계약 합의",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261231166900007"
+        },
+        {
+          "title": "[프로축구] '국대 미드필더' 김진규, 해외진출 대신 '벤투호' 전북과 재계약",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261231000870"
+        },
+        {
+          "title": "[공식발표] 벤투 감독과 다시 뭉친다! 김진규, 해외 진출 대신 전북과 재계약...\"구단 진심과 팬들 마음 외면할 수 없었다\"",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261231010016329"
+        }
+      ]
+    },
+    {
+      "id": "어벤져-스-둠스-데이",
+      "rank": 6,
+      "keyword": "어벤져 스 둠스 데이",
       "volumeLabel": "100+",
-      "startedLabel": "5시간 전",
+      "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인' (YTN) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 ''어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_sn/0117_202612291048505961"
+          "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270101026000005"
         },
         {
-          "title": "'기생충' 조여정 아들 이렇게 컸어?..정현준, '남벌' 고윤정 남동생 된다 [공식]",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/movie/2026/12/31/MY4WMMDCMNRGIMZRMVSTAZJQMQ/"
+          "title": "500만 넘긴 ‘둠스데이’… 주말 관객은 일주일 새 37% 줄어",
+          "source": "IT조선",
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004648"
         },
         {
-          "title": "고우진, 영화 ‘남벌’ 합류… 조승연과 형제 호흡",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/ent/article/all/20261229/135287503/1"
+          "title": "500만 문턱서 힘 빠진 ‘어벤져스’… ‘듄3’ 뒷심 무섭다",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02141846645684096&mediaCodeNo=257"
+        }
+      ]
+    },
+    {
+      "id": "인천국제공항",
+      "rank": 7,
+      "keyword": "인천국제공항",
+      "volumeLabel": "100+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '과태료 최대 10만원인데 버젓이 ‘뻐끔’…인천공항서 무슨 일이' (매일경제) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "과태료 최대 10만원인데 버젓이 ‘뻐끔’…인천공항서 무슨 일이",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/society/12247481"
+        },
+        {
+          "title": "인천공항 터미널서 담배 연기 '폴폴'…\"순찰 강화\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261231134400065"
+        },
+        {
+          "title": "캐리어 걸터앉아 전자담배 ’뻑뻑’…인천공항 흡연 목격담 잇따라",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR202612311722248Q1"
+        }
+      ]
+    },
+    {
+      "id": "올림픽선수기자촌아파트",
+      "rank": 8,
+      "keyword": "올림픽선수기자촌아파트",
+      "volumeLabel": "100+",
+      "startedLabel": "1시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '올림픽선수촌 가격 다시 오를까…‘상가 떼고’ 단독 재건축 청신호' (매일경제) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "올림픽선수촌 가격 다시 오를까…‘상가 떼고’ 단독 재건축 청신호",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/realestate/12246908"
+        },
+        {
+          "title": "[단독] 올림픽선수촌 상가 뺀 재건축 길 열렸다…국토부 법령 해석 나와",
+          "source": "MTN 머니투데이방송",
+          "url": "https://news.mtn.co.kr/article/2026123009353812630"
+        }
+      ]
+    },
+    {
+      "id": "lg-ai-연구원",
+      "rank": 9,
+      "keyword": "lg ai 연구원",
+      "volumeLabel": "100+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '[단독]LG CNS 등 LG 4개 계열사, 입사지원자 개인정보 유출 가능성' (동아일보) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "[단독]LG CNS 등 LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1"
+        },
+        {
+          "title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
+          "source": "데일리시큐",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210634"
+        },
+        {
+          "title": "LG CNS 해킹, 고객사로 번졌다... 투썸플레이스 임직원 개인정보 유출",
+          "source": "보안뉴스",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148284"
+        }
+      ]
+    },
+    {
+      "id": "휴머노이드",
+      "rank": 10,
+      "keyword": "휴머노이드",
+      "volumeLabel": "100+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '애지봇, 사람 닮은 '로봇 아이돌' 공개...춤 30종에 피아노까지' (AI타임스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "애지봇, 사람 닮은 '로봇 아이돌' 공개...춤 30종에 피아노까지",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219017"
+        },
+        {
+          "title": "아이엘로보틱스, 애지봇 ‘노라’ 공개에 로봇 엔터 사업 확대 기대감 [로보 인사이트]",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20132528"
+        },
+        {
+          "title": "\"TV에서 본 것 같은데\"…낯 익은 얼굴, 알고 봤더니",
+          "source": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026123013182044152"
         }
       ]
     }
