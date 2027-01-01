@@ -1,281 +1,254 @@
 {
   "schemaVersion": 2,
   "rankingMethod": "search-velocity-v1",
-  "updatedAt": "2027-01-01T01:34:21.803Z",
+  "updatedAt": "2027-01-01T09:36:34.125Z",
   "sourceLabel": "Google Trends RSS 기반 급상승 데이터",
   "items": [
     {
-      "id": "용암",
+      "id": "김밥",
       "rank": 1,
-      "keyword": "용암",
+      "keyword": "김밥",
       "volumeLabel": "2000+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[잇슈 SNS] 또다시 분화한 킬라우에아 화산 “관측 기록 2개 경신”' (KBS 뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '서울서 1만원으로 먹을 외식 메뉴 3개뿐…김밥 5.4% 올라 '최고'' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "[잇슈 SNS] 또다시 분화한 킬라우에아 화산 “관측 기록 2개 경신”",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8751456"
+          "title": "서울서 1만원으로 먹을 외식 메뉴 3개뿐…김밥 5.4% 올라 '최고'",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230022800030"
         },
         {
-          "title": "시뻘건 용암이 하늘로…7300m 솟구쳤다",
-          "source": "채널A",
-          "url": "https://ichannela.com/news/detail/000000566849.do"
+          "title": "더 단출해진 ‘만원의 행복’···서울선 김밥·짜장면·김치찌개백반밖에 못 먹는다",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202701010724001"
         },
         {
-          "title": "[영상] 단 2시간 분화했는데…하와이 킬라우에아 화산, 용암 분출 속도 신기록",
-          "source": "지디넷코리아",
-          "url": "https://zdnet.co.kr/view/?no=20261230094631"
+          "title": "대표 외식메뉴 김밥, 가격 상승률 1위",
+          "source": "뉴시스",
+          "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20270101_0002340103&provider_id=&cID=&type=photoMain&catg=&idx=7"
         }
       ]
     },
     {
-      "id": "김준수",
+      "id": "엘니뇨",
       "rank": 2,
-      "keyword": "김준수",
+      "keyword": "엘니뇨",
+      "volumeLabel": "2000+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '전 세계로 날아든 ‘기후청구서’…무너지는 1.5도' (KBS 재난포털) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "전 세계로 날아든 ‘기후청구서’…무너지는 1.5도",
+          "source": "KBS 재난포털",
+          "url": "https://d.kbs.co.kr/news/view?newsCode=8752785"
+        },
+        {
+          "title": "엘니뇨와 북극 소용돌이의 와해, 온난화가 태평양·북극 동시 자극하며 '이상한 겨울' 예고",
+          "source": "비즈니스포스트",
+          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455693"
+        },
+        {
+          "title": "지구 휩쓴 대홍수에 폭염…\"기후재난은 이제 시작\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/MYH20261230001300038"
+        }
+      ]
+    },
+    {
+      "id": "이승엽",
+      "rank": 3,
+      "keyword": "이승엽",
+      "volumeLabel": "2000+",
+      "startedLabel": "3시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '두산 감독 사퇴→日 요미우리 코치→1년 만에 결별…'국민타자' 이승엽이 전한 진심 \"아직 부족함이 많지만…\"' (조선일보) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "두산 감독 사퇴→日 요미우리 코치→1년 만에 결별…'국민타자' 이승엽이 전한 진심 \"아직 부족함이 많지만…\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/baseball/2027/01/01/MEYWENTGGQ3GKNTEGBRWMMLFHE/"
+        },
+        {
+          "title": "[문화연예 플러스] \"남의 아들 같지 않아\"‥밥값 몰래 낸 '국민타자' 이승엽",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10004375_37012.html"
+        },
+        {
+          "title": "[영상] 군인 밥값 몰래 결제한 이승엽 \"냉면만 먹는 게 안쓰러워서\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/MYH20261230016300797"
+        }
+      ]
+    },
+    {
+      "id": "울산-현대모비스-대-서울-sk",
+      "rank": 4,
+      "keyword": "울산 현대모비스 대 서울 sk",
       "volumeLabel": "1000+",
+      "startedLabel": "2시간 전",
+      "change": "new",
+      "changeLabel": "NEW",
+      "summary": "급상승 시점에 '[프로농구 울산전적] 현대모비스 98-73 SK' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "relatedQueries": [],
+      "newsSignals": [
+        {
+          "title": "[프로농구 울산전적] 현대모비스 98-73 SK",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270101060700007"
+        },
+        {
+          "title": "'정교유착' 한학자·특검, 2심 징역 2년4개월 쌍방 상고…대법 간다(종합)",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261231_0003931747"
+        },
+        {
+          "title": "통일교 한학자 '정교유착' 사건 대법으로…특검, 항소심 법리 오해 주장",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/society/court-prosecution/6404310"
+        }
+      ]
+    },
+    {
+      "id": "이투데이",
+      "rank": 5,
+      "keyword": "이투데이",
+      "volumeLabel": "500+",
       "startedLabel": "1시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 'XIA(김준수) 축하무대 | KBS 261231 방송' (대한민국 대표 공영미디어 KBS) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "Google Trends에서 검색량이 빠르게 늘어난 검색어로 포착됐어요.",
       "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "XIA(김준수) 축하무대 | KBS 261231 방송",
-          "source": "대한민국 대표 공영미디어 KBS",
-          "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026207531-01-000_MFSC15&program_code=T2026-0659&program_id=PS-2026207531-01-000&section_code=03&broadcast_complete_yn=N&section_id=28911"
-        },
-        {
-          "title": "'2026 KBS 연기대상' 김준수, 16년 만의 축하무대…송중기 주연작 OST 메들리",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=856645"
-        },
-        {
-          "title": "김준수·안희연(하니), 이별 후 10년 만에 재회[순간포착]",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/GA2GIM3BMM4DCNJQHE2TENDCMQ/"
-        }
-      ]
+      "newsSignals": []
     },
     {
-      "id": "철도",
-      "rank": 3,
-      "keyword": "철도",
-      "volumeLabel": "1000+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 '추미애 지사 “도민의 소망 이루는 것이 가장 값진 성과”' (인천일보) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "추미애 지사 “도민의 소망 이루는 것이 가장 값진 성과”",
-          "source": "인천일보",
-          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340610"
-        },
-        {
-          "title": "경원선 연천∼백마고지 전철화 국가철도망 확정·고시",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261231057700060"
-        },
-        {
-          "title": "성남시 철도망에 켜진 '청신호'…경기남부광역철도 등 4개 사업 반영",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261231000136"
-        }
-      ]
-    },
-    {
-      "id": "한화-이글스",
-      "rank": 4,
-      "keyword": "한화 이글스",
-      "volumeLabel": "1000+",
-      "startedLabel": "2시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 'KBO 출신 외인, 대만행 러시 이어진다! '前 한화' 화이트도 푸방행 가능성 제기' (머니투데이) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "KBO 출신 외인, 대만행 러시 이어진다! '前 한화' 화이트도 푸방행 가능성 제기",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/31/2026123023180649308"
-        },
-        {
-          "title": "이럴수가! KBO 러브콜에도 대만 잔류…'日 독립리그 MVP' 출신 투수, 심지어 아시아쿼터 아닌 외인 대우였다니!",
-          "source": "스포탈코리아",
-          "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820485"
-        },
-        {
-          "title": "한화 떠난 오웬 화이트, 대만 푸방行?… 'MLB 3시즌·KBO 경력' 힌트에 대만 술렁→두산 잭 로그라는 설도",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/baseball/2026-12-31/202612310100177510013172"
-        }
-      ]
-    },
-    {
-      "id": "전북-현대-모터스-fc",
-      "rank": 5,
-      "keyword": "전북 현대 모터스 fc",
+      "id": "광주광역시",
+      "rank": 6,
+      "keyword": "광주광역시",
       "volumeLabel": "500+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '해외 진출 고민한 김진규, 전북에 남는다…재계약 합의' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '[전북의 창] 정읍사랑상품권 1,300억 원 발행…할인율 14%로 상향' (KBS 뉴스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "해외 진출 고민한 김진규, 전북에 남는다…재계약 합의",
+          "title": "[전북의 창] 정읍사랑상품권 1,300억 원 발행…할인율 14%로 상향",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8753751"
+        },
+        {
+          "title": "영월군, 지역사랑상품권 내년 충전 인센티브 12→14% 상향",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261231166900007"
+          "url": "https://www.yna.co.kr/view/AKR20261231073800062"
         },
         {
-          "title": "[프로축구] '국대 미드필더' 김진규, 해외진출 대신 '벤투호' 전북과 재계약",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261231000870"
-        },
-        {
-          "title": "[공식발표] 벤투 감독과 다시 뭉친다! 김진규, 해외 진출 대신 전북과 재계약...\"구단 진심과 팬들 마음 외면할 수 없었다\"",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261231010016329"
+          "title": "철원사랑상품권 새해부터 구매 할인율 12%→13% 상향",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1226268"
         }
       ]
     },
     {
-      "id": "어벤져-스-둠스-데이",
-      "rank": 6,
-      "keyword": "어벤져 스 둠스 데이",
-      "volumeLabel": "100+",
-      "startedLabel": "1시간 전",
-      "change": "new",
-      "changeLabel": "NEW",
-      "summary": "급상승 시점에 ''어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째' (연합뉴스) 관련 뉴스가 함께 포착됐어요.",
-      "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20270101026000005"
-        },
-        {
-          "title": "500만 넘긴 ‘둠스데이’… 주말 관객은 일주일 새 37% 줄어",
-          "source": "IT조선",
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004648"
-        },
-        {
-          "title": "500만 문턱서 힘 빠진 ‘어벤져스’… ‘듄3’ 뒷심 무섭다",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02141846645684096&mediaCodeNo=257"
-        }
-      ]
-    },
-    {
-      "id": "인천국제공항",
+      "id": "장동혁",
       "rank": 7,
-      "keyword": "인천국제공항",
-      "volumeLabel": "100+",
-      "startedLabel": "1시간 전",
+      "keyword": "장동혁",
+      "volumeLabel": "500+",
+      "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '과태료 최대 10만원인데 버젓이 ‘뻐끔’…인천공항서 무슨 일이' (매일경제) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '장동혁 \"한동훈 반드시 재징계‥오세훈, 뭘 통합하자는 거냐\"' (MBC 뉴스) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "과태료 최대 10만원인데 버젓이 ‘뻐끔’…인천공항서 무슨 일이",
+          "title": "장동혁 \"한동훈 반드시 재징계‥오세훈, 뭘 통합하자는 거냐\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2027/politics/article/10004644_36911.html"
+        },
+        {
+          "title": "張 \"8월까지 임기 채울 것\" 吳 \"비대위도 하나의 방법\"",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12247481"
+          "url": "https://www.mk.co.kr/news/politics/12247832"
         },
         {
-          "title": "인천공항 터미널서 담배 연기 '폴폴'…\"순찰 강화\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261231134400065"
-        },
-        {
-          "title": "캐리어 걸터앉아 전자담배 ’뻑뻑’…인천공항 흡연 목격담 잇따라",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR202612311722248Q1"
+          "title": "끝장승부 예고한 張·韓…고개 드는 분당설",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026123140841"
         }
       ]
     },
     {
-      "id": "올림픽선수기자촌아파트",
+      "id": "대한민국의-국회의장",
       "rank": 8,
-      "keyword": "올림픽선수기자촌아파트",
-      "volumeLabel": "100+",
-      "startedLabel": "1시간 전",
+      "keyword": "대한민국의 국회의장",
+      "volumeLabel": "200+",
+      "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '올림픽선수촌 가격 다시 오를까…‘상가 떼고’ 단독 재건축 청신호' (매일경제) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "Google Trends에서 검색량이 빠르게 늘어난 검색어로 포착됐어요.",
       "relatedQueries": [],
-      "newsSignals": [
-        {
-          "title": "올림픽선수촌 가격 다시 오를까…‘상가 떼고’ 단독 재건축 청신호",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/realestate/12246908"
-        },
-        {
-          "title": "[단독] 올림픽선수촌 상가 뺀 재건축 길 열렸다…국토부 법령 해석 나와",
-          "source": "MTN 머니투데이방송",
-          "url": "https://news.mtn.co.kr/article/2026123009353812630"
-        }
-      ]
+      "newsSignals": []
     },
     {
-      "id": "lg-ai-연구원",
+      "id": "대동모빌리티",
       "rank": 9,
-      "keyword": "lg ai 연구원",
-      "volumeLabel": "100+",
+      "keyword": "대동모빌리티",
+      "volumeLabel": "200+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '[단독]LG CNS 등 LG 4개 계열사, 입사지원자 개인정보 유출 가능성' (동아일보) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '‘회생절차 대동’ 협력사 연쇄도산 위기인데…회장은 보유지분 매각중' (매일경제 마켓) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "[단독]LG CNS 등 LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1"
+          "title": "‘회생절차 대동’ 협력사 연쇄도산 위기인데…회장은 보유지분 매각중",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1226272"
         },
         {
-          "title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
-          "source": "데일리시큐",
-          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210634"
+          "title": "대동 협력업체 '휘청'…대구시 500억 특별 보증",
+          "source": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918102"
         },
         {
-          "title": "LG CNS 해킹, 고객사로 번졌다... 투썸플레이스 임직원 개인정보 유출",
-          "source": "보안뉴스",
-          "url": "https://www.boannews.com/news/articleView.html?idxno=148284"
+          "title": "대동, 외국계 매각되나…지역 경제계 “기술 유출·사모펀드 표적 우려”",
+          "source": "영남일보",
+          "url": "https://www.yeongnam.com/web/view.php?key=20261229020079710"
         }
       ]
     },
     {
-      "id": "휴머노이드",
+      "id": "레알-마드리드-cf",
       "rank": 10,
-      "keyword": "휴머노이드",
+      "keyword": "레알 마드리드 cf",
       "volumeLabel": "100+",
       "startedLabel": "2시간 전",
       "change": "new",
       "changeLabel": "NEW",
-      "summary": "급상승 시점에 '애지봇, 사람 닮은 '로봇 아이돌' 공개...춤 30종에 피아노까지' (AI타임스) 관련 뉴스가 함께 포착됐어요.",
+      "summary": "급상승 시점에 '‘맨유와 공식 합의’ 레알 마드리드, 16세 유망주 JJ 가브리엘 영입' (제민일보) 관련 뉴스가 함께 포착됐어요.",
       "relatedQueries": [],
       "newsSignals": [
         {
-          "title": "애지봇, 사람 닮은 '로봇 아이돌' 공개...춤 30종에 피아노까지",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=219017"
+          "title": "‘맨유와 공식 합의’ 레알 마드리드, 16세 유망주 JJ 가브리엘 영입",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856726"
         },
         {
-          "title": "아이엘로보틱스, 애지봇 ‘노라’ 공개에 로봇 엔터 사업 확대 기대감 [로보 인사이트]",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20132528"
+          "title": "맨유가 6년간 키운 16세 축구 천재, 레알 마드리드가 품었다",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02056566648593456&mediaCodeNo=257"
         },
         {
-          "title": "\"TV에서 본 것 같은데\"…낯 익은 얼굴, 알고 봤더니",
-          "source": "아시아경제",
-          "url": "https://view.asiae.co.kr/article/2026123013182044152"
+          "title": "[오피셜] 레알 마드리드, 맨유의 ‘1700억 유망주’ 품었다 “훌륭한 구단 간 관계를 통해 유소년팀 합류 허용...",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202701010835003"
         }
       ]
     }
